@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cubico: Block Sort Puzzle</title>
+<meta name="description" content="This link opens Cubico. Get the game on the App Store and play today's Daily Puzzle.">
+<!-- Shown when the link is pasted into Messages, WhatsApp and so on -->
+<meta property="og:title" content="Cubico: Block Sort Puzzle">
+<meta property="og:description" content="Sort the cubes, beat the clock — and today's Daily Puzzle is the same board for everyone.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://yigittamer1.github.io/cubico/icon.png">
+<meta name="twitter:card" content="summary">
+<!-- Safari's own banner: "Open" when the app is installed, "Get" when it is not -->
+<meta name="apple-itunes-app" content="app-id=6841409512">
+<style>
+  :root {
+    --violet: #5A2BD9;
+    --violet-hi: #8E63F5;
+    --ink: #22103F;
+    --cream: #FFF7E6;
+    --cream-2: #FFF1D6;
+    --gold: #F2C14E;
+    --sub: #6A5736;
+    --green: #3FB82C;
+    --green-hi: #8BEA6E;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; min-height: 100%; }
+  body {
+    font-family: ui-rounded, "SF Pro Rounded", -apple-system, system-ui, sans-serif;
+    color: var(--ink);
+    background: radial-gradient(120% 80% at 50% 0%, var(--violet-hi) 0%, var(--violet) 55%, #34176E 100%) fixed;
+    min-height: 100vh; min-height: 100dvh;
+    display: flex; align-items: center; justify-content: center;
+    padding: 32px 16px;
+  }
+  .card {
+    width: 100%; max-width: 380px;
+    background: linear-gradient(var(--cream), var(--cream-2));
+    border: 3px solid var(--ink);
+    border-radius: 30px;
+    box-shadow: 0 8px 0 var(--ink), 0 24px 40px -12px rgba(0, 0, 0, 0.45), inset 0 0 0 4px var(--gold);
+    padding: 34px 26px 28px;
+    text-align: center;
+  }
+  .icon {
+    width: 116px; height: 116px; border-radius: 26px;
+    border: 3px solid var(--ink);
+    box-shadow: 0 5px 0 var(--ink);
+    margin: 0 auto 18px; display: block;
+  }
+  h1 { font-size: 27px; margin: 0 0 6px; letter-spacing: 0.2px; }
+  .sub { color: var(--sub); font-size: 16px; line-height: 1.4; margin: 0 0 24px; }
+  .btn {
+    display: block; text-decoration: none;
+    font-weight: 800; font-size: 21px; color: #fff;
+    background: linear-gradient(var(--green-hi), var(--green));
+    border: 3px solid var(--ink); border-radius: 22px;
+    box-shadow: 0 6px 0 var(--ink), inset 0 2px 0 rgba(255, 255, 255, 0.5);
+    padding: 15px 18px;
+    text-shadow: 0 2px 0 rgba(34, 16, 63, 0.55);
+  }
+  .btn:active { transform: translateY(4px); box-shadow: 0 2px 0 var(--ink); }
+  .note { color: var(--sub); font-size: 13px; margin: 18px 0 0; }
+  @media (prefers-color-scheme: dark) {
+    body { background: radial-gradient(120% 80% at 50% 0%, #4A2BA8 0%, #2A1670 55%, #160A3A 100%) fixed; }
+  }
+</style>
+</head>
+<body>
+  <main class="card">
+    <img class="icon" src="/cubico/icon.png" alt="Cubico app icon" width="116" height="116">
+    <h1>Cubico</h1>
+    <p class="sub">This link opens the game.<br>Get Cubico on the App Store and play today's Daily Puzzle.</p>
+    <a class="btn" href="https://apps.apple.com/app/id6841409512">Get it on the App Store</a>
+    <p class="note">Already have Cubico? Open this link on your iPhone.</p>
+  </main>
+</body>
+</html>

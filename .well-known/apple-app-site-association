@@ -15,6 +15,17 @@
             "comment": "A shared Sudoku puzzle"
           }
         ]
+      },
+      {
+        "appIDs": [
+          "2SQJYR9Z93.com.yigittamer.cubico"
+        ],
+        "components": [
+          {
+            "/": "/cubico/open/*",
+            "comment": "Cubico: open the Daily Puzzle, the Star Track or the next level"
+          }
+        ]
       }
     ]
   }
