@@ -127,7 +127,7 @@ when they sync;</li>
 database (Apple CloudKit), so that they come back on your other devices and after you reinstall the game. Apple stores this
 data in your iCloud account; we cannot see it. The game also works without iCloud; your progress then stays on this device
 only. If you sign in to a different iCloud account on the device, the progress on the device is saved to that account.</p>
-<p><strong>Settings › Delete my data › Game progress</strong> deletes your progress from this device and from iCloud. Your
+<p><strong>Settings › Delete my data › Game data</strong> deletes your progress from this device and from iCloud. Your
 other devices signed in to the same iCloud account delete it too when they are next online. In rare cases, if saved
 progress cannot be read, the game keeps one copy of it on the device so that it is not lost; that copy is not sent
 anywhere except in your own device backup, if you make one.</p>
@@ -232,7 +232,7 @@ again, or before the Star Track or the Season ends. The reminders are local noti
 the reminders themselves are not sent anywhere. With analytics consent, our statistics only count whether you agreed to
 reminders and whether you opened the game from one. They come at most once a day, never at night (by default not between 22:00 and
 09:00 your time), at most three while you are away, and never about ads. A card on the Home screen asks first, after you
-clear the first levels (level 5 at the moment); only <strong>Yes, remind me</strong> opens Apple's notification prompt. You can turn reminders off with
+clear the first levels (level 10 at the moment); only <strong>Yes, remind me</strong> opens Apple's notification prompt. You can turn reminders off with
 <strong>Settings › Reminders</strong> in the game or in iOS Settings.</p>
 
 <h2>Links into the game</h2>
@@ -245,7 +245,7 @@ otherwise you see a simple page with a link to the App Store. These pages use no
 <table>
 <tr><th>Permission</th><th>Why</th><th>When it is asked</th><th>If you say no</th></tr>
 <tr><td>Tracking (Apple's App Tracking Transparency)</td><td>Personalized ads with your advertising identifier</td><td>Once, after Google's consent form if it is shown, and only if your choices allow it</td><td>The game and ads work; no advertising identifier is shared</td></tr>
-<tr><td>Notifications</td><td>Reminders</td><td>After you tap <strong>Yes, remind me</strong> on the card shown after the first levels (level 5 at the moment), or when you turn on Settings › Reminders</td><td>No reminders; everything else works</td></tr>
+<tr><td>Notifications</td><td>Reminders</td><td>After you tap <strong>Yes, remind me</strong> on the card shown after the first levels (level 10 at the moment), or when you turn on Settings › Reminders</td><td>No reminders; everything else works</td></tr>
 <tr><td>Game Center friends (Apple's window)</td><td>Your Game Center friends' scores on the Leaderboard's Friends tab</td><td>The first time you open the Leaderboard (after level 25) while signed in to Game Center</td><td>The Friends tab stays empty; the Global tab and the game work</td></tr>
 </table>
 </div>
@@ -267,22 +267,26 @@ your device.</p>
 </div>
 
 <h2 id="en-delete">Deleting your data</h2>
-<p>Open <strong>Settings › Delete my data</strong> in the game. There are two choices:</p>
+<p>Open <strong>Settings › Delete my data</strong> in the game. The <strong>Delete Your Data</strong> card has two rows.
+Nothing is deleted on this card itself; each row opens its own card:</p>
 <ul>
-<li><strong>Game progress</strong> deletes your levels, stars, coins, powers and the rest of your progress from this device
-and from iCloud, so it is gone on every device signed in to the same iCloud account. The game asks once more before it
-deletes. This cannot be undone. It also gives the device a new analytics ID and deletes the test ID, so later statistics
-are not linked to earlier ones. If you also want statistics already sent to be deleted, use Analytics data first: Game
-progress does not copy the old ID.</li>
-<li><strong>Analytics data</strong> (tap <strong>Open</strong>) shows this device's analytics ID if analytics is allowed (tap it to copy it, or tap
-<strong>Email this ID</strong> to open an email with the ID filled in). <strong>New ID</strong> there gives this device a new
-analytics ID, deletes the test ID and copies the old ID. Statistics already sent stay with Google until they expire, so to
-have them deleted, send the ID to <a href="mailto:yigittamer99@gmail.com">yigittamer99@gmail.com</a>: we will delete the data
-linked to it in Google Analytics within one month. Google then stops showing it within 24 hours and removes it permanently
-within the following 63 days. The copies in BigQuery are deleted automatically within 60 days. To stop new statistics, also
-turn analytics off in <strong>Settings › Privacy choices</strong>.</li>
+<li><strong>Game data</strong> deletes your levels, stars, coins, powers and the rest of your progress from this device
+and from iCloud, so it is gone on every device signed in to the same iCloud account. The card asks first: tap
+<strong>Delete</strong> to delete, or <strong>Cancel</strong> to keep everything. This cannot be undone. It also gives the
+device a new analytics ID and deletes the test ID, so later statistics are not linked to earlier ones. If you also want
+statistics already sent to be deleted, copy and send your analytics ID (see Analytics data) before you delete your game
+data: afterwards the game can no longer show the old ID.</li>
+<li><strong>Analytics data</strong> shows in three steps how to have the statistics already sent deleted: (1) tap your
+analytics ID to copy it; (2) send it by email to <a href="mailto:yigittamer99@gmail.com">yigittamer99@gmail.com</a> (the
+card shows the address; there is no email button, so write the email yourself); (3) then turn analytics off in
+<strong>Settings › Privacy choices</strong>, otherwise this device keeps sending statistics (this step is shown where the
+game offers Privacy choices). The ID is shown only while analytics is allowed, so copy it before you turn analytics off.
+We will delete the data linked to the ID in Google Analytics within one month of your email. Google then stops showing it
+within 24 hours and removes it permanently within the following 63 days. The copies of level statistics in BigQuery
+cannot be deleted one by one: they are deleted automatically within 60 days of being made, also after a request. If analytics is already off on this device, the card says that no data is being collected; if you sent us
+your ID before, that earlier data is still deleted.</li>
 </ul>
-<p>Game progress does not delete your sound, haptics, color-blind, reminder, avatar and frame settings, your privacy
+<p>Deleting game data does not delete your sound, haptics, color-blind, reminder, avatar and frame settings, your privacy
 choices or your acceptance of the Terms of Use, and in the rare case described under iCloud sync, the copy of unreadable
 progress stays on the device. Scores and achievements already sent to Game Center are kept by Apple. Data held by the ad
 companies is not covered by these options; to ask them, use the links under <a href="#en-ads">Advertising</a>. Deleting
@@ -332,7 +336,7 @@ significant effects on you.</p>
 <li>Data on your device and in your iCloud: until you delete it, or delete the game and its iCloud data.</li>
 <li>Analytics data: 14 months, or sooner if you ask us to delete it.</li>
 <li>Copies of level statistics in BigQuery: 60 days.</li>
-<li>Test ID: until you withdraw consent or use Delete my data.</li>
+<li>Test ID: until you withdraw consent or delete your game data.</li>
 <li>Support emails: as long as we need them to answer you, or until you ask us to delete them.</li>
 <li>Ad companies, Apple (including Game Center) and GitHub: under their own policies.</li>
 </ul>
@@ -357,9 +361,10 @@ have it corrected or deleted, to restrict or object to its use, to receive it in
 consent at any time. Withdrawing consent does not affect what happened before.</p>
 <ul>
 <li><strong>Game data:</strong> it is on your device and in your own iCloud, so you can delete it yourself at any time
-(Settings › Delete my data › Game progress). We have no copy of your saved game to hand over; for statistics, see the next point.</li>
-<li><strong>Analytics data:</strong> send us your old analytics ID (Settings › Delete my data › Analytics data) to ask for
-deletion. Because it is linked only to a random ID, we can find it only with that ID.</li>
+(Settings › Delete my data › Game data). We have no copy of your saved game to hand over; for statistics, see the next point.</li>
+<li><strong>Analytics data:</strong> send us your analytics ID (Settings › Delete my data › Analytics data) to ask for
+deletion. Because it is linked only to a random ID, we can find it only with that ID. The copies of level statistics in
+BigQuery are not deleted one by one; they go automatically within 60 days.</li>
 <li><strong>Consent:</strong> change it in Settings › Privacy choices.</li>
 <li><strong>Emails:</strong> write to us for a copy or for deletion.</li>
 <li><strong>Game Center:</strong> Apple holds this data; see Apple's privacy policy.</li>
@@ -444,7 +449,7 @@ bize ait bir sunucusu yoktur. Oyun konum izni istemez; rehberini, fotoğrafları
 <li>ilerlemen: bölümler, yıldızlar, altınlar, güçler, cep yuvaları, başlangıç takviyeleri, canlar, günlük görevler,
 etkinlikler, Sezon ve son sonuçların;</li>
 <li>kaldığın yerden devam edebilmen için oynadığın bölüm;</li>
-<li>ayarların: ses, titreşim, renk körlüğü modu, hatırlatmalar ve seçtiğin avatar ile çerçeve (bunlar yalnızca bu cihazda
+<li>ayarların: ses, titreşim, renk körü modu, hatırlatmalar ve seçtiğin avatar ile çerçeve (bunlar yalnızca bu cihazda
 kalır);</li>
 <li>küçük sayaçlar, örneğin bugün kaç video izlediğin, ve eşitleme sırasında cihazlarını birbirinden ayıran rastgele bir
 anahtar;</li>
@@ -458,7 +463,7 @@ anahtar;</li>
 (Apple CloudKit) da kaydedilir; böylece diğer cihazlarında ve oyunu yeniden yüklediğinde geri gelir. Bu veriyi Apple senin
 iCloud hesabında saklar, biz göremeyiz. Oyun iCloud olmadan da çalışır; o zaman ilerlemen yalnızca bu cihazda kalır.
 Cihazda başka bir iCloud hesabına giriş yaparsan cihazdaki ilerleme o hesaba kaydedilir.</p>
-<p><strong>Ayarlar › Verilerimi sil › Oyun ilerlemesi</strong> ilerlemeni bu
+<p><strong>Ayarlar › Verilerimi sil › Oyun verileri</strong> ilerlemeni bu
 cihazdan ve iCloud'dan siler. Aynı iCloud hesabındaki diğer cihazların da internete bağlandıklarında onu siler. Kayıtlı
 ilerleme okunamazsa, nadiren de olsa, kaybolmasın diye oyun bunun bir kopyasını cihazda tutar; bu kopya, yaptığın cihaz
 yedeği dışında hiçbir yere gönderilmez.</p>
@@ -565,7 +570,7 @@ veya Sezon bitmeden önce hatırlatma gönderebilir. Hatırlatmalar cihazında k
 hatırlatmaların kendisi hiçbir yere gönderilmez. Analize izin verdiysen istatistiklerimiz yalnızca hatırlatmalara izin verip
 vermediğini ve oyunu bir hatırlatmadan açıp açmadığını sayar. Günde en fazla bir kez gelir, gece hiç gelmez (varsayılan olarak saatinle 22:00 ile
 09:00 arasında gelmez), oyunu açmadığın sürece en fazla üç tane gelir ve hiçbir zaman reklamla ilgili değildir. Önce, ilk bölümleri
-(şu an 5. bölüm) bitirdikten sonra ana ekranda bir kart sorar; Apple'ın bildirim penceresini yalnızca <strong>Evet, hatırlat</strong>
+(şu an 10. bölüm) bitirdikten sonra ana ekranda bir kart sorar; Apple'ın bildirim penceresini yalnızca <strong>Evet, hatırlat</strong>
 açar. Hatırlatmaları oyunda <strong>Ayarlar › Hatırlatma</strong> anahtarından ya da
 iOS Ayarlar'dan kapatabilirsin.</p>
 
@@ -579,7 +584,7 @@ açar; değilse App Store bağlantısı olan sade bir sayfa görürsün. Bu sayf
 <table>
 <tr><th>İzin</th><th>Neden</th><th>Ne zaman sorulur</th><th>Hayır dersen</th></tr>
 <tr><td>Takip (Apple'ın Uygulama Takip Şeffaflığı)</td><td>Reklam kimliğinle kişiselleştirilmiş reklam</td><td>Bir kez; onay penceresi gösteriliyorsa ondan sonra ve yalnızca seçimlerin izin veriyorsa</td><td>Oyun ve reklamlar çalışır; reklam kimliği paylaşılmaz</td></tr>
-<tr><td>Bildirimler</td><td>Hatırlatmalar</td><td>İlk bölümlerden sonra (şu an 5. bölüm) çıkan kartta <strong>Evet, hatırlat</strong>'a dokunduğunda ya da Ayarlar › Hatırlatma'yı açtığında</td><td>Hatırlatma gelmez; geri kalan her şey çalışır</td></tr>
+<tr><td>Bildirimler</td><td>Hatırlatmalar</td><td>İlk bölümlerden sonra (şu an 10. bölüm) çıkan kartta <strong>Evet, hatırlat</strong>'a dokunduğunda ya da Ayarlar › Hatırlatma'yı açtığında</td><td>Hatırlatma gelmez; geri kalan her şey çalışır</td></tr>
 <tr><td>Game Center arkadaşları (Apple'ın penceresi)</td><td>Sıralama'nın Arkadaşlar sekmesinde Game Center arkadaşlarının skorları</td><td>Game Center'a giriş yapmışken Sıralama'yı (25. bölümden sonra) ilk açtığında</td><td>Arkadaşlar sekmesi boş kalır; Dünya sekmesi ve oyun çalışır</td></tr>
 </table>
 </div>
@@ -600,22 +605,26 @@ açar; değilse App Store bağlantısı olan sade bir sayfa görürsün. Bu sayf
 </div>
 
 <h2 id="tr-delete">Verilerini silmek</h2>
-<p>Oyunda <strong>Ayarlar › Verilerimi sil</strong> bölümünü aç. İki seçenek vardır:</p>
+<p>Oyunda <strong>Ayarlar › Verilerimi sil</strong> bölümünü aç. <strong>Verilerini sil</strong> kartında iki satır
+vardır. Bu kartın kendisinde hiçbir şey silinmez; her satır kendi kartını açar:</p>
 <ul>
-<li><strong>Oyun ilerlemesi</strong> bölümlerini, yıldızlarını, altınlarını, güçlerini ve ilerlemenin geri
-kalanını bu cihazdan ve iCloud'dan siler; böylece aynı iCloud hesabına giriş yapmış bütün cihazlarından gider. Oyun silmeden
-önce bir kez daha sorar. Bu işlem geri alınamaz. Ayrıca cihaza yeni bir analiz kimliği verir ve deneme kimliğini siler;
-böylece sonraki istatistikler öncekilere bağlanmaz. Daha önce gönderilmiş istatistiklerin de silinmesini istiyorsan önce
-Analiz verileri seçeneğini kullan: Oyun ilerlemesi eski kimliği kopyalamaz.</li>
-<li><strong>Analiz verileri</strong> (<strong>Aç</strong>'a dokun), analize izin verdiysen bu cihazın analiz kimliğini gösterir
-(kopyalamak için dokun ya da kimliğin yazılı olduğu bir e-posta açmak için <strong>Kimliği e-postayla gönder</strong>'e dokun). Oradaki
-<strong>Yeni kimlik</strong> cihaza yeni bir analiz kimliği verir, deneme kimliğini siler ve eski kimliği kopyalar. Daha önce
-gönderilmiş istatistikler süreleri dolana kadar Google'da kalır; silinmelerini istiyorsan kimliği <a href="mailto:yigittamer99@gmail.com">yigittamer99@gmail.com</a>
-adresine gönder: ona bağlı verileri Google Analytics'te en geç bir ay içinde sileriz. Google bu verileri 24 saat içinde
-göstermeyi bırakır ve sonraki 63 gün içinde kalıcı olarak siler. BigQuery'deki kopyalar 60 gün içinde kendiliğinden silinir.
-Yeni istatistik gitmesin istiyorsan analizi <strong>Ayarlar › Gizlilik seçenekleri</strong> bölümünden de kapat.</li>
+<li><strong>Oyun verileri</strong> bölümlerini, yıldızlarını, altınlarını, güçlerini ve ilerlemenin geri
+kalanını bu cihazdan ve iCloud'dan siler; böylece aynı iCloud hesabına giriş yapmış bütün cihazlarından gider. Kart önce
+sorar: silmek için <strong>Sil</strong>'e, her şeyi korumak için <strong>Vazgeç</strong>'e dokun. Bu işlem geri alınamaz.
+Ayrıca cihaza yeni bir analiz kimliği verir ve deneme kimliğini siler; böylece sonraki istatistikler öncekilere bağlanmaz.
+Daha önce gönderilmiş istatistiklerin de silinmesini istiyorsan oyun verilerini silmeden önce analiz kimliğini kopyalayıp
+bize gönder (bkz. Analiz verileri): sonrasında oyun eski kimliği artık gösteremez.</li>
+<li><strong>Analiz verileri</strong>, daha önce gönderilmiş istatistikleri nasıl sildirebileceğini üç adımda gösterir:
+(1) analiz kimliğine dokunup kopyala; (2) kimliği e-postayla <a href="mailto:yigittamer99@gmail.com">yigittamer99@gmail.com</a>
+adresine gönder (kart adresi gösterir; e-posta düğmesi yoktur, e-postayı kendin yazarsın); (3) sonra analizi
+<strong>Ayarlar › Gizlilik seçenekleri</strong> bölümünden kapat, yoksa bu cihaz istatistik göndermeye devam eder (bu adım,
+oyunun Gizlilik seçenekleri sunduğu yerlerde gösterilir). Kimlik yalnızca analize izin verildiği sürece gösterilir; bu
+yüzden analizi kapatmadan önce kopyala. Kimliğe bağlı verileri Google Analytics'te, e-postandan sonra en geç bir ay içinde
+sileriz. Google bu verileri 24 saat içinde göstermeyi bırakır ve sonraki 63 gün içinde kalıcı olarak siler. BigQuery'deki
+bölüm istatistiği kopyaları tek tek silinemez: istek gelse de oluşturulduktan en geç 60 gün sonra kendiliğinden silinir. Bu cihazda analiz zaten kapalıysa kart hiçbir veri toplanmadığını söyler;
+kimliğini daha önce bize gönderdiysen o eski veriler yine silinir.</li>
 </ul>
-<p>Oyun ilerlemesini silmek; ses, titreşim, renk körlüğü, hatırlatma, avatar ve çerçeve ayarlarını, gizlilik seçeneklerini
+<p>Oyun verilerini silmek; ses, titreşim, renk körü modu, hatırlatma, avatar ve çerçeve ayarlarını, gizlilik seçeneklerini
 ve Kullanım Koşulları'nı kabul ettiğin bilgisini silmez; iCloud eşitlemesi bölümünde anlatılan nadir durumda okunamayan
 ilerlemenin kopyası da cihazda kalır. Game Center'a daha önce gönderilmiş skorları ve başarımları Apple saklar. Reklam
 şirketlerinin elindeki veriler bu seçeneklerin kapsamında değildir; onlara <a href="#tr-ads">Reklamlar</a> bölümündeki
@@ -666,7 +675,7 @@ etkileyen kararlar vermeyiz.</p>
 <li>Cihazındaki ve iCloud'undaki veriler: sen silene ya da oyunu ve iCloud verilerini silene kadar.</li>
 <li>Analiz verileri: 14 ay ya da silmemizi istersen daha erken.</li>
 <li>BigQuery'deki bölüm istatistiği kopyaları: 60 gün.</li>
-<li>Deneme kimliği: onayını geri çekene ya da verilerini silene kadar.</li>
+<li>Deneme kimliği: onayını geri çekene ya da oyun verilerini silene kadar.</li>
 <li>Destek e-postaları: sana cevap vermek için gerektiği sürece ya da silmemizi isteyene kadar.</li>
 <li>Reklam şirketleri, Apple (Game Center dahil) ve GitHub: kendi politikalarına göre.</li>
 </ul>
@@ -692,9 +701,10 @@ isteme, kullanımını kısıtlama ya da itiraz etme, taşınabilir biçimde alm
 olabilir. Rızanı geri çekmek, önceden yapılanları etkilemez.</p>
 <ul>
 <li><strong>Oyun verileri:</strong> cihazında ve kendi iCloud'unda durur; istediğin zaman kendin silebilirsin (Ayarlar ›
-Verilerimi sil › Oyun ilerlemesi). Kayıtlı oyununun bizde bir kopyası yoktur; istatistikler için bir sonraki maddeye bak.</li>
-<li><strong>Analiz verileri:</strong> silinmesini istemek için eski analiz kimliğini bize gönder (Ayarlar › Verilerimi sil ›
-Analiz verileri). Veriler yalnızca rastgele bir kimliğe bağlı olduğu için onları ancak bu kimlikle bulabiliriz.</li>
+Verilerimi sil › Oyun verileri). Kayıtlı oyununun bizde bir kopyası yoktur; istatistikler için bir sonraki maddeye bak.</li>
+<li><strong>Analiz verileri:</strong> silinmesini istemek için analiz kimliğini bize gönder (Ayarlar › Verilerimi sil ›
+Analiz verileri). Veriler yalnızca rastgele bir kimliğe bağlı olduğu için onları ancak bu kimlikle bulabiliriz. BigQuery'deki
+bölüm istatistiği kopyaları tek tek silinmez; en geç 60 gün içinde kendiliğinden silinir.</li>
 <li><strong>Onay:</strong> Ayarlar › Gizlilik seçenekleri bölümünden değiştir.</li>
 <li><strong>E-postalar:</strong> kopya ya da silme için bize yaz.</li>
 <li><strong>Game Center:</strong> bu verileri Apple tutar; Apple'ın gizlilik politikasına bak.</li>
