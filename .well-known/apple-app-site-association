@@ -26,6 +26,17 @@
             "comment": "Cubico: open the Daily Puzzle, the Star Track or the next level"
           }
         ]
+      },
+      {
+        "appIDs": [
+          "2SQJYR9Z93.com.yigittamer.edgefall"
+        ],
+        "components": [
+          {
+            "/": "/edgefall/open/*",
+            "comment": "Edgefall: open the Daily Puzzle, the Star Track or the next level"
+          }
+        ]
       }
     ]
   }
