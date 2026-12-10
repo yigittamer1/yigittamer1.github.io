@@ -52,7 +52,7 @@
 <body>
 <main>
   <h1 id="en">Support</h1>
-  <p class="updated">Sudoku - Daily Brain Puzzles · Last updated 18 November 2026</p>
+  <p class="updated">Sudoku - Daily Brain Puzzles · Last updated 10 December 2026 (version 1.1.2)</p>
 
   <div class="langbar">
     <a href="#tr">Türkçe</a>
@@ -63,21 +63,20 @@
     <p><strong>Need a hand?</strong> Email
     <a href="mailto:yigittamer99@gmail.com">yigittamer99@gmail.com</a>. One
     person reads it, so please say which iPhone and iOS version you are on —
-    it usually saves a round trip. Sudoku is free and has no in-app purchases,
-    so there are no billing questions to answer; from version 1.1.0 it shows
-    ads.</p>
+    it usually saves a round trip. Sudoku shows ads and has no in-app
+    purchases, so there are no billing questions to answer.</p>
   </div>
 
-  <h2>Are there ads or purchases?</h2>
-  <p>From version 1.1.0 there are ads, but there are
-  no purchases. You'll see a banner while you play, a full-screen ad every now
-  and then when you leave a win screen, and videos you can choose to watch for
-  rewards. Apart from emails you send us, the app itself sends us no data about
-  you;
-  the ad networks do receive technical data such as your IP address, device
-  type and how you interact with ads — see the <a href="./">Privacy Policy</a>.
-  Coins are earned and spent only in the game — there is no way to pay for
-  them.</p>
+  <h2 id="ads">Are there ads or purchases?</h2>
+  <p>There are ads, but there are no purchases. You'll see a banner while you
+  play, a full-screen ad every now and then when you leave a win screen, and
+  videos you can choose to watch for rewards. The ads come from Google AdMob,
+  which also brings in ads from Unity Ads and Liftoff Monetize. Apart from
+  emails you send us and — only if your privacy choices allow it — usage
+  statistics, the app itself sends us no data about you; the ad networks do
+  receive technical data such as your IP address, device type and how you
+  interact with ads — see the <a href="./">Privacy Policy</a>. Coins are earned
+  and spent only in the game — there is no way to pay for them.</p>
   <p><strong>When do ads appear?</strong> A single banner sits at the bottom of
   the game screen while you play (in Free play, the Daily Challenge, the Weekly
   Challenge and the Journey); if no ad is available, its space stays empty.
@@ -88,7 +87,10 @@
   <em>Back to map</em> — and at most once every 5 of those taps. A full-screen
   ad never follows the Daily Challenge, a lost game, or a win screen where you
   took the video that doubles the coins. It never follows the Weekly Challenge
-  either.</p>
+  either. From version 1.1.2 we can space full-screen ads out further, or switch
+  the banner or full-screen ads off, through a game setting read from iCloud;
+  the spacing can only be set between 5 and 20 taps, so full-screen ads never
+  come more often than once every 5.</p>
   <p><strong>Seen an ad that isn't appropriate?</strong> Go to
   Me → Settings → Ad privacy → <em>Report an ad</em>. It opens an email to us
   that you can edit before you send it: a question about which ad it was and
@@ -111,44 +113,53 @@
   still happen whether no video can be shown or you close it early: a Journey
   chest opens with its normal amount, and a Journey level you lost opens again
   (this one without that message).</p>
-  <p><strong>Can I change my ad choice?</strong> Yes. Before you reach the
-  Play tab, the <em>Ads in Sudoku</em> screen asks you to choose Personalized
-  or Limited ads. You can change this at any time in
-  Me → Settings → Ad privacy, where the two choices are
-  <em>Personalized ads</em> and <em>Limited ads</em>. Your new choice applies to ads at the latest the next time you open Sudoku. Both choices show ads
-  just as often. With Personalized, iOS may ask for tracking permission, and
-  the app tells the ad companies you agree to personalized ads only while
-  tracking is allowed for Sudoku in iOS; with Limited, it tells them not to
-  personalize your ads and iOS doesn't ask. With either
-  choice, the ad companies receive technical data such as your IP address,
-  device type and how you interact with ads. There is no setting that turns ads
-  off.</p>
-  <p><strong>What is the tracking permission?</strong> It is iOS asking
-  whether Sudoku may track you. iOS asks only when you choose Personalized
-  ads, and only if it has never asked before; with Limited, iOS never asks.
-  Choosing Limited does not take back a permission you already gave in iOS —
-  to change that, go to iOS Settings → Privacy &amp; Security → Tracking.
-  Limited still tells the ad companies not to personalize your ads, but while
-  that permission stays on, your advertising ID may still be available to them.
-  Your choice in the app and the iOS permission are two separate switches: the
-  iOS permission never changes your choice, and the app tells the ad companies
-  you agree to personalized ads only while both are on. If you say no when iOS
-  asks, or iOS does not allow tracking, your choice still stays Personalized,
-  but the app tells the ad companies that you don't agree until you allow
-  tracking for Sudoku in iOS. If you chose Personalized and turn tracking off
-  in iOS Settings later, your choice stays Personalized, and from the next
-  time you open or return to the app it tells the ad companies that you don't
-  agree; turn tracking back on and it tells them again that you agree. Limited
-  never turns into Personalized by itself, even if tracking is allowed. Me →
-  Settings → Ad privacy shows what is <em>Sent to ad companies now</em> and
-  why; while tracking is off it offers <em>Open Settings</em> and says
-  <em>Tracking is turned off for Sudoku in iOS Settings, so ads stay limited.
-  Your choice stays Personalized and applies again when you turn tracking back
-  on.</em></p>
+  <p><strong>What is the window that asks about ads and data?</strong> It is
+  Google's consent form. From version 1.1.2, in most countries — including the
+  EU, the UK and Türkiye — it appears the first time you open Sudoku, before
+  anything else, and asks whether you agree to the use of your data for ads and
+  for usage statistics. You can agree, or open <em>Manage options</em> to choose
+  for each purpose and each company. Then, only if your answer allows it, Apple
+  asks whether Sudoku may track you; after that comes Sudoku's Terms of Service
+  screen. Ads appear just as often whatever you choose; your answer only decides
+  whether they can be personalized and whether usage statistics are sent. In
+  US states with privacy laws no form appears at the start; you can opt out at
+  any time instead. If you are updating from an earlier version, the old
+  <em>Ads in Sudoku</em> screen is gone and the choice you made there is
+  deleted; Google's form asks you once instead.</p>
+  <p><strong>Can I change my choices?</strong> Yes, at any time: go to
+  Me → Settings → Ad privacy → Privacy choices. It opens Google's form again
+  (or, in US states with privacy laws, the screen where you can opt out of the
+  “sale” or “sharing” of your personal information and of targeted
+  advertising). A change applies to ads at the latest the next time you open
+  Sudoku. If you don't see <em>Privacy choices</em>, write to us. There is no
+  setting that turns ads off.</p>
+  <p><strong>What is the tracking permission?</strong> It is Apple's prompt
+  asking whether Sudoku may track you, so that ads can be personalized with
+  your device's advertising ID. Sudoku shows it only if your answer in Google's
+  form allows it, and iOS shows it only once: if iOS has already asked about
+  Sudoku, for example in an earlier version, it does not ask again. To change
+  your answer, go to iOS Settings → Privacy &amp; Security → Tracking. Saying no
+  never stops the game or its rewards.</p>
+  <p><strong>What are usage statistics?</strong> From version 1.1.2, Sudoku
+  uses Google Analytics for Firebase to count things like puzzles started and
+  finished, hints used, videos watched and screens opened, so that we can make
+  the game better. They are sent only if your choices allow it (in US states
+  with privacy laws, until you opt out), are linked to a random ID — never to
+  your name, email or Game Center name — and contain no puzzle content.
+  Me → Settings → Ad privacy shows whether <em>Usage statistics</em> are
+  <em>On</em> or <em>Off</em>; to change it, use Privacy choices. Delete All
+  Data also resets your usage statistics. The
+  <a href="./#usage-statistics">Privacy Policy</a> lists exactly what is
+  sent.</p>
 
   <h2 id="getting-started">Getting started</h2>
-  <p><strong>What do I see on first launch?</strong> After the Terms of Service
-  and the ad choice comes a short tour — four cards showing where the Journey,
+  <p><strong>What do I see on first launch?</strong> First, in most countries,
+  Google's consent form about ads and usage statistics, and — only if your
+  answer allows it — Apple's tracking prompt (see "What is the window that asks
+  about ads and data?"). If you open Sudoku for the first time without an
+  internet connection, the form can't load; after a short wait the app goes on,
+  and the app requests no ad until the form has been answered. Then come the
+  Terms of Service, and after them a short tour — four cards showing where the Journey,
   the Daily Challenge, the Leaderboards and coins and themes are — then
   <em>How hints work</em>, the three steps of a hint on an example board. Then
   one question: how well you know Sudoku. If you answer <em>I've never played
@@ -156,10 +167,11 @@
   board (the rule, your first number, scanning, notes, mistakes and hints, and
   you're ready), and
   at the end <em>Start your first puzzle</em> opens an Easy one. Every step can
-  be skipped. A player updating from an earlier version is asked to accept the
-  updated Terms of Service (they now include the Weekly Challenge prize rules)
-  and sees the tour and <em>How hints work</em> once, on the first launch after
-  the update.</p>
+  be skipped. A player updating to version 1.1.2 sees Google's consent form
+  once and is asked to accept the updated Terms of Service once (the Privacy
+  Policy changed with the move to Google AdMob and usage statistics). A player
+  who has not seen the tour and <em>How hints work</em> yet (for example when
+  updating from 1.1.0 or earlier) sees them once too.</p>
   <p><strong>Where can I open them again?</strong> On the Me tab, under Rules:
   <em>Sudoku lesson</em> plays the lesson from the start, <em>App tour</em>
   shows the tour, and <em>How hints work</em> shows the three steps of a hint on
@@ -410,8 +422,11 @@
   Magic Pencil charges, colour themes, Journey progress, Daily results,
   Saved Puzzles, your points and how many Weekly Challenges you finished, and clears the coin
   history. It also switches both reminders
-  off — turn them back on in Me → Settings → Notifications. It does not change
-  your other settings (Explain hints among them), your ad choice, your survey
+  off — turn them back on in Me → Settings → Notifications — and resets your
+  usage statistics (a new analytics ID, so later statistics are not linked to
+  earlier ones). It does not change
+  your other settings (Explain hints among them), your choices in Google's
+  consent form or iOS's tracking permission, your survey
   answer, the record that the app tour and How hints work have been shown, your acceptance of
   the Terms of Service, the full-screen ad count, the note that your welcome
   gift has been settled (so the gift is not given again), or this week's Weekly
@@ -437,9 +452,11 @@
   points and this week's Weekly Challenge try (so it counts as used on every
   device).
   What stays on each device: your settings and Appearance, the reminder
-  switches and your ad choice. On a new device set up from scratch, the app
-  shows the Terms of Service, the ad choice, the tour, How hints work and the
-  survey again, and asks for notification permission again.</p>
+  switches and your choices in Google's consent form. On a new device set up
+  from scratch, the app shows Google's consent form, the Terms of Service, the
+  tour, How hints work and the survey again, and asks for notification
+  permission again (iOS asks about tracking again only if it has not asked on
+  that device).</p>
   <p>If this device and iCloud both have a coin balance, the one in iCloud is
   kept; the two are not added together.</p>
 
@@ -552,24 +569,26 @@
   <section lang="tr">
 
   <h1 id="tr">Destek</h1>
-  <p class="updated">Sudoku - Daily Brain Puzzles · Son güncelleme 18 Kasım 2026</p>
+  <p class="updated">Sudoku - Daily Brain Puzzles · Son güncelleme 10 Aralık 2026 (1.1.2 sürümü)</p>
 
   <div class="summary">
     <p><strong>Yardım mı lazım?</strong>
     <a href="mailto:yigittamer99@gmail.com">yigittamer99@gmail.com</a> adresine
     yazın. Gelen postaları tek bir kişi okuyor; hangi iPhone ve iOS sürümünü
-    kullandığınızı yazarsanız genelde bir tur zaman kazandırıyor. Sudoku
-    ücretsiz ve uygulama içi satın alma yok, dolayısıyla ödeme konulu bir soru
-    da olmuyor; 1.1.0 sürümünden itibaren reklam gösteriyor.</p>
+    kullandığınızı yazarsanız genelde bir tur zaman kazandırıyor. Sudoku reklam
+    gösterir ve uygulama içi satın alma yoktur, dolayısıyla ödeme konulu bir soru
+    da olmuyor.</p>
   </div>
 
-  <h2>Reklam veya satın alma var mı?</h2>
-  <p>1.1.0 sürümünden itibaren reklam var, satın
-  alma yok. Oynarken bir banner, kazanma ekranından çıkarken ara sıra tam ekran
-  bir reklam ve ödül için izlemeyi seçebileceğiniz videolar görürsünüz. Bize
-  gönderdiğiniz e-postalar dışında uygulamanın kendisi bize hakkınızda hiçbir
-  veri göndermez; reklam ağları ise IP adresiniz, cihaz türünüz ve
-  reklamlarla nasıl etkileşime girdiğiniz gibi teknik veriler alır — bkz.
+  <h2 id="reklamlar">Reklam veya satın alma var mı?</h2>
+  <p>Reklam var, satın alma yok. Oynarken bir banner, kazanma ekranından
+  çıkarken ara sıra tam ekran bir reklam ve ödül için izlemeyi seçebileceğiniz
+  videolar görürsünüz. Reklamlar Google AdMob üzerinden gelir; AdMob, Unity Ads
+  ve Liftoff Monetize'dan da reklam getirir. Bize gönderdiğiniz e-postalar ve —
+  yalnızca gizlilik seçenekleriniz izin veriyorsa — kullanım istatistikleri
+  dışında uygulamanın kendisi bize hakkınızda hiçbir veri göndermez; reklam
+  ağları ise IP adresiniz, cihaz türünüz ve reklamlarla nasıl etkileşime
+  girdiğiniz gibi teknik veriler alır — bkz.
   <a href="./#tr">Gizlilik Politikası</a>. Coinler yalnızca oyunda kazanılır
   ve harcanır — bunları parayla almanın bir yolu yok.</p>
   <p><strong>Reklamlar ne zaman çıkar?</strong> Serbest oyun, Günlük Meydan
@@ -582,7 +601,11 @@
   5'inde en fazla bir kez. Günlük Meydan Okuma'dan, kaybedilen bir oyundan
   ya da coinleri 2 katına çıkaran videoyu izlediğiniz bir kazanma ekranından
   sonra tam ekran reklam hiç çıkmaz. Haftanın Meydan Okuması'ndan sonra da hiç
-  çıkmaz.</p>
+  çıkmaz. 1.1.2 sürümünden itibaren, iCloud'dan okunan bir oyun ayarıyla tam
+  ekran reklamların arasını daha da açabilir ya da banner'ı veya tam ekran
+  reklamları kapatabiliriz; bu aralık yalnızca 5 ile 20 dokunuş arasında
+  ayarlanabilir, yani tam ekran reklam hiçbir zaman her 5 dokunuşta birden daha
+  sık çıkmaz.</p>
   <p><strong>Uygunsuz bir reklam mı gördünüz?</strong>
   Ben → Ayarlar → Reklam gizliliği → <em>Reklam bildir</em> yolunu kullanın.
   Bu, göndermeden önce düzenleyebileceğiniz, bize gidecek bir e-posta açar:
@@ -606,59 +629,70 @@
   kapatsanız da iki şey yine olur: Yolculuk sandığı normal miktarıyla açılır
   ve kaybettiğiniz bir Yolculuk seviyesi yeniden açılır (bu uyarı
   çıkmadan).</p>
-  <p><strong>Reklam tercihimi değiştirebilir miyim?</strong> Evet. Oyna
-  sekmesine ulaşmadan önce <em>Sudoku'da reklamlar</em> ekranı sizden
-  Kişiselleştirilmiş ya da Sınırlı reklamları seçmenizi ister. Bunu
-  istediğiniz zaman Ben → Ayarlar → Reklam gizliliği bölümünden
-  değiştirebilirsiniz; oradaki iki seçenek şunlardır:
-  <em>Kişiselleştirilmiş reklamlar</em> ve <em>Sınırlı reklamlar</em>. Yeni tercihiniz, en geç Sudoku'yu bir sonraki açışınızda reklamlara uygulanır. İki
-  seçenekte de reklam aynı sıklıkta çıkar. Kişiselleştirilmiş'te iOS takip
-  izni sorabilir ve uygulama reklam şirketlerine kişiselleştirilmiş reklamları
-  kabul ettiğinizi yalnızca iOS'ta Sudoku için takibe izin verildiği sürece
-  bildirir; Sınırlı'da onlara reklamlarınızı kişiselleştirmemelerini söyler ve
-  iOS sormaz. İki seçenekte de reklam
-  şirketleri IP adresiniz, cihaz türünüz ve reklamlarla nasıl etkileşime
-  girdiğiniz gibi teknik veriler alır. Reklamları kapatan bir ayar
-  yoktur.</p>
-  <p><strong>Takip izni nedir?</strong> iOS'un, Sudoku'nun sizi takip
-  etmesine izin verip vermeyeceğinizi sormasıdır. iOS bunu yalnızca
-  Kişiselleştirilmiş reklamları seçtiğinizde ve daha önce hiç sormadıysa
-  sorar; Sınırlı'da iOS hiç sormaz. Sınırlı'yı seçmek, iOS'ta daha önce
-  verdiğiniz izni geri almaz — bunu değiştirmek için
-  iOS Ayarları → Gizlilik ve Güvenlik → Takip bölümüne gidin. Sınırlı yine de
-  reklam şirketlerine reklamlarınızı kişiselleştirmemelerini söyler, ama o izin
-  açık kaldıkça reklam tanıtıcınız onlara hâlâ açık olabilir.
-  Uygulamadaki tercihiniz ile iOS izni iki ayrı anahtardır: iOS izni
-  tercihinizi hiçbir zaman değiştirmez ve uygulama reklam şirketlerine
-  kişiselleştirilmiş reklamları kabul ettiğinizi yalnızca ikisi de açıkken
-  bildirir. iOS sorduğunda hayır derseniz ya da iOS takibe izin vermiyorsa
-  tercihiniz yine Kişiselleştirilmiş olarak kalır, ama iOS'ta Sudoku için
-  takibe izin verene kadar uygulama reklam şirketlerine kabul etmediğinizi
-  bildirir. Kişiselleştirilmiş'i seçtikten sonra takibi iOS Ayarları'nda
-  kapatırsanız tercihiniz Kişiselleştirilmiş olarak kalır ve uygulamayı bir
-  sonraki açışınızdan ya da uygulamaya döndüğünüz andan itibaren uygulama
-  reklam şirketlerine kabul etmediğinizi bildirir; takibi yeniden açarsanız
-  onlara yeniden kabul ettiğinizi bildirir. Sınırlı, takibe izin verilse bile
-  kendiliğinden Kişiselleştirilmiş'e dönmez. Ben → Ayarlar → Reklam gizliliği,
-  <em>Şu an reklam şirketlerine giden</em> değeri ve nedenini gösterir; takip
-  kapalıyken <em>Ayarları aç</em> düğmesi görünür ve şu not çıkar: <em>iOS
-  Ayarları'nda Sudoku için takip kapalı; bu yüzden reklamlar sınırlı kalır.
-  Seçimin Kişiselleştirilmiş reklamlar olarak kalır ve takibi yeniden
-  açtığında tekrar geçerli olur.</em></p>
+  <p><strong>Reklamları ve verileri soran pencere nedir?</strong> Bu,
+  Google'ın onay penceresidir. 1.1.2 sürümünden itibaren AB, Birleşik Krallık ve
+  Türkiye dahil çoğu ülkede Sudoku'yu ilk açtığınızda, her şeyden önce çıkar ve
+  verilerinizin reklam ve kullanım istatistikleri için kullanılmasına izin
+  verip vermediğinizi sorar. İzin verebilir ya da her amaç ve her şirket için
+  ayrı seçim yapmak üzere <em>Seçenekleri yönetin</em>'i açabilirsiniz.
+  Ardından, yalnızca cevabınız buna izin veriyorsa, Apple Sudoku'nun sizi takip
+  edip edemeyeceğini sorar; sonra Sudoku'nun Kullanım Koşulları ekranı gelir. Ne
+  seçerseniz seçin reklamlar aynı sıklıkta çıkar; cevabınız yalnızca
+  reklamların kişiselleştirilip kişiselleştirilemeyeceğini ve kullanım
+  istatistiklerinin gönderilip gönderilmeyeceğini belirler. ABD'de gizlilik
+  yasası olan eyaletlerde açılışta pencere çıkmaz; bunun yerine istediğiniz zaman
+  reddedebilirsiniz. Önceki bir sürümden güncelliyorsanız eski <em>Sudoku'da
+  reklamlar</em> ekranı kalktı ve orada yaptığınız seçim silindi; onun yerine
+  Google'ın penceresi bir kez sorar.</p>
+  <p><strong>Seçimlerimi değiştirebilir miyim?</strong> Evet, istediğiniz
+  zaman: Ben → Ayarlar → Reklam gizliliği → Gizlilik seçenekleri'ne gidin. Bu,
+  Google'ın penceresini yeniden açar (ABD'de gizlilik yasası olan eyaletlerde
+  ise kişisel bilgilerinizin “satılmasını” ya da “paylaşılmasını” ve hedefli
+  reklamı reddedebileceğiniz ekranı). Değişiklik reklamlara en geç Sudoku'yu bir
+  sonraki açışınızda uygulanır. <em>Gizlilik seçenekleri</em>'ni görmüyorsanız
+  bize yazın. Reklamları kapatan bir ayar yoktur.</p>
+  <p><strong>Takip izni nedir?</strong> Apple'ın, reklamların cihazınızın reklam
+  tanıtıcısıyla kişiselleştirilebilmesi için Sudoku'nun sizi takip edip
+  edemeyeceğini soran penceresidir. Sudoku bunu yalnızca Google'ın
+  penceresindeki cevabınız izin veriyorsa gösterir; iOS da yalnızca bir kez
+  gösterir: iOS Sudoku için daha önce, örneğin önceki bir sürümde, sorduysa
+  yeniden sormaz. Cevabınızı değiştirmek için iOS Ayarları → Gizlilik ve
+  Güvenlik → Takip bölümüne gidin. Hayır demek oyunu da ödüllerini de hiçbir
+  zaman durdurmaz.</p>
+  <p><strong>Kullanım istatistikleri nedir?</strong> 1.1.2 sürümünden itibaren
+  Sudoku, oyunu daha iyi hale getirebilmemiz için başlanan ve bitirilen
+  bulmacalar, kullanılan ipuçları, izlenen videolar ve açılan ekranlar gibi
+  şeyleri saymak üzere Google Analytics for Firebase kullanır. Bu istatistikler
+  yalnızca seçimleriniz izin veriyorsa gönderilir (ABD'de gizlilik yasası olan
+  eyaletlerde siz reddedene kadar), adınıza, e-postanıza ya da Game Center
+  adınıza değil rastgele bir kimliğe bağlıdır ve bulmaca içeriği taşımaz.
+  Ben → Ayarlar → Reklam gizliliği, <em>Kullanım istatistikleri</em>'nin
+  <em>Açık</em> mı <em>Kapalı</em> mı olduğunu gösterir; değiştirmek için
+  Gizlilik seçenekleri'ni kullanın. Tüm Verileri Sil, kullanım
+  istatistiklerinizi de sıfırlar. Tam olarak neyin gönderildiği
+  <a href="./#kullanim-istatistikleri">Gizlilik Politikası</a>'nda
+  listelenir.</p>
 
   <h2 id="baslarken">Başlarken</h2>
-  <p><strong>İlk açılışta ne görürüm?</strong> Kullanım Koşulları'ndan ve reklam
-  tercihinden sonra kısa bir tur gelir — Yolculuk'un, Günlük Meydan Okuma'nın,
+  <p><strong>İlk açılışta ne görürüm?</strong> Önce, çoğu ülkede, reklamlar ve
+  kullanım istatistikleriyle ilgili Google'ın onay penceresi ve — yalnızca
+  cevabınız izin veriyorsa — Apple'ın takip penceresi gelir (bkz. "Reklamları ve
+  verileri soran pencere nedir?"). Sudoku'yu ilk kez internet bağlantısı olmadan
+  açarsanız pencere yüklenemez; kısa bir beklemeden sonra uygulama devam eder ve
+  pencere cevaplanana kadar hiçbir reklam istenmez. Sonra Kullanım Koşulları,
+  ardından kısa bir tur gelir — Yolculuk'un, Günlük Meydan Okuma'nın,
   Sıralama'nın ve coinlerle temaların nerede olduğunu gösteren dört kart —
   ardından bir ipucunun üç adımını örnek bir tahtada gösteren <em>İpucu nasıl
   çalışır</em>. Sonra tek bir soru: Sudoku'yu ne kadar bildiğiniz. <em>Hiç Sudoku
   oynamadım</em> derseniz Oyna sekmesinde yeni başlayan dersi açılır: gerçek bir
   tahtada altı kısa adım (kural, ilk rakamınız, tarama, notlar, hatalar ve
   ipucu, hazırsınız); sonunda <em>İlk bulmacayı başlat</em> Kolay bir bulmaca açar. Her adım
-  geçilebilir. Önceki bir sürümden güncelleyen oyuncudan, güncellemeden sonraki ilk
-  açılışta güncellenen Kullanım Koşulları'nı (artık Haftanın Meydan Okuması
-  ödül kurallarını da içerir) kabul etmesi istenir; ardından turu ve
-  <em>İpucu nasıl çalışır</em>'ı bir kez görür.</p>
+  geçilebilir. 1.1.2 sürümüne güncelleyen oyuncu Google'ın onay penceresini bir
+  kez görür ve güncellenen Kullanım Koşulları'nı bir kez kabul etmesi istenir
+  (Gizlilik Politikası, Google AdMob'a ve kullanım istatistiklerine geçişle
+  değişti). Turu ve <em>İpucu nasıl çalışır</em>'ı henüz görmemiş oyuncu
+  (örneğin 1.1.0 ya da daha eski bir sürümden güncelliyorsa) onları da bir kez
+  görür.</p>
   <p><strong>Bunları sonradan nereden açarım?</strong> Ben sekmesinde, Kurallar'ın altında:
   <em>Sudoku dersi</em> dersi baştan oynatır, <em>Uygulama turu</em> turu
   gösterir, <em>İpucu nasıl çalışır</em> bir ipucunun üç adımını örnek bir
@@ -914,8 +948,10 @@
   Yolculuk ilerlemenizi, Günlük sonuçlarınızı, Kayıtlı Bulmacalar'ı,
   puanlarınızı ve bitirdiğiniz Haftanın Meydan Okuması sayısını siler, coin geçmişini
   temizler. İki hatırlatmayı da kapatır — onları
-  Ben → Ayarlar → Bildirimler'den yeniden açın. Diğer ayarlarınızı (İpuçlarını
-  açıkla dahil), reklam tercihinizi, anket cevabınızı, uygulama turunun ve
+  Ben → Ayarlar → Bildirimler'den yeniden açın — ve kullanım istatistiklerinizi
+  sıfırlar (yeni bir analiz kimliği; böylece sonraki istatistikler öncekilere
+  bağlanmaz). Diğer ayarlarınızı (İpuçlarını açıkla dahil), Google'ın onay
+  penceresindeki seçimlerinizi ya da iOS takip iznini, anket cevabınızı, uygulama turunun ve
   İpucu nasıl çalışır'ın gösterildiğine dair kaydı, Kullanım Koşulları'nı kabul ettiğinize dair
   kaydı, tam ekran reklam sayacını, hoş geldin hediyenizin sonuçlandığına
   dair kaydı (hediye yeniden verilmesin diye), bu haftanın Haftanın Meydan Okuması
@@ -943,10 +979,11 @@
   temaları, seriler, Yolculuk ilerlemesi, puanlarınız ve bu haftaki Haftanın
   Meydan Okuması denemeniz (her cihazda kullanılmış sayılsın diye). Her cihazda
   ayrı kalanlar:
-  ayarlarınız ve Görünüm, hatırlatma anahtarları ve reklam tercihiniz.
-  Sıfırdan kurulan yeni bir cihazda uygulama Kullanım Koşulları'nı, reklam
-  tercihini, turu, İpucu nasıl çalışır'ı ve anketi yeniden gösterir; bildirim
-  iznini de yeniden sorar.</p>
+  ayarlarınız ve Görünüm, hatırlatma anahtarları ve Google'ın onay penceresindeki
+  seçimleriniz. Sıfırdan kurulan yeni bir cihazda uygulama Google'ın onay
+  penceresini, Kullanım Koşulları'nı, turu, İpucu nasıl çalışır'ı ve anketi
+  yeniden gösterir; bildirim iznini de yeniden sorar (iOS takibi yalnızca o
+  cihazda daha önce sormadıysa yeniden sorar).</p>
   <p>Bu cihazda ve iCloud'da ayrı birer coin bakiyesi varsa iCloud'daki
   geçerli olur; ikisi toplanmaz.</p>
 
