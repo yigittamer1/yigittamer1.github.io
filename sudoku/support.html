@@ -36,6 +36,15 @@
     padding: 18px 20px; margin-bottom: 8px;
   }
   .summary p { margin: 0; color: var(--ink); font-size: 16px; }
+  .summary h2 { margin: 0 0 8px; font-size: 17px; }
+  .summary ul { margin: 0; }
+  .summary li { color: var(--ink); }
+  .contact-card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+    padding: 16px 18px; margin: 16px 0;
+  }
+  .contact-card p { margin: 4px 0; }
+  .contact-card a.mail { font-size: 17px; font-weight: 650; }
   footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 13.5px; color: var(--ink-2); }
 
   .langbar { display: flex; gap: 10px; margin: 0 0 28px; font-size: 14px; }
@@ -60,97 +69,28 @@
   </div>
 
   <div class="summary">
-    <p><strong>Need a hand?</strong> Email
-    <a href="mailto:yigittamer99@gmail.com">yigittamer99@gmail.com</a>. One
-    person reads it, so please say which iPhone or iPad and iOS version you are on —
-    it usually saves a round trip. Sudoku shows ads and has no in-app
-    purchases, so there are no billing questions to answer.</p>
+    <h2>The short version</h2>
+    <ul>
+      <li>One person makes Sudoku and reads every email.</li>
+      <li>When you write, tell us your iPhone or iPad model, your iOS version,
+      the Sudoku version (iOS Settings → General → iPhone Storage or iPad Storage → Sudoku shows
+      it) and what happened. It usually saves a round trip.</li>
+      <li>Sudoku shows ads and has no in-app purchases, so there are no billing
+      questions to answer.</li>
+      <li>Your progress is saved on your device and in your own iCloud. We
+      never receive it.</li>
+      <li>You can change your privacy choices in Me → Settings → Ad privacy →
+      Privacy choices, and erase your game data with Me → Settings → Delete All
+      Data.</li>
+    </ul>
   </div>
 
-  <h2 id="ads">Are there ads or purchases?</h2>
-  <p>There are ads, but there are no purchases. You'll see a banner while you
-  play, a full-screen ad every now and then when you leave a win screen, and
-  videos you can choose to watch for rewards. The ads come from Google AdMob,
-  which also brings in ads from Unity Ads and Liftoff Monetize. Apart from
-  emails you send us and — only if your privacy choices allow it — usage
-  statistics, the app itself sends us no data about you; the ad networks do
-  receive technical data such as your IP address, device type and how you
-  interact with ads — see the <a href="./">Privacy Policy</a>. Coins are earned
-  and spent only in the game — there is no way to pay for them.</p>
-  <p><strong>When do ads appear?</strong> A single banner sits at the bottom of
-  the game screen while you play (in Free play, the Daily Challenge, the Weekly
-  Challenge and the Journey); if no ad is available, its space stays empty.
-  There is no banner on the Leaderboards, Play, Daily and Me tabs, on the
-  Journey map or in the Shop. A full-screen
-  ad can appear only when you leave a Free play or Journey win screen — with
-  <em>Play Again</em>, <em>Done</em>, <em>Continue the adventure</em> or
-  <em>Back to map</em> — and at most once every 5 of those taps. A full-screen
-  ad never follows the Daily Challenge, a lost game, or a win screen where you
-  took the video that doubles the coins. It never follows the Weekly Challenge
-  either. From version 1.1.2 we can space full-screen ads out further, or switch
-  the banner or full-screen ads off, through a game setting read from iCloud;
-  the spacing can only be set between 5 and 20 taps, so full-screen ads never
-  come more often than once every 5.</p>
-  <p><strong>Seen an ad that isn't appropriate?</strong> Go to
-  Me → Settings → Ad privacy → <em>Report an ad</em>. It opens an email to us
-  that you can edit before you send it: a question about which ad it was and
-  where it appeared, plus the app version, build number and iOS version. How we
-  handle the emails you send us is described in the
-  <a href="./#support-emails">Privacy Policy</a>.</p>
-  <p><strong>What are the videos for?</strong> Watching one is always your
-  choice, and each gives a reward: another hint once your free one is used,
-  one extra life per puzzle when you reach the mistake limit, twice the
-  coins on a win screen, +50 coins in the Shop (up to 5 times a day), a saved
-  streak after a missed day, a doubled Journey chest, a new Free play puzzle in
-  place of one you haven't finished, or a chance to replay a passed Journey
-  level for more trophies. Reopening a Journey
-  level you lost also plays a short video first, but the level opens again
-  either way.</p>
-  <p><strong>A video didn't play.</strong> A reward is given only if you watch
-  the video to the end. If no video can be shown — for example when you are
-  offline — you get no reward, and the app says
-  <em>No video available right now. Please try again later.</em> Two things
-  still happen whether no video can be shown or you close it early: a Journey
-  chest opens with its normal amount, and a Journey level you lost opens again
-  (this one without that message).</p>
-  <p><strong>What is the window that asks about ads and data?</strong> It is
-  Google's consent form. From version 1.1.2, in most countries — including the
-  EU, the UK and Türkiye — it appears the first time you open Sudoku, before
-  anything else, and asks whether you agree to the use of your data for ads and
-  for usage statistics. You can agree, or open <em>Manage options</em> to choose
-  for each purpose and each company. Then, only if your answer allows it, Apple
-  asks whether Sudoku may track you; after that comes Sudoku's Terms of Service
-  screen. Ads appear just as often whatever you choose; your answer only decides
-  whether they can be personalized and whether usage statistics are sent. In
-  US states with privacy laws no form appears at the start; you can opt out at
-  any time instead. If you are updating from an earlier version, the old
-  <em>Ads in Sudoku</em> screen is gone and the choice you made there is
-  deleted; Google's form asks you once instead.</p>
-  <p><strong>Can I change my choices?</strong> Yes, at any time: go to
-  Me → Settings → Ad privacy → Privacy choices. It opens Google's form again
-  (or, in US states with privacy laws, the screen where you can opt out of the
-  “sale” or “sharing” of your personal information and of targeted
-  advertising). A change applies to ads at the latest the next time you open
-  Sudoku. If you don't see <em>Privacy choices</em>, write to us. There is no
-  setting that turns ads off.</p>
-  <p><strong>What is the tracking permission?</strong> It is Apple's prompt
-  asking whether Sudoku may track you, so that ads can be personalized with
-  your device's advertising ID. Sudoku shows it only if your answer in Google's
-  form allows it, and iOS shows it only once: if iOS has already asked about
-  Sudoku, for example in an earlier version, it does not ask again. To change
-  your answer, go to iOS Settings → Privacy &amp; Security → Tracking. Saying no
-  never stops the game or its rewards.</p>
-  <p><strong>What are usage statistics?</strong> From version 1.1.2, Sudoku
-  uses Google Analytics for Firebase to count things like puzzles started and
-  finished, hints used, videos watched and screens opened, so that we can make
-  the game better. They are sent only if your choices allow it (in US states
-  with privacy laws, until you opt out), are linked to a random ID — never to
-  your name, email or Game Center name — and contain no puzzle content.
-  Me → Settings → Ad privacy shows whether <em>Usage statistics</em> are
-  <em>On</em> or <em>Off</em>; to change it, use Privacy choices. Delete All
-  Data also resets your usage statistics. The
-  <a href="./#usage-statistics">Privacy Policy</a> lists exactly what is
-  sent.</p>
+  <div class="contact-card">
+    <p><strong>Write to us</strong></p>
+    <p><a class="mail" href="mailto:yigittamer99@gmail.com?subject=Sudoku%20support">yigittamer99@gmail.com</a></p>
+    <p>We usually answer within a few days. How we handle the emails you send
+    us is described in the <a href="./#support-emails">Privacy Policy</a>.</p>
+  </div>
 
   <h2 id="getting-started">Getting started</h2>
   <p><strong>What do I see on first launch?</strong> First, in most countries,
@@ -422,12 +362,104 @@
   Leaderboards tab. When you first sign in to Game Center, awards you have
   already earned are sent to it without a notification.</p>
 
-  <h2>My progress disappeared</h2>
-  <p>Progress lives in your own private iCloud account. If it is missing on a
+  <h2 id="ads">Ads</h2>
+  <p><strong>Are there ads or purchases?</strong> There are ads, but there are no purchases. You'll see a banner while you
+  play, a full-screen ad every now and then when you leave a win screen, and
+  videos you can choose to watch for rewards. The ads come from Google AdMob,
+  which also brings in ads from Unity Ads and Liftoff Monetize. Apart from
+  emails you send us and — only if your privacy choices allow it — usage
+  statistics, the app itself sends us no data about you; the ad networks do
+  receive technical data such as your IP address, device type and how you
+  interact with ads — see the <a href="./">Privacy Policy</a>. Coins are earned
+  and spent only in the game — there is no way to pay for them.</p>
+  <p><strong>When do ads appear?</strong> A single banner sits at the bottom of
+  the game screen while you play (in Free play, the Daily Challenge, the Weekly
+  Challenge and the Journey); if no ad is available, its space stays empty.
+  There is no banner on the Leaderboards, Play, Daily and Me tabs, on the
+  Journey map or in the Shop. A full-screen
+  ad can appear only when you leave a Free play or Journey win screen — with
+  <em>Play Again</em>, <em>Done</em>, <em>Continue the adventure</em> or
+  <em>Back to map</em> — and at most once every 5 of those taps. A full-screen
+  ad never follows the Daily Challenge, a lost game, or a win screen where you
+  took the video that doubles the coins. It never follows the Weekly Challenge
+  either. From version 1.1.2 we can space full-screen ads out further, or switch
+  the banner or full-screen ads off, through a game setting read from iCloud;
+  the spacing can only be set between 5 and 20 taps, so full-screen ads never
+  come more often than once every 5.</p>
+  <p><strong>Seen an ad that isn't appropriate?</strong> Go to
+  Me → Settings → Ad privacy → <em>Report an ad</em>. It opens an email to us
+  that you can edit before you send it: a question about which ad it was and
+  where it appeared, plus the app version, build number and iOS version. How we
+  handle the emails you send us is described in the
+  <a href="./#support-emails">Privacy Policy</a>.</p>
+  <p><strong>What are the videos for?</strong> Watching one is always your
+  choice, and each gives a reward: another hint once your free one is used,
+  one extra life per puzzle when you reach the mistake limit, twice the
+  coins on a win screen, +50 coins in the Shop (up to 5 times a day), a saved
+  streak after a missed day, a doubled Journey chest, a new Free play puzzle in
+  place of one you haven't finished, or a chance to replay a passed Journey
+  level for more trophies. Reopening a Journey
+  level you lost also plays a short video first, but the level opens again
+  either way.</p>
+  <p><strong>A video didn't play.</strong> A reward is given only if you watch
+  the video to the end. If no video can be shown — for example when you are
+  offline — you get no reward, and the app says
+  <em>No video available right now. Please try again later.</em> Two things
+  still happen whether no video can be shown or you close it early: a Journey
+  chest opens with its normal amount, and a Journey level you lost opens again
+  (this one without that message).</p>
+  <p><strong>Can I turn ads off?</strong> No. Sudoku is paid for by its ads,
+  and there is no setting or purchase that removes them. Videos play only when
+  you choose to watch one. Your privacy choices decide whether ads can be
+  personalized, not how often they appear.</p>
+
+  <h2 id="privacy-choices">Privacy choices and tracking</h2>
+  <p><strong>What is the window that asks about ads and data?</strong> It is
+  Google's consent form. From version 1.1.2, in most countries — including the
+  EU, the UK and Türkiye — it appears the first time you open Sudoku, before
+  anything else, and asks whether you agree to the use of your data for ads and
+  for usage statistics. You can agree, or open <em>Manage options</em> to choose
+  for each purpose and each company. Then, only if your answer allows it, Apple
+  asks whether Sudoku may track you; after that comes Sudoku's Terms of Service
+  screen. Ads appear just as often whatever you choose; your answer only decides
+  whether they can be personalized and whether usage statistics are sent. In
+  US states with privacy laws no form appears at the start; you can opt out at
+  any time instead. If you are updating from an earlier version, the old
+  <em>Ads in Sudoku</em> screen is gone and the choice you made there is
+  deleted; Google's form asks you once instead.</p>
+  <p><strong>Can I change my choices?</strong> Yes, at any time: go to
+  Me → Settings → Ad privacy → Privacy choices. It opens Google's form again
+  (or, in US states with privacy laws, the screen where you can opt out of the
+  “sale” or “sharing” of your personal information and of targeted
+  advertising). A change applies to ads at the latest the next time you open
+  Sudoku. If you don't see <em>Privacy choices</em>, write to us. There is no
+  setting that turns ads off.</p>
+  <p><strong>What is the tracking permission?</strong> It is Apple's prompt
+  asking whether Sudoku may track you, so that ads can be personalized with
+  your device's advertising ID. Sudoku shows it only if your answer in Google's
+  form allows it, and iOS shows it only once: if iOS has already asked about
+  Sudoku, for example in an earlier version, it does not ask again. To change
+  your answer, go to iOS Settings → Privacy &amp; Security → Tracking. Saying no
+  never stops the game or its rewards.</p>
+  <p><strong>What are usage statistics?</strong> From version 1.1.2, Sudoku
+  uses Google Analytics for Firebase to count things like puzzles started and
+  finished, hints used, videos watched and screens opened, so that we can make
+  the game better. They are sent only if your choices allow it (in US states
+  with privacy laws, until you opt out), are linked to a random ID — never to
+  your name, email or Game Center name — and contain no puzzle content.
+  Me → Settings → Ad privacy shows whether <em>Usage statistics</em> are
+  <em>On</em> or <em>Off</em>; to change it, use Privacy choices. Delete All
+  Data also resets your usage statistics. The
+  <a href="./#usage-statistics">Privacy Policy</a> lists exactly what is
+  sent.</p>
+
+  <h2 id="progress">Progress, iCloud and your data</h2>
+  <p><strong>My progress is gone, or did not come to my new device.</strong>
+  Progress lives in your own private iCloud account. If it is missing on a
   new device, check that you are signed in to the <strong>same Apple
   Account</strong> with iCloud turned on. The app works fine with iCloud off,
   but it then keeps everything on that one device only.</p>
-  <p>One case cannot be undone: <strong>Me → Settings → Delete All Data</strong>
+  <p><strong>How do I delete my data?</strong> One case cannot be undone: <strong>Me → Settings → Delete All Data</strong>
   erases your progress on the device and in iCloud, and we keep no copy to
   bring it back.
   It removes your games in progress, statistics and awards, streaks, coins,
@@ -460,7 +492,7 @@
   open it. In both cases progress is saved on this device only for now.
   <em>Progress isn't being saved</em> means storage couldn't be opened on this
   device; restarting the app may fix it.</p>
-  <p>What syncs: games in progress, statistics, Daily results, Saved Puzzles,
+  <p><strong>What syncs?</strong> Games in progress, statistics, Daily results, Saved Puzzles,
   coins, Magic Pencil charges, colour themes, streaks, Journey progress, your
   points and this week's Weekly Challenge try (so it counts as used on every
   device).
@@ -470,7 +502,7 @@
   tour, How hints work and the survey again, and asks for notification
   permission again (iOS asks about tracking again only if it has not asked on
   that device).</p>
-  <p>If this device and iCloud both have a coin balance, the one in iCloud is
+  <p><strong>Two coin balances?</strong> If this device and iCloud both have a coin balance, the one in iCloud is
   kept; the two are not added together.</p>
 
   <h2>Reminders</h2>
@@ -505,7 +537,27 @@
   own switch under it is on. If you used Delete All Data, both reminders were
   switched off — turn them back on there.</p>
 
-  <h2>Something in the game went wrong</h2>
+  <h2>Language and devices</h2>
+  <p><strong>Changing the language.</strong> Sudoku is available in 28
+  languages and uses the language iOS sets for it: English, Български,
+  Català, Čeština, Dansk, Deutsch, Ελληνικά, Español, Suomi, Français,
+  Hrvatski, Magyar, Italiano, 日本語, 한국어, Norsk bokmål, Nederlands, Polski,
+  Português (Brasil), Português (Portugal), Română, Русский, Slovenčina,
+  Svenska, Türkçe, Українська, 简体中文 and 繁體中文. Me → Settings → Language
+  opens Sudoku's page in iOS Settings; choose the language under Language
+  there.
+  iOS restarts the app to apply it.</p>
+  <p><strong>Which devices?</strong> Sudoku runs on iPhone and iPad with iOS 17
+  or later. On iPad it fills the screen in portrait, with the same game and
+  features as on iPhone.</p>
+  <p><strong>Can I play offline?</strong> Yes. Free play, the Daily Challenge
+  and the Journey can be played without an internet connection. Videos and
+  other ads, iCloud sync, Game Center (leaderboards, awards, the Weekly
+  Challenge ranking and its prize), the game settings read from iCloud and
+  Google's consent form need a connection. If no video can be shown, rewards
+  that need one aren't given (see "A video didn't play").</p>
+
+  <h2>Something went wrong</h2>
   <p><strong>A level is locked.</strong> Easy and Medium are open from the
   start. Hard unlocks after 3 Medium wins, Expert after 5 Hard, Master after
   8 Expert and Extreme after 12 Master. Wins in Free play, the Daily Challenge
@@ -553,31 +605,6 @@
   exact board. Journey levels can't be shared: tell us the level number shown
   at the top of the game (<em>Level N</em>).</p>
 
-  <h2>Language and device</h2>
-  <p><strong>Changing the language.</strong> Sudoku is available in 28
-  languages and uses the language iOS sets for it: English, Български,
-  Català, Čeština, Dansk, Deutsch, Ελληνικά, Español, Suomi, Français,
-  Hrvatski, Magyar, Italiano, 日本語, 한국어, Norsk bokmål, Nederlands, Polski,
-  Português (Brasil), Português (Portugal), Română, Русский, Slovenčina,
-  Svenska, Türkçe, Українська, 简体中文 and 繁體中文. Me → Settings → Language
-  opens Sudoku's page in iOS Settings; choose the language under Language
-  there.
-  iOS restarts the app to apply it.</p>
-  <p><strong>Which devices?</strong> Sudoku runs on iPhone and iPad with iOS 17
-  or later. On iPad it fills the screen in portrait, with the same game and
-  features as on iPhone.</p>
-  <p><strong>Can I play offline?</strong> Yes. Free play, the Daily Challenge
-  and the Journey can be played without an internet connection. Videos and
-  other ads, iCloud sync, Game Center (leaderboards, awards, the Weekly
-  Challenge ranking and its prize), the game settings read from iCloud and
-  Google's consent form need a connection. If no video can be shown, rewards
-  that need one aren't given (see "A video didn't play").</p>
-
-  <h2>Anything else</h2>
-  <p><a href="mailto:yigittamer99@gmail.com">yigittamer99@gmail.com</a> — how we
-  handle the emails you send us is described in the
-  <a href="./#support-emails">Privacy Policy</a>.</p>
-
   <h2>About this site</h2>
   <p>This site is hosted on GitHub Pages; GitHub may process visitors' IP
   addresses, for example in its server logs. These pages run no analytics,
@@ -592,106 +619,29 @@
   <p class="updated">Sudoku - Daily Brain Puzzles · Son güncelleme 12 Aralık 2026 (1.1.2 sürümü)</p>
 
   <div class="summary">
-    <p><strong>Yardım mı lazım?</strong>
-    <a href="mailto:yigittamer99@gmail.com">yigittamer99@gmail.com</a> adresine
-    yazın. Gelen postaları tek bir kişi okuyor; hangi iPhone ya da iPad'i ve hangi iOS sürümünü
-    kullandığınızı yazarsanız genelde bir tur zaman kazandırıyor. Sudoku reklam
-    gösterir ve uygulama içi satın alma yoktur, dolayısıyla ödeme konulu bir soru
-    da olmuyor.</p>
+    <h2>Kısacası</h2>
+    <ul>
+      <li>Sudoku'yu tek bir kişi yapıyor ve her e-postayı o okuyor.</li>
+      <li>Yazarken iPhone ya da iPad modelinizi, iOS sürümünüzü, Sudoku
+      sürümünü (iOS Ayarları → Genel → iPhone ya da iPad Saklama Alanı → Sudoku'da
+      görünür) ve ne olduğunu yazın. Genelde bir tur zaman kazandırır.</li>
+      <li>Sudoku reklam gösterir ve uygulama içi satın alma yoktur, dolayısıyla
+      ödeme konulu bir soru da olmuyor.</li>
+      <li>İlerlemeniz cihazınızda ve kendi iCloud'unuzda saklanır. Bize hiç
+      ulaşmaz.</li>
+      <li>Gizlilik seçeneklerinizi Ben → Ayarlar → Reklam gizliliği → Gizlilik
+      seçenekleri'nden değiştirebilir, oyun verilerinizi Ben → Ayarlar → Tüm
+      Verileri Sil ile silebilirsiniz.</li>
+    </ul>
   </div>
 
-  <h2 id="reklamlar">Reklam veya satın alma var mı?</h2>
-  <p>Reklam var, satın alma yok. Oynarken bir banner, kazanma ekranından
-  çıkarken ara sıra tam ekran bir reklam ve ödül için izlemeyi seçebileceğiniz
-  videolar görürsünüz. Reklamlar Google AdMob üzerinden gelir; AdMob, Unity Ads
-  ve Liftoff Monetize'dan da reklam getirir. Bize gönderdiğiniz e-postalar ve —
-  yalnızca gizlilik seçenekleriniz izin veriyorsa — kullanım istatistikleri
-  dışında uygulamanın kendisi bize hakkınızda hiçbir veri göndermez; reklam
-  ağları ise IP adresiniz, cihaz türünüz ve reklamlarla nasıl etkileşime
-  girdiğiniz gibi teknik veriler alır — bkz.
-  <a href="./#tr">Gizlilik Politikası</a>. Coinler yalnızca oyunda kazanılır
-  ve harcanır — bunları parayla almanın bir yolu yok.</p>
-  <p><strong>Reklamlar ne zaman çıkar?</strong> Serbest oyun, Günlük Meydan
-  Okuma, Haftanın Meydan Okuması ve Yolculuk sırasında oyun ekranının altında
-  tek bir banner durur; reklam yoksa yeri boş kalır. Sıralama, Oyna, Günlük ve
-  Ben sekmelerinde, Yolculuk haritasında ve Mağaza'da banner yoktur. Tam ekran reklam yalnızca
-  Serbest oyun ya da Yolculuk kazanma ekranlarından çıkarken
-  (<em>Tekrar Oyna</em>, <em>Bitti</em>, <em>Maceraya devam et</em> ya da
-  <em>Haritaya dön</em> düğmeleriyle) görünebilir; bu dokunuşların her
-  5'inde en fazla bir kez. Günlük Meydan Okuma'dan, kaybedilen bir oyundan
-  ya da coinleri 2 katına çıkaran videoyu izlediğiniz bir kazanma ekranından
-  sonra tam ekran reklam hiç çıkmaz. Haftanın Meydan Okuması'ndan sonra da hiç
-  çıkmaz. 1.1.2 sürümünden itibaren, iCloud'dan okunan bir oyun ayarıyla tam
-  ekran reklamların arasını daha da açabilir ya da banner'ı veya tam ekran
-  reklamları kapatabiliriz; bu aralık yalnızca 5 ile 20 dokunuş arasında
-  ayarlanabilir, yani tam ekran reklam hiçbir zaman her 5 dokunuşta birden daha
-  sık çıkmaz.</p>
-  <p><strong>Uygunsuz bir reklam mı gördünüz?</strong>
-  Ben → Ayarlar → Reklam gizliliği → <em>Reklam bildir</em> yolunu kullanın.
-  Bu, göndermeden önce düzenleyebileceğiniz, bize gidecek bir e-posta açar:
-  hangi reklam olduğunu ve nerede çıktığını soran bir soru ile uygulama sürümü,
-  derleme numarası ve iOS sürümü. Bize gönderdiğiniz e-postaları nasıl
-  işlediğimiz <a href="./#destek-epostalari">Gizlilik Politikası</a>'nda
-  anlatılır.</p>
-  <p><strong>Videolar ne işe yarar?</strong> Video izlemek her zaman sizin
-  seçiminizdir ve her video bir ödül verir: ücretsiz ipucunuz bittikten sonra
-  bir ipucu daha, hata sınırına ulaşınca bulmaca başına bir ekstra can,
-  kazanma ekranında 2 kat coin, Mağaza'da +50 coin (günde en çok 5 kez), bir
-  günü kaçırınca kurtarılmış bir seri, 2 katına çıkan bir Yolculuk sandığı,
-  bitirmediğiniz bir Serbest oyun bulmacasının yerine yeni bir bulmaca ya da
-  geçtiğiniz bir Yolculuk seviyesini tekrar oynayarak daha çok kupa kazanma
-  şansı. Kaybettiğiniz bir Yolculuk seviyesini yeniden açmak da
-  önce kısa bir video oynatır, ama seviye her durumda yeniden açılır.</p>
-  <p><strong>Video açılmadı.</strong> Ödül yalnızca videoyu sonuna kadar
-  izlerseniz verilir. Hiç video gösterilemezse — örneğin çevrimdışıysanız —
-  ödül verilmez ve <em>Şu anda video yok. Lütfen daha sonra tekrar dene.</em>
-  uyarısı çıkar. Hiç video gösterilemese de, videoyu erken
-  kapatsanız da iki şey yine olur: Yolculuk sandığı normal miktarıyla açılır
-  ve kaybettiğiniz bir Yolculuk seviyesi yeniden açılır (bu uyarı
-  çıkmadan).</p>
-  <p><strong>Reklamları ve verileri soran pencere nedir?</strong> Bu,
-  Google'ın onay penceresidir. 1.1.2 sürümünden itibaren AB, Birleşik Krallık ve
-  Türkiye dahil çoğu ülkede Sudoku'yu ilk açtığınızda, her şeyden önce çıkar ve
-  verilerinizin reklam ve kullanım istatistikleri için kullanılmasına izin
-  verip vermediğinizi sorar. İzin verebilir ya da her amaç ve her şirket için
-  ayrı seçim yapmak üzere <em>Seçenekleri yönetin</em>'i açabilirsiniz.
-  Ardından, yalnızca cevabınız buna izin veriyorsa, Apple Sudoku'nun sizi takip
-  edip edemeyeceğini sorar; sonra Sudoku'nun Kullanım Koşulları ekranı gelir. Ne
-  seçerseniz seçin reklamlar aynı sıklıkta çıkar; cevabınız yalnızca
-  reklamların kişiselleştirilip kişiselleştirilemeyeceğini ve kullanım
-  istatistiklerinin gönderilip gönderilmeyeceğini belirler. ABD'de gizlilik
-  yasası olan eyaletlerde açılışta pencere çıkmaz; bunun yerine istediğiniz zaman
-  reddedebilirsiniz. Önceki bir sürümden güncelliyorsanız eski <em>Sudoku'da
-  reklamlar</em> ekranı kalktı ve orada yaptığınız seçim silindi; onun yerine
-  Google'ın penceresi bir kez sorar.</p>
-  <p><strong>Seçimlerimi değiştirebilir miyim?</strong> Evet, istediğiniz
-  zaman: Ben → Ayarlar → Reklam gizliliği → Gizlilik seçenekleri'ne gidin. Bu,
-  Google'ın penceresini yeniden açar (ABD'de gizlilik yasası olan eyaletlerde
-  ise kişisel bilgilerinizin “satılmasını” ya da “paylaşılmasını” ve hedefli
-  reklamı reddedebileceğiniz ekranı). Değişiklik reklamlara en geç Sudoku'yu bir
-  sonraki açışınızda uygulanır. <em>Gizlilik seçenekleri</em>'ni görmüyorsanız
-  bize yazın. Reklamları kapatan bir ayar yoktur.</p>
-  <p><strong>Takip izni nedir?</strong> Apple'ın, reklamların cihazınızın reklam
-  tanıtıcısıyla kişiselleştirilebilmesi için Sudoku'nun sizi takip edip
-  edemeyeceğini soran penceresidir. Sudoku bunu yalnızca Google'ın
-  penceresindeki cevabınız izin veriyorsa gösterir; iOS da yalnızca bir kez
-  gösterir: iOS Sudoku için daha önce, örneğin önceki bir sürümde, sorduysa
-  yeniden sormaz. Cevabınızı değiştirmek için iOS Ayarları → Gizlilik ve
-  Güvenlik → Takip bölümüne gidin. Hayır demek oyunu da ödüllerini de hiçbir
-  zaman durdurmaz.</p>
-  <p><strong>Kullanım istatistikleri nedir?</strong> 1.1.2 sürümünden itibaren
-  Sudoku, oyunu daha iyi hale getirebilmemiz için başlanan ve bitirilen
-  bulmacalar, kullanılan ipuçları, izlenen videolar ve açılan ekranlar gibi
-  şeyleri saymak üzere Google Analytics for Firebase kullanır. Bu istatistikler
-  yalnızca seçimleriniz izin veriyorsa gönderilir (ABD'de gizlilik yasası olan
-  eyaletlerde siz reddedene kadar), adınıza, e-postanıza ya da Game Center
-  adınıza değil rastgele bir kimliğe bağlıdır ve bulmaca içeriği taşımaz.
-  Ben → Ayarlar → Reklam gizliliği, <em>Kullanım istatistikleri</em>'nin
-  <em>Açık</em> mı <em>Kapalı</em> mı olduğunu gösterir; değiştirmek için
-  Gizlilik seçenekleri'ni kullanın. Tüm Verileri Sil, kullanım
-  istatistiklerinizi de sıfırlar. Tam olarak neyin gönderildiği
-  <a href="./#kullanim-istatistikleri">Gizlilik Politikası</a>'nda
-  listelenir.</p>
+  <div class="contact-card">
+    <p><strong>Bize yazın</strong></p>
+    <p><a class="mail" href="mailto:yigittamer99@gmail.com?subject=Sudoku%20destek">yigittamer99@gmail.com</a></p>
+    <p>Genelde birkaç gün içinde cevap veririz. Bize gönderdiğiniz e-postaları
+    nasıl işlediğimiz <a href="./#destek-epostalari">Gizlilik Politikası</a>'nda
+    anlatılır.</p>
+  </div>
 
   <h2 id="baslarken">Başlarken</h2>
   <p><strong>İlk açılışta ne görürüm?</strong> Önce, çoğu ülkede, reklamlar ve
@@ -968,12 +918,113 @@
   sekmesinde bulursunuz. Game Center'a ilk giriş yaptığınızda, daha önce
   kazandığınız ödüller ona bildirimsiz gönderilir.</p>
 
-  <h2>İlerlemem kayboldu</h2>
-  <p>İlerleme kendi özel iCloud hesabınızda durur. Yeni cihazda görünmüyorsa
+  <h2 id="reklamlar">Reklamlar</h2>
+  <p><strong>Reklam veya satın alma var mı?</strong> Reklam var, satın alma yok. Oynarken bir banner, kazanma ekranından
+  çıkarken ara sıra tam ekran bir reklam ve ödül için izlemeyi seçebileceğiniz
+  videolar görürsünüz. Reklamlar Google AdMob üzerinden gelir; AdMob, Unity Ads
+  ve Liftoff Monetize'dan da reklam getirir. Bize gönderdiğiniz e-postalar ve —
+  yalnızca gizlilik seçenekleriniz izin veriyorsa — kullanım istatistikleri
+  dışında uygulamanın kendisi bize hakkınızda hiçbir veri göndermez; reklam
+  ağları ise IP adresiniz, cihaz türünüz ve reklamlarla nasıl etkileşime
+  girdiğiniz gibi teknik veriler alır — bkz.
+  <a href="./#tr">Gizlilik Politikası</a>. Coinler yalnızca oyunda kazanılır
+  ve harcanır — bunları parayla almanın bir yolu yok.</p>
+  <p><strong>Reklamlar ne zaman çıkar?</strong> Serbest oyun, Günlük Meydan
+  Okuma, Haftanın Meydan Okuması ve Yolculuk sırasında oyun ekranının altında
+  tek bir banner durur; reklam yoksa yeri boş kalır. Sıralama, Oyna, Günlük ve
+  Ben sekmelerinde, Yolculuk haritasında ve Mağaza'da banner yoktur. Tam ekran reklam yalnızca
+  Serbest oyun ya da Yolculuk kazanma ekranlarından çıkarken
+  (<em>Tekrar Oyna</em>, <em>Bitti</em>, <em>Maceraya devam et</em> ya da
+  <em>Haritaya dön</em> düğmeleriyle) görünebilir; bu dokunuşların her
+  5'inde en fazla bir kez. Günlük Meydan Okuma'dan, kaybedilen bir oyundan
+  ya da coinleri 2 katına çıkaran videoyu izlediğiniz bir kazanma ekranından
+  sonra tam ekran reklam hiç çıkmaz. Haftanın Meydan Okuması'ndan sonra da hiç
+  çıkmaz. 1.1.2 sürümünden itibaren, iCloud'dan okunan bir oyun ayarıyla tam
+  ekran reklamların arasını daha da açabilir ya da banner'ı veya tam ekran
+  reklamları kapatabiliriz; bu aralık yalnızca 5 ile 20 dokunuş arasında
+  ayarlanabilir, yani tam ekran reklam hiçbir zaman her 5 dokunuşta birden daha
+  sık çıkmaz.</p>
+  <p><strong>Uygunsuz bir reklam mı gördünüz?</strong>
+  Ben → Ayarlar → Reklam gizliliği → <em>Reklam bildir</em> yolunu kullanın.
+  Bu, göndermeden önce düzenleyebileceğiniz, bize gidecek bir e-posta açar:
+  hangi reklam olduğunu ve nerede çıktığını soran bir soru ile uygulama sürümü,
+  derleme numarası ve iOS sürümü. Bize gönderdiğiniz e-postaları nasıl
+  işlediğimiz <a href="./#destek-epostalari">Gizlilik Politikası</a>'nda
+  anlatılır.</p>
+  <p><strong>Videolar ne işe yarar?</strong> Video izlemek her zaman sizin
+  seçiminizdir ve her video bir ödül verir: ücretsiz ipucunuz bittikten sonra
+  bir ipucu daha, hata sınırına ulaşınca bulmaca başına bir ekstra can,
+  kazanma ekranında 2 kat coin, Mağaza'da +50 coin (günde en çok 5 kez), bir
+  günü kaçırınca kurtarılmış bir seri, 2 katına çıkan bir Yolculuk sandığı,
+  bitirmediğiniz bir Serbest oyun bulmacasının yerine yeni bir bulmaca ya da
+  geçtiğiniz bir Yolculuk seviyesini tekrar oynayarak daha çok kupa kazanma
+  şansı. Kaybettiğiniz bir Yolculuk seviyesini yeniden açmak da
+  önce kısa bir video oynatır, ama seviye her durumda yeniden açılır.</p>
+  <p><strong>Video açılmadı.</strong> Ödül yalnızca videoyu sonuna kadar
+  izlerseniz verilir. Hiç video gösterilemezse — örneğin çevrimdışıysanız —
+  ödül verilmez ve <em>Şu anda video yok. Lütfen daha sonra tekrar dene.</em>
+  uyarısı çıkar. Hiç video gösterilemese de, videoyu erken
+  kapatsanız da iki şey yine olur: Yolculuk sandığı normal miktarıyla açılır
+  ve kaybettiğiniz bir Yolculuk seviyesi yeniden açılır (bu uyarı
+  çıkmadan).</p>
+  <p><strong>Reklamları kapatabilir miyim?</strong> Hayır. Sudoku'nun
+  masrafını reklamları karşılar; onları kaldıran bir ayar ya da satın alma
+  yoktur. Videolar yalnızca siz izlemeyi seçtiğinizde oynar. Gizlilik
+  seçimleriniz reklamların ne sıklıkta çıkacağını değil, kişiselleştirilip
+  kişiselleştirilemeyeceğini belirler.</p>
+
+  <h2 id="gizlilik-secenekleri">Gizlilik seçenekleri ve takip</h2>
+  <p><strong>Reklamları ve verileri soran pencere nedir?</strong> Bu,
+  Google'ın onay penceresidir. 1.1.2 sürümünden itibaren AB, Birleşik Krallık ve
+  Türkiye dahil çoğu ülkede Sudoku'yu ilk açtığınızda, her şeyden önce çıkar ve
+  verilerinizin reklam ve kullanım istatistikleri için kullanılmasına izin
+  verip vermediğinizi sorar. İzin verebilir ya da her amaç ve her şirket için
+  ayrı seçim yapmak üzere <em>Seçenekleri yönetin</em>'i açabilirsiniz.
+  Ardından, yalnızca cevabınız buna izin veriyorsa, Apple Sudoku'nun sizi takip
+  edip edemeyeceğini sorar; sonra Sudoku'nun Kullanım Koşulları ekranı gelir. Ne
+  seçerseniz seçin reklamlar aynı sıklıkta çıkar; cevabınız yalnızca
+  reklamların kişiselleştirilip kişiselleştirilemeyeceğini ve kullanım
+  istatistiklerinin gönderilip gönderilmeyeceğini belirler. ABD'de gizlilik
+  yasası olan eyaletlerde açılışta pencere çıkmaz; bunun yerine istediğiniz zaman
+  reddedebilirsiniz. Önceki bir sürümden güncelliyorsanız eski <em>Sudoku'da
+  reklamlar</em> ekranı kalktı ve orada yaptığınız seçim silindi; onun yerine
+  Google'ın penceresi bir kez sorar.</p>
+  <p><strong>Seçimlerimi değiştirebilir miyim?</strong> Evet, istediğiniz
+  zaman: Ben → Ayarlar → Reklam gizliliği → Gizlilik seçenekleri'ne gidin. Bu,
+  Google'ın penceresini yeniden açar (ABD'de gizlilik yasası olan eyaletlerde
+  ise kişisel bilgilerinizin “satılmasını” ya da “paylaşılmasını” ve hedefli
+  reklamı reddedebileceğiniz ekranı). Değişiklik reklamlara en geç Sudoku'yu bir
+  sonraki açışınızda uygulanır. <em>Gizlilik seçenekleri</em>'ni görmüyorsanız
+  bize yazın. Reklamları kapatan bir ayar yoktur.</p>
+  <p><strong>Takip izni nedir?</strong> Apple'ın, reklamların cihazınızın reklam
+  tanıtıcısıyla kişiselleştirilebilmesi için Sudoku'nun sizi takip edip
+  edemeyeceğini soran penceresidir. Sudoku bunu yalnızca Google'ın
+  penceresindeki cevabınız izin veriyorsa gösterir; iOS da yalnızca bir kez
+  gösterir: iOS Sudoku için daha önce, örneğin önceki bir sürümde, sorduysa
+  yeniden sormaz. Cevabınızı değiştirmek için iOS Ayarları → Gizlilik ve
+  Güvenlik → Takip bölümüne gidin. Hayır demek oyunu da ödüllerini de hiçbir
+  zaman durdurmaz.</p>
+  <p><strong>Kullanım istatistikleri nedir?</strong> 1.1.2 sürümünden itibaren
+  Sudoku, oyunu daha iyi hale getirebilmemiz için başlanan ve bitirilen
+  bulmacalar, kullanılan ipuçları, izlenen videolar ve açılan ekranlar gibi
+  şeyleri saymak üzere Google Analytics for Firebase kullanır. Bu istatistikler
+  yalnızca seçimleriniz izin veriyorsa gönderilir (ABD'de gizlilik yasası olan
+  eyaletlerde siz reddedene kadar), adınıza, e-postanıza ya da Game Center
+  adınıza değil rastgele bir kimliğe bağlıdır ve bulmaca içeriği taşımaz.
+  Ben → Ayarlar → Reklam gizliliği, <em>Kullanım istatistikleri</em>'nin
+  <em>Açık</em> mı <em>Kapalı</em> mı olduğunu gösterir; değiştirmek için
+  Gizlilik seçenekleri'ni kullanın. Tüm Verileri Sil, kullanım
+  istatistiklerinizi de sıfırlar. Tam olarak neyin gönderildiği
+  <a href="./#kullanim-istatistikleri">Gizlilik Politikası</a>'nda
+  listelenir.</p>
+
+  <h2 id="ilerleme">İlerleme, iCloud ve verileriniz</h2>
+  <p><strong>İlerlemem kayboldu ya da yeni cihazıma gelmedi.</strong>
+  İlerleme kendi özel iCloud hesabınızda durur. Yeni cihazda görünmüyorsa
   <strong>aynı Apple Hesabına</strong> giriş yaptığınızdan ve iCloud'un açık
   olduğundan emin olun. Uygulama iCloud kapalıyken de sorunsuz çalışır ama o
   zaman her şeyi yalnızca o tek cihazda tutar.</p>
-  <p>Geri alınamayan bir durum var: <strong>Ben → Ayarlar → Tüm Verileri Sil</strong>
+  <p><strong>Verilerimi nasıl silerim?</strong> Geri alınamayan bir durum var: <strong>Ben → Ayarlar → Tüm Verileri Sil</strong>
   ilerlemenizi hem cihazdan hem iCloud'dan siler ve geri getirebileceğimiz bir
   kopyamız yok.
   Bu işlem devam eden oyunlarınızı, istatistiklerinizi ve ödüllerinizi,
@@ -1008,7 +1059,7 @@
   yalnızca bu cihazda saklanır. <em>İlerleme kaydedilmiyor</em>, depolamanın
   bu cihazda açılamadığı anlamına gelir; uygulamayı yeniden başlatmak sorunu
   çözebilir.</p>
-  <p>iCloud üzerinden senkronlananlar: devam eden oyunlar, istatistikler, Günlük
+  <p><strong>Neler senkronlanır?</strong> iCloud üzerinden senkronlananlar: devam eden oyunlar, istatistikler, Günlük
   sonuçları, Kayıtlı Bulmacalar, coinler, Sihirli Kalem hakları, renk
   temaları, seriler, Yolculuk ilerlemesi, puanlarınız ve bu haftaki Haftanın
   Meydan Okuması denemeniz (her cihazda kullanılmış sayılsın diye). Her cihazda
@@ -1018,7 +1069,7 @@
   penceresini, Kullanım Koşulları'nı, turu, İpucu nasıl çalışır'ı ve anketi
   yeniden gösterir; bildirim iznini de yeniden sorar (iOS takibi yalnızca o
   cihazda daha önce sormadıysa yeniden sorar).</p>
-  <p>Bu cihazda ve iCloud'da ayrı birer coin bakiyesi varsa iCloud'daki
+  <p><strong>İki coin bakiyesi mi var?</strong> Bu cihazda ve iCloud'da ayrı birer coin bakiyesi varsa iCloud'daki
   geçerli olur; ikisi toplanmaz.</p>
 
   <h2>Hatırlatmalar</h2>
@@ -1055,7 +1106,27 @@
   anahtarının açık olduğundan emin olun. Tüm Verileri Sil'i kullandıysanız iki
   hatırlatma da kapanmıştır — onları orada yeniden açın.</p>
 
-  <h2>Oyunda bir şey ters gitti</h2>
+  <h2>Dil ve cihazlar</h2>
+  <p><strong>Dili değiştirmek.</strong> Sudoku 28 dilde kullanılabilir ve
+  iOS'un onun için belirlediği dili kullanır: English, Български, Català,
+  Čeština, Dansk, Deutsch, Ελληνικά, Español, Suomi, Français, Hrvatski,
+  Magyar, Italiano, 日本語, 한국어, Norsk bokmål, Nederlands, Polski,
+  Português (Brasil), Português (Portugal), Română, Русский, Slovenčina,
+  Svenska, Türkçe, Українська, 简体中文 ve 繁體中文. Ben → Ayarlar → Dil, iOS
+  Ayarları'nda Sudoku'nun sayfasını açar; dili oradaki Dil satırından seçin.
+  iOS, uygulanması için uygulamayı yeniden başlatır.</p>
+  <p><strong>Hangi cihazlar?</strong> Sudoku, iOS 17 ya da üstü yüklü iPhone ve
+  iPad'de çalışır. iPad'de dikey olarak tüm ekranı kaplar; oyun ve özellikler
+  iPhone'dakiyle aynıdır.</p>
+  <p><strong>İnternetsiz oynayabilir miyim?</strong> Evet. Serbest oyun,
+  Günlük Meydan Okuma ve Yolculuk internet bağlantısı olmadan oynanabilir.
+  Videolar ve diğer reklamlar, iCloud senkronu, Game Center (sıralamalar,
+  ödüller, Haftanın Meydan Okuması sıralaması ve ödülü), iCloud'dan okunan
+  oyun ayarları ve Google'ın onay penceresi için bağlantı gerekir. Hiçbir
+  video gösterilemezse, video gerektiren ödüller verilmez (bkz. "Video
+  açılmadı").</p>
+
+  <h2>Bir sorun çıktı</h2>
   <p><strong>Bir seviye kilitli.</strong> Kolay ve Orta baştan açıktır. Zor 3
   Orta galibiyetinden, Uzman 5 Zor'dan, Usta 8 Uzman'dan, Aşırı 12 Usta'dan
   sonra açılır. Serbest oyun, Günlük Meydan Okuma ve Haftanın Meydan Okuması
@@ -1105,36 +1176,12 @@
   hangi tahta olduğunu gösteriyor. Yolculuk seviyeleri paylaşılamaz: oyunun
   üstünde yazan seviye numarasını (<em>Seviye N</em>) bize yazın.</p>
 
-  <h2>Dil ve cihaz</h2>
-  <p><strong>Dili değiştirmek.</strong> Sudoku 28 dilde kullanılabilir ve
-  iOS'un onun için belirlediği dili kullanır: English, Български, Català,
-  Čeština, Dansk, Deutsch, Ελληνικά, Español, Suomi, Français, Hrvatski,
-  Magyar, Italiano, 日本語, 한국어, Norsk bokmål, Nederlands, Polski,
-  Português (Brasil), Português (Portugal), Română, Русский, Slovenčina,
-  Svenska, Türkçe, Українська, 简体中文 ve 繁體中文. Ben → Ayarlar → Dil, iOS
-  Ayarları'nda Sudoku'nun sayfasını açar; dili oradaki Dil satırından seçin.
-  iOS, uygulanması için uygulamayı yeniden başlatır.</p>
-  <p><strong>Hangi cihazlar?</strong> Sudoku, iOS 17 ya da üstü yüklü iPhone ve
-  iPad'de çalışır. iPad'de dikey olarak tüm ekranı kaplar; oyun ve özellikler
-  iPhone'dakiyle aynıdır.</p>
-  <p><strong>İnternetsiz oynayabilir miyim?</strong> Evet. Serbest oyun,
-  Günlük Meydan Okuma ve Yolculuk internet bağlantısı olmadan oynanabilir.
-  Videolar ve diğer reklamlar, iCloud senkronu, Game Center (sıralamalar,
-  ödüller, Haftanın Meydan Okuması sıralaması ve ödülü), iCloud'dan okunan
-  oyun ayarları ve Google'ın onay penceresi için bağlantı gerekir. Hiçbir
-  video gösterilemezse, video gerektiren ödüller verilmez (bkz. "Video
-  açılmadı").</p>
-
-  <h2>Başka bir konu</h2>
-  <p><a href="mailto:yigittamer99@gmail.com">yigittamer99@gmail.com</a> — bize
-  gönderdiğiniz e-postaları nasıl işlediğimiz
-  <a href="./#destek-epostalari">Gizlilik Politikası</a>'nda anlatılır.</p>
-
   <h2>Bu site hakkında</h2>
   <p>Bu site GitHub Pages'te barınır; GitHub ziyaretçilerin IP adreslerini,
   örneğin sunucu kayıtlarında, işleyebilir. Bu sayfalar analitik çalıştırmaz,
   çerez bırakmaz ve başka web sitelerinden yazı tipi, betik ya da başka bir
   dosya yüklemez.</p>
+
   </section>
 
   <footer>

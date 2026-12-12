@@ -38,6 +38,7 @@
   .summary p { margin: 0; color: var(--ink); font-size: 16px; }
   .summary ul { margin: 10px 0 0; }
   .summary li { color: var(--ink); font-size: 15.5px; }
+  .summary h2 { margin: 0 0 8px; font-size: 17px; }
   .table-scroll {
     overflow-x: auto; margin: 12px 0; border: 1px solid var(--line);
     border-radius: 10px; background: var(--card);
@@ -49,6 +50,7 @@
   }
   th { color: var(--ink); font-weight: 650; background: var(--page); }
   tr:last-child td { border-bottom: 0; }
+  table.wide { min-width: 880px; }
   footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 13.5px; color: var(--ink-2); }
 
   .langbar { display: flex; gap: 10px; margin: 0 0 28px; font-size: 14px; }
@@ -76,7 +78,7 @@
   </div>
 
   <div class="summary">
-    <p><strong>The short version:</strong></p>
+    <h2>The short version</h2>
     <ul>
       <li>There is no account, and your puzzles and progress are never sent to
       us. They sync to your own private iCloud account, which we cannot
@@ -127,6 +129,30 @@
   telling us who you are. Sudoku has no server of its own. Signing in to Apple's
   Game Center is optional (see Game Center); Game Center uses your Apple
   Account, not an account we create.</p>
+
+  <h2 id="data-at-a-glance">What data, where it is kept, why and for how long</h2>
+  <p>Each kind of data in one place: what it is, who receives it, where it is
+  kept, why, on what legal basis (where the EU or UK GDPR or a similar law
+  applies) and for how long. The sections below give the details.</p>
+  <div class="table-scroll" role="region" aria-label="Data at a glance" tabindex="0">
+  <table class="wide">
+    <tr><th>Data</th><th>Who receives it</th><th>Where it is kept</th><th>Why</th><th>Legal basis</th><th>How long</th></tr>
+    <tr><td><strong>Your game data</strong>: games in progress, Saved Puzzles, Daily Challenge results, statistics and awards, streaks, Journey progress, coins, Magic Pencil charges, colour themes, points and your Weekly Challenge try</td><td>Nobody but Apple, which stores your iCloud. Never us</td><td>On your device and, if you are signed in to iCloud, in your own private iCloud (CloudKit and iCloud Key-Value Storage)</td><td>To run the game and bring your progress to your other devices</td><td>Needed to provide the app (contract)</td><td>Until you use Delete All Data, or delete the app and its iCloud data</td></tr>
+    <tr><td><strong>Settings and app records</strong>: your settings, survey answer, which Terms you accepted, notification and rating records, the full-screen ad count, the last game settings read</td><td>Nobody</td><td>On this device only</td><td>To make the app work the way you set it</td><td>Needed to provide the app (contract)</td><td>Until you delete the app; Delete All Data leaves most of them (see Deleting your data)</td></tr>
+    <tr><td><strong>Your choices in Google's consent form</strong></td><td>Google's consent software, which receives technical device and app details and your IP address to show the form</td><td>On your device</td><td>To ask for, record and respect your choices</td><td>Our legal duty to ask for consent (legal obligation)</td><td>Until you change them or delete the app</td></tr>
+    <tr><td><strong>Game settings record</strong>, the same for every player</td><td>Nothing about you is sent; the app only reads it</td><td>Apple's iCloud public database; the last copy read on your device</td><td>To space out or switch off ads</td><td>Not personal data</td><td>The copy is replaced at the next read</td></tr>
+    <tr><td><strong>Game Center</strong>, only if you sign in: scores, award progress and your Weekly Challenge time, with your Game Center player identity</td><td>Apple, which shows them to other players with your Game Center name</td><td>Apple's Game Center</td><td>Leaderboards, awards, the Weekly Challenge and its prize</td><td>Needed to provide the features you choose to use (contract)</td><td>Kept by Apple under its policy; Delete All Data does not remove them</td></tr>
+    <tr><td><strong>Ad data</strong>: device and app details, IP address and approximate location, IDFV and identifiers the ad software creates, the advertising identifier (IDFA) only if you allow tracking, how you interact with ads, crash and performance data of the ad software</td><td>Google AdMob, Unity Ads and Liftoff Monetize; through Google, ad companies that bid to show an ad (listed under <em>Manage options</em>)</td><td>Their own servers, also outside your country, including the United States</td><td>To show and measure ads and prevent fraud; personalized ads only with your consent</td><td>Your consent for storing and reading information on your device, for personalized ads and for the IDFA; our legitimate interest for non-personalized ads and fraud prevention</td><td>Under each company's own policy</td></tr>
+    <tr><td><strong>Usage statistics</strong>: the events listed under Usage statistics, a random app instance ID, the app and iOS version, the device language and an approximate country</td><td>Google (Google Analytics for Firebase), on our behalf; we see them in Google Analytics</td><td>Google's servers, also in the United States</td><td>To improve the game</td><td>Your consent (in US states with privacy laws, until you opt out)</td><td>Up to 14 months after your last use of the app; Delete All Data starts a new, unlinked ID</td></tr>
+    <tr><td><strong>Reminders</strong></td><td>Nobody; iOS shows them</td><td>Scheduled on your device</td><td>To remind you to play, if you want</td><td>Your permission in iOS</td><td>Until you turn them off</td></tr>
+    <tr><td><strong>Shared puzzle links</strong>: a puzzle number and a difficulty</td><td>Whoever you send them to. Never us</td><td>Wherever you send them</td><td>So a friend can play the same puzzle</td><td>You choose to send them</td><td>We never receive them</td></tr>
+    <tr><td><strong>Support emails</strong> and <em>Report an ad</em>: your email address, your message and, for Report an ad, the app version, build number and iOS version</td><td>Us; delivered and stored by our email provider (Google)</td><td>Our mailbox</td><td>To answer you</td><td>Our legitimate interest in answering the people who write to us</td><td>As long as we need them to answer you, or until you ask us to delete them</td></tr>
+    <tr><td><strong>Visits to these pages</strong> and the shared-puzzle page: IP address and connection details</td><td>GitHub (GitHub Pages)</td><td>GitHub's servers</td><td>To publish these pages</td><td>Our legitimate interest in publishing them</td><td>Under GitHub's policy</td></tr>
+  </table>
+  </div>
+  <p>We do not receive your game data, settings, reminders or shared links.
+  Apart from support emails and, if your choices allow it, the pseudonymous
+  usage statistics, we hold no personal data of our own.</p>
 
   <h2>What stays on your device</h2>
   <ul>
@@ -224,44 +250,6 @@
   to it, and no iCloud sign-in is needed to read it; Apple only sees the request
   itself, like any connection to its servers. The last values read are kept on
   your device so the app works offline.</p>
-
-  <h2 id="game-center">Game Center</h2>
-  <p>Sudoku can use Apple's Game Center for its leaderboards, awards and the
-  Weekly Challenge. Game Center is optional. When the main screen first opens,
-  the app checks quietly whether you are signed in to Game Center on this
-  device; if you are not, nothing appears and nothing is sent. You can sign in
-  from Me → Game Center or the Leaderboards tab, and sign out in iOS Settings →
-  Game Center.</p>
-  <p>While you are signed in, the app sends Game Center:</p>
-  <ul>
-    <li>your scores for its leaderboards: the points you won today, this week
-    and this month, your All-Time Score, your Journey trophies, your Journey
-    level, your longest streak and your Weekly Challenge time;</li>
-    <li>your progress on the 40 awards, which are also Game Center
-    achievements.</li>
-  </ul>
-  <p>It sends them when you first sign in — including scores and awards you
-  earned before, in any earlier version — then after each win and when you open
-  or return to the app; the app also sends your Weekly Challenge time when it
-  shows your Weekly Challenge rank.
-  On iOS 26 and later, after finishing the Weekly Challenge you can tap
-  Challenge a Friend: this opens Apple's own Game Center challenge screen, and
-  any invitation is sent by Apple to the friends you pick there. Game
-  Center is Apple's service: Apple links these scores to your Game Center
-  profile and shows them to other players with your Game Center name, and it
-  handles this data under its own terms and
-  <a href="https://www.apple.com/legal/privacy/">privacy policy</a>. To show
-  the leaderboards, the app loads from Game Center the names, pictures and
-  scores of other players and your own rank; it shows them and does not keep
-  them. When you open the Leaderboards tab, it asks Game Center which week it
-  is, so that a changed device clock cannot open another week's Weekly
-  Challenge, and before sending a Weekly Challenge time it checks that Game
-  Center's week has not already ended. When a week ends, it asks Game Center
-  for your rank in that week's Weekly Challenge, to pay the prize. We do not receive your Game Center data
-  from Apple; like any player, we can only see the leaderboards that Game Center
-  shows. Your Game Center name and ID are never sent to the ad companies or to
-  our usage statistics. If you are not signed in, none of this is sent and the
-  rest of the app works as before.</p>
 
   <h2 id="advertising">Advertising</h2>
   <p>Sudoku is paid for by ads. The app shows a banner at the bottom of the game
@@ -435,6 +423,93 @@
   <a href="https://firebase.google.com/support/privacy">Privacy and security in Firebase</a>
   and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 
+  <h2 id="game-center">Game Center</h2>
+  <p>Sudoku can use Apple's Game Center for its leaderboards, awards and the
+  Weekly Challenge. Game Center is optional. When the main screen first opens,
+  the app checks quietly whether you are signed in to Game Center on this
+  device; if you are not, nothing appears and nothing is sent. You can sign in
+  from Me → Game Center or the Leaderboards tab, and sign out in iOS Settings →
+  Game Center.</p>
+  <p>While you are signed in, the app sends Game Center:</p>
+  <ul>
+    <li>your scores for its leaderboards: the points you won today, this week
+    and this month, your All-Time Score, your Journey trophies, your Journey
+    level, your longest streak and your Weekly Challenge time;</li>
+    <li>your progress on the 40 awards, which are also Game Center
+    achievements.</li>
+  </ul>
+  <p>It sends them when you first sign in — including scores and awards you
+  earned before, in any earlier version — then after each win and when you open
+  or return to the app; the app also sends your Weekly Challenge time when it
+  shows your Weekly Challenge rank.
+  On iOS 26 and later, after finishing the Weekly Challenge you can tap
+  Challenge a Friend: this opens Apple's own Game Center challenge screen, and
+  any invitation is sent by Apple to the friends you pick there. Game
+  Center is Apple's service: Apple links these scores to your Game Center
+  profile and shows them to other players with your Game Center name, and it
+  handles this data under its own terms and
+  <a href="https://www.apple.com/legal/privacy/">privacy policy</a>. To show
+  the leaderboards, the app loads from Game Center the names, pictures and
+  scores of other players and your own rank; it shows them and does not keep
+  them. When you open the Leaderboards tab, it asks Game Center which week it
+  is, so that a changed device clock cannot open another week's Weekly
+  Challenge, and before sending a Weekly Challenge time it checks that Game
+  Center's week has not already ended. When a week ends, it asks Game Center
+  for your rank in that week's Weekly Challenge, to pay the prize. We do not receive your Game Center data
+  from Apple; like any player, we can only see the leaderboards that Game Center
+  shows. Your Game Center name and ID are never sent to the ad companies or to
+  our usage statistics. If you are not signed in, none of this is sent and the
+  rest of the app works as before.</p>
+
+  <h2 id="reminders">Reminders</h2>
+  <p>Reminders are optional. The app asks iOS for notification permission
+  <strong>at most once</strong>, normally the first time you reach the Play tab
+  after the first-launch screens — or, if you answered the survey with
+  <em>I've never played Sudoku</em>, once you close the beginner lesson that
+  opens then. If that has not happened, a one-time <em>Remind Me</em> card
+  after a win, or the top row in Me → Settings → Notifications, can ask
+  instead. iOS itself shows its question only once, and you can say no; saying
+  no changes nothing else in the app. If you say yes, both reminders are
+  switched on.</p>
+  <p>You can change the answer at any time. In the app,
+  Me → Settings → Notifications has a top row that shows whether iOS currently allows
+  notifications for Sudoku and takes you to the app's page in iOS Settings, where
+  the answer is changed — iOS lets an app ask only once, so only iOS can change it.
+  The two reminders sit under that row and <strong>follow it</strong>: they switch
+  on when iOS allows notifications and off when it does not, and while iOS allows
+  them you can turn each reminder off on its own.</p>
+  <p>There are two: the <strong>Daily reminder at 10:00</strong> to solve a puzzle,
+  and the <strong>Evening message at 18:00</strong> that says either that your
+  streak ends at midnight (if you have a streak) or that you can start one (if you
+  do not). On a day you have already finished a Daily Challenge or a Journey
+  level, the Daily reminder still comes, with a gentler "one more?" instead.
+  The Evening message does the same only if you finished a Daily Challenge,
+  because only the Daily counts toward your streak.
+  If you stop opening the app, one more reminder comes at 18:00 on the days that
+  fall 5, 8, 11, 20 and 29 days after the day you last opened it, and none
+  after that; these follow the Evening message switch. They are scheduled
+  <strong>on your device</strong>, a few days ahead at a time. Reminders involve no
+  server, and nothing about your play is sent anywhere for them. If your choices
+  allow usage statistics, they only count your answer to the notification
+  question and whether you opened the app from a reminder.</p>
+
+  <h2 id="links">Links into the game</h2>
+  <p>When you share a puzzle, the app makes a link to
+  <code>yigittamer1.github.io/sudoku/p/</code> that holds only a puzzle number
+  and a difficulty; it goes wherever you choose to send it through the iOS
+  share sheet. Sharing your stats makes an image with your total score, streak,
+  games won and best time instead; it holds no link.</p>
+  <p>If someone opens a shared link and has Sudoku, iOS opens the puzzle in the
+  app directly. If they do not, their browser loads the shared-puzzle page from
+  this site (see This website): it shows the puzzle's difficulty and a link to
+  the App Store, and on iPhone it moves on to the App Store after a few seconds
+  unless they tap <em>I already have the app</em>, which opens the puzzle in
+  Sudoku. The page's own small script reads only the link and the browser's
+  language; it sets no cookies, stores nothing, sends nothing anywhere and
+  loads nothing from other websites. Opening a shared puzzle sends us nothing;
+  if your choices allow usage statistics, they record only that a shared link
+  was opened and its difficulty.</p>
+
   <h2>Sudoku's App Store privacy label</h2>
   <p>Sudoku's privacy manifest, and its privacy label on the App Store, list the
   data collected through the app. Apart from User ID and Customer Support, it is
@@ -481,7 +556,7 @@
   <table>
     <tr><th>Permission</th><th>Why</th><th>When it is asked</th><th>If you say no</th></tr>
     <tr><td>Tracking (Apple's App Tracking Transparency)</td><td>Personalized ads with your advertising identifier</td><td>Once, after Google's consent form if it is shown, and only if your choices allow it</td><td>The game and its ads work; no advertising identifier is shared</td></tr>
-    <tr><td>Notifications</td><td>The two reminders</td><td>At most once — see Notifications</td><td>No reminders; everything else works</td></tr>
+    <tr><td>Notifications</td><td>The two reminders</td><td>At most once — see Reminders</td><td>No reminders; everything else works</td></tr>
   </table>
   </div>
   <p>The app asks for no other permissions. It does not ask for contacts, photos,
@@ -506,85 +581,6 @@
   <p>The reminders are different: they are scheduled on your own device and go
   through no server at all. Apple's services are governed by your relationship
   with Apple.</p>
-
-  <h2 id="support-emails">Support emails</h2>
-  <p>When you email us, we receive your email address and whatever you choose
-  to put in your message or attachments. We use it only to answer and resolve
-  your request. Your email is delivered and stored by our email provider
-  (Google). We do not pass support emails to advertising partners. Unless it is
-  needed to describe the problem, we suggest not including personal information.
-  The “Report an ad” button in the app opens a pre-filled email; it contains only
-  a question about which ad you saw, plus the app version, build number and iOS
-  version. We keep support emails for as long as we need them to answer your
-  request. If you would like your emails deleted, write to us from the same
-  address and we will delete them from our mailbox.</p>
-
-  <h2>Notifications</h2>
-  <p>Reminders are optional. The app asks iOS for notification permission
-  <strong>at most once</strong>, normally the first time you reach the Play tab
-  after the first-launch screens — or, if you answered the survey with
-  <em>I've never played Sudoku</em>, once you close the beginner lesson that
-  opens then. If that has not happened, a one-time <em>Remind Me</em> card
-  after a win, or the top row in Me → Settings → Notifications, can ask
-  instead. iOS itself shows its question only once, and you can say no; saying
-  no changes nothing else in the app. If you say yes, both reminders are
-  switched on.</p>
-  <p>You can change the answer at any time. In the app,
-  Me → Settings → Notifications has a top row that shows whether iOS currently allows
-  notifications for Sudoku and takes you to the app's page in iOS Settings, where
-  the answer is changed — iOS lets an app ask only once, so only iOS can change it.
-  The two reminders sit under that row and <strong>follow it</strong>: they switch
-  on when iOS allows notifications and off when it does not, and while iOS allows
-  them you can turn each reminder off on its own.</p>
-  <p>There are two: the <strong>Daily reminder at 10:00</strong> to solve a puzzle,
-  and the <strong>Evening message at 18:00</strong> that says either that your
-  streak ends at midnight (if you have a streak) or that you can start one (if you
-  do not). On a day you have already finished a Daily Challenge or a Journey
-  level, the Daily reminder still comes, with a gentler "one more?" instead.
-  The Evening message does the same only if you finished a Daily Challenge,
-  because only the Daily counts toward your streak.
-  If you stop opening the app, one more reminder comes at 18:00 on the days that
-  fall 5, 8, 11, 20 and 29 days after the day you last opened it, and none
-  after that; these follow the Evening message switch. They are scheduled
-  <strong>on your device</strong>, a few days ahead at a time. Reminders involve no
-  server, and nothing about your play is sent anywhere for them. If your choices
-  allow usage statistics, they only count your answer to the notification
-  question and whether you opened the app from a reminder.</p>
-
-  <h2>This website</h2>
-  <p>This site is hosted on GitHub Pages. When you open these pages — including
-  when the app opens this policy — GitHub may process your IP address and other
-  standard connection details, for example in its server logs, under its own
-  <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a>.
-  These pages and the shared-puzzle page run no analytics, set no cookies and
-  load no fonts, scripts or other files from other websites.</p>
-
-  <h2>What we do not do</h2>
-  <ul>
-    <li>We do not collect, receive or store your puzzles, stats or progress. With
-    your consent we receive only the pseudonymous usage statistics described
-    under Usage statistics.</li>
-    <li>We do not sell your personal information for money. Under some US state
-    laws, letting ad companies collect data in the app for personalized ads may
-    count as a “sale” or “sharing” of personal information; you can opt out in
-    <strong>Me → Settings → Ad privacy → Privacy choices</strong>.</li>
-    <li>We do not use usage statistics to personalize ads, and the game never
-    reads them back.</li>
-    <li>Sharing a puzzle or your stats sends nothing to us. The link holds only
-    a puzzle number and a difficulty, and it goes wherever you choose to send
-    it through the iOS share sheet. Sharing your stats makes an image with your
-    total score, streak, games won and best time instead; it holds no link.</li>
-    <li>If someone opens a shared link and has the app, iOS opens the puzzle
-    in the app directly. If they do not, their browser loads the shared-puzzle
-    page from this site (see This website); on iPhone it moves on to the App
-    Store after a few seconds unless they tap <em>I already have the
-    app</em>.</li>
-    <li>If you have chosen to share diagnostics with app developers in iOS
-    Settings, Apple may pass us anonymous, aggregate crash and usage statistics.
-    They cannot tell us who you are.</li>
-    <li>We do not knowingly collect data from children.</li>
-    <li>We do not sell anything, so there is no payment information to see.</li>
-  </ul>
 
   <h2 id="deleting-your-data">Deleting your data</h2>
   <p><strong>Me → Settings → Delete All Data</strong> asks first, then erases
@@ -619,6 +615,46 @@
   under Advertising. Deleting Sudoku's data from iCloud in iOS Settings also
   deletes your synced progress on all your devices.</p>
 
+  <h2 id="support-emails">Support emails</h2>
+  <p>When you email us, we receive your email address and whatever you choose
+  to put in your message or attachments. We use it only to answer and resolve
+  your request. Your email is delivered and stored by our email provider
+  (Google). We do not pass support emails to advertising partners. Unless it is
+  needed to describe the problem, we suggest not including personal information.
+  The “Report an ad” button in the app opens a pre-filled email; it contains only
+  a question about which ad you saw, plus the app version, build number and iOS
+  version. We keep support emails for as long as we need them to answer your
+  request. If you would like your emails deleted, write to us from the same
+  address and we will delete them from our mailbox.</p>
+
+  <h2>This website</h2>
+  <p>This site is hosted on GitHub Pages. When you open these pages — including
+  when the app opens this policy — GitHub may process your IP address and other
+  standard connection details, for example in its server logs, under its own
+  <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a>.
+  These pages and the shared-puzzle page run no analytics, set no cookies and
+  load no fonts, scripts or other files from other websites.</p>
+
+  <h2>What we do not do</h2>
+  <ul>
+    <li>We do not collect, receive or store your puzzles, stats or progress. With
+    your consent we receive only the pseudonymous usage statistics described
+    under Usage statistics.</li>
+    <li>We do not sell your personal information for money. Under some US state
+    laws, letting ad companies collect data in the app for personalized ads may
+    count as a “sale” or “sharing” of personal information; you can opt out in
+    <strong>Me → Settings → Ad privacy → Privacy choices</strong>.</li>
+    <li>We do not use usage statistics to personalize ads, and the game never
+    reads them back.</li>
+    <li>Sharing a puzzle or your stats sends nothing to us (see Links into the
+    game).</li>
+    <li>If you have chosen to share diagnostics with app developers in iOS
+    Settings, Apple may pass us anonymous, aggregate crash and usage statistics.
+    They cannot tell us who you are.</li>
+    <li>We do not knowingly collect data from children.</li>
+    <li>We do not sell anything, so there is no payment information to see.</li>
+  </ul>
+
   <h2>Why we use data, and on what basis</h2>
   <p>Where the EU or UK GDPR (or a similar law) applies:</p>
   <ul>
@@ -633,6 +669,9 @@
     to Apple's Game Center while you are signed in: needed to provide the
     leaderboards, awards and Weekly Challenge you choose to use (performance of
     a contract). Apple handles this data under its own privacy policy.</li>
+    <li><strong>Your choices in Google's consent form</strong> — kept on your
+    device so that they can be respected: needed to meet our legal duty to ask
+    for and respect your consent (legal obligation).</li>
     <li><strong>Usage statistics</strong> — your consent, given in Google's
     consent form. You can withdraw it at any time in Privacy choices.</li>
     <li><strong>Storing and reading information on your device for ads, and
@@ -669,11 +708,14 @@
     them or delete the app; Google may ask again when it needs to.</li>
     <li>Support emails: for as long as we need them to answer your request. If
     you ask, we delete them from our mailbox.</li>
+    <li>Scores and award progress sent to Game Center: kept by Apple under its
+    own policy; Delete All Data does not remove them.</li>
+    <li>Shared puzzle links: wherever you send them; we never receive them.</li>
     <li>The ad companies, Apple (including Game Center) and GitHub keep the data
     they receive under their own policies.</li>
   </ul>
 
-  <h2>Security and sharing</h2>
+  <h2>Security</h2>
   <p>Your game data is stored and synced by Apple's iCloud, under Apple's own
   security. No method is perfectly secure, so we keep the data we handle to a
   minimum: apart from support emails and the pseudonymous usage statistics, we
@@ -775,7 +817,7 @@
   durumunda İngilizce metin esas alınır.</p>
 
   <div class="summary">
-    <p><strong>Kısacası:</strong></p>
+    <h2>Kısacası</h2>
     <ul>
       <li>Hesap yok ve bulmacalarınız ile ilerlemeniz bize hiçbir zaman
       gönderilmiyor. Bunlar, bizim erişemediğimiz kendi özel iCloud hesabınıza
@@ -829,6 +871,32 @@
   şeyi oynayabilirsiniz. Sudoku'nun bize ait bir sunucusu yoktur. Apple'ın Game
   Center'ına giriş yapmak isteğe bağlıdır (bkz. Game Center); Game Center bizim
   oluşturduğumuz bir hesabı değil, Apple Hesabınızı kullanır.</p>
+
+  <h2 id="bir-bakista">Hangi veri, nerede tutulur, neden ve ne kadar süre</h2>
+  <p>Her veri türü tek yerde: ne olduğu, kimlerin aldığı, nerede tutulduğu,
+  neden kullanıldığı, hangi hukuki sebebe dayandığı (AB ya da Birleşik Krallık
+  GDPR'ı veya benzer bir yasa geçerliyse) ve ne kadar süre tutulduğu.
+  Ayrıntılar aşağıdaki bölümlerdedir.</p>
+  <div class="table-scroll" role="region" aria-label="Bir bakışta veriler" tabindex="0">
+  <table class="wide">
+    <tr><th>Veri</th><th>Kimler alır</th><th>Nerede tutulur</th><th>Neden</th><th>Hukuki sebep</th><th>Ne kadar süre</th></tr>
+    <tr><td><strong>Oyun verileriniz</strong>: devam eden oyunlar, Kayıtlı Bulmacalar, Günlük Meydan Okuma sonuçları, istatistikler ve ödüller, seriler, Yolculuk ilerlemesi, coinler, Sihirli Kalem hakları, renk temaları, puanlar ve Haftanın Meydan Okuması denemeniz</td><td>iCloud'unuzu saklayan Apple dışında kimse. Biz asla</td><td>Cihazınızda ve, iCloud'a giriş yaptıysanız, kendi özel iCloud'unuzda (CloudKit ve iCloud Key-Value Storage)</td><td>Oyunu çalıştırmak ve ilerlemenizi diğer cihazlarınıza taşımak</td><td>Uygulamayı sunmak için gerekli (sözleşmenin ifası)</td><td>Tüm Verileri Sil'i kullanana ya da uygulamayı ve iCloud verilerini silene kadar</td></tr>
+    <tr><td><strong>Ayarlar ve uygulama kayıtları</strong>: ayarlarınız, anket cevabınız, kabul ettiğiniz Koşullar, bildirim ve puanlama kayıtları, tam ekran reklam sayacı, en son okunan oyun ayarları</td><td>Kimse</td><td>Yalnızca bu cihazda</td><td>Uygulamanın sizin ayarladığınız gibi çalışması</td><td>Uygulamayı sunmak için gerekli (sözleşmenin ifası)</td><td>Uygulamayı silene kadar; Tüm Verileri Sil çoğunu bırakır (bkz. Verilerinizi silmek)</td></tr>
+    <tr><td><strong>Google'ın onay penceresindeki seçimleriniz</strong></td><td>Pencereyi göstermek için teknik cihaz ve uygulama bilgilerini ve IP adresinizi alan Google onay yazılımı</td><td>Cihazınızda</td><td>Seçimlerinizi sormak, kaydetmek ve onlara uymak</td><td>Rıza sorma yükümlülüğümüz (hukuki yükümlülük)</td><td>Siz değiştirene ya da uygulamayı silene kadar</td></tr>
+    <tr><td><strong>Oyun ayarları kaydı</strong>, bütün oyuncular için aynı</td><td>Hakkınızda hiçbir şey gönderilmez; uygulama yalnızca okur</td><td>Apple iCloud'un herkese açık veritabanı; en son okunan kopya cihazınızda</td><td>Reklamları seyrekleştirmek ya da kapatmak</td><td>Kişisel veri değil</td><td>Kopya bir sonraki okumada yenilenir</td></tr>
+    <tr><td><strong>Game Center</strong>, yalnızca giriş yaparsanız: skorlar, ödül ilerlemesi ve Haftanın Meydan Okuması süreniz, Game Center oyuncu kimliğinizle</td><td>Bunları Game Center adınızla diğer oyunculara gösteren Apple</td><td>Apple'ın Game Center'ı</td><td>Sıralamalar, ödüller, Haftanın Meydan Okuması ve ödülü</td><td>Kullanmayı seçtiğiniz özellikleri sunmak için gerekli (sözleşmenin ifası)</td><td>Apple kendi politikasına göre saklar; Tüm Verileri Sil bunları kaldırmaz</td></tr>
+    <tr><td><strong>Reklam verileri</strong>: cihaz ve uygulama bilgileri, IP adresi ve yaklaşık konum, IDFV ve reklam yazılımının oluşturduğu kimlikler, reklam kimliği (IDFA) yalnızca takibe izin verirseniz, reklamlarla etkileşiminiz, reklam yazılımının çökme ve performans verileri</td><td>Google AdMob, Unity Ads ve Liftoff Monetize; Google üzerinden, reklam göstermek için teklif veren reklam şirketleri (<em>Seçenekleri yönetin</em> altında listelenir)</td><td>Kendi sunucuları; yaşadığınız ülkenin dışında, Amerika Birleşik Devletleri de dahil</td><td>Reklam göstermek ve ölçmek, dolandırıcılığı önlemek; kişiselleştirilmiş reklam yalnızca rızanızla</td><td>Cihazınızda bilgi saklama ve okuma, kişiselleştirilmiş reklam ve IDFA için rızanız; kişiselleştirilmemiş reklam ve dolandırıcılığı önleme için meşru menfaatimiz</td><td>Her şirketin kendi politikasına göre</td></tr>
+    <tr><td><strong>Kullanım istatistikleri</strong>: Kullanım istatistikleri bölümünde listelenen olaylar, rastgele bir uygulama örneği kimliği, uygulama ve iOS sürümü, cihaz dili ve yaklaşık ülke</td><td>Bizim adımıza Google (Google Analytics for Firebase); biz bunları Google Analytics'te görürüz</td><td>Google'ın sunucuları, Amerika Birleşik Devletleri de dahil</td><td>Oyunu geliştirmek</td><td>Rızanız (ABD'de gizlilik yasası olan eyaletlerde, siz reddedene kadar)</td><td>Uygulamayı son kullanmanızdan en fazla 14 ay sonrasına kadar; Tüm Verileri Sil yeni ve bağlantısız bir kimlik başlatır</td></tr>
+    <tr><td><strong>Hatırlatmalar</strong></td><td>Kimse; onları iOS gösterir</td><td>Cihazınızda planlanır</td><td>İsterseniz size oynamayı hatırlatmak</td><td>iOS'ta verdiğiniz izin</td><td>Siz kapatana kadar</td></tr>
+    <tr><td><strong>Paylaşılan bulmaca bağlantıları</strong>: bir bulmaca numarası ve bir zorluk seviyesi</td><td>Gönderdiğiniz kişi. Biz asla</td><td>Gönderdiğiniz yerde</td><td>Bir arkadaşınız aynı bulmacayı oynayabilsin diye</td><td>Göndermeyi siz seçersiniz</td><td>Bize hiç ulaşmaz</td></tr>
+    <tr><td><strong>Destek e-postaları</strong> ve <em>Reklam bildir</em>: e-posta adresiniz, mesajınız ve, Reklam bildir için, uygulama sürümü, derleme numarası ve iOS sürümü</td><td>Biz; e-posta sağlayıcımız (Google) iletir ve saklar</td><td>Posta kutumuz</td><td>Size cevap vermek</td><td>Bize yazanlara cevap verme konusundaki meşru menfaatimiz</td><td>Cevap vermek için gerektiği sürece ya da silinmesini isteyene kadar</td></tr>
+    <tr><td><strong>Bu sayfaların ziyareti</strong> ve paylaşılan bulmaca sayfası: IP adresi ve bağlantı bilgileri</td><td>GitHub (GitHub Pages)</td><td>GitHub'ın sunucuları</td><td>Bu sayfaları yayınlamak</td><td>Bu sayfaları yayınlama konusundaki meşru menfaatimiz</td><td>GitHub'ın politikasına göre</td></tr>
+  </table>
+  </div>
+  <p>Oyun verileriniz, ayarlarınız, hatırlatmalarınız ve paylaştığınız
+  bağlantılar bize ulaşmaz. Destek e-postaları ve, seçimleriniz izin veriyorsa,
+  takma kimlikli kullanım istatistikleri dışında bize ait hiçbir kişisel veri
+  tutmayız.</p>
 
   <h2>Cihazınızda kalanlar</h2>
   <ul>
@@ -931,46 +999,6 @@
   gerekmez. Apple yalnızca, sunucularına yapılan her bağlantıda olduğu gibi,
   isteğin kendisini görür. Uygulama çevrimdışı da çalışsın diye en son okunan
   değerler cihazınızda tutulur.</p>
-
-  <h2 id="game-center-tr">Game Center</h2>
-  <p>Sudoku, sıralamalar, ödüller ve Haftanın Meydan Okuması için Apple'ın Game
-  Center'ını kullanabilir. Game Center isteğe bağlıdır. Ana ekran ilk
-  açıldığında uygulama, bu cihazda Game Center'a giriş yapmış olup
-  olmadığınıza sessizce bakar; giriş yapmamışsanız hiçbir şey çıkmaz ve hiçbir
-  şey gönderilmez. Ben → Game Center'dan ya da Sıralama sekmesinden giriş
-  yapabilir, iOS Ayarları → Game Center'dan çıkış yapabilirsiniz.</p>
-  <p>Giriş yapmış olduğunuz sürece uygulama Game Center'a şunları gönderir:</p>
-  <ul>
-    <li>sıralamalar için skorlarınız: bugün, bu hafta ve bu ay kazandığınız
-    puanlar, Tüm Zamanların Puanı, Yolculuk kupalarınız, Yolculuk seviyeniz, en
-    uzun seriniz ve Haftanın Meydan Okuması süreniz;</li>
-    <li>aynı zamanda Game Center başarımları olan 40 ödüldeki
-    ilerlemeniz.</li>
-  </ul>
-  <p>Bunları ilk giriş yaptığınızda — daha önce, önceki sürümlerde
-  kazandığınız skorlar ve ödüller dahil — sonra her galibiyetten sonra ve
-  uygulamayı açtığınızda ya da uygulamaya döndüğünüzde gönderir; uygulama
-  Haftanın Meydan Okuması sıranızı gösterirken de sürenizi gönderir. iOS 26 ve
-  sonrasında, Haftanın Meydan Okuması'nı bitirdikten sonra Arkadaşına Meydan
-  Oku'ya dokunabilirsiniz: bu, Apple'ın kendi Game Center meydan okuma ekranını
-  açar; davet, orada seçtiğiniz arkadaşlara Apple tarafından gönderilir. Game
-  Center Apple'ın hizmetidir: Apple bu skorları Game Center profilinize bağlar
-  ve diğer oyunculara Game Center adınızla gösterir; bu verileri kendi
-  koşullarına ve
-  <a href="https://www.apple.com/legal/privacy/">gizlilik politikasına</a> göre
-  işler. Uygulama, sıralamaları göstermek için diğer oyuncuların adlarını,
-  resimlerini ve skorlarını ve sizin sıranızı Game Center'dan yükler; bunları
-  gösterir ve saklamaz. Sıralama sekmesini açtığınızda, değiştirilmiş bir
-  cihaz saati başka bir haftanın Haftanın Meydan Okuması'nı açamasın diye
-  hangi haftada olunduğunu Game Center'a sorar; bir Haftanın Meydan Okuması
-  süresini göndermeden önce de Game Center'ın haftasının bitmediğini kontrol
-  eder. Bir hafta bittiğinde, ödülü vermek için o haftanın
-  Haftanın Meydan Okuması'ndaki sıranızı Game Center'a sorar. Game Center
-  verilerinizi Apple'dan almayız; her oyuncu gibi biz de yalnızca Game Center'ın
-  gösterdiği sıralamaları görebiliriz. Game Center adınız ve kimliğiniz reklam
-  şirketlerine ya da kullanım istatistiklerimize hiçbir zaman gönderilmez. Giriş
-  yapmamışsanız bunların hiçbiri gönderilmez ve uygulamanın geri kalanı eskisi
-  gibi çalışır.</p>
 
   <h2 id="reklamlar">Reklamlar</h2>
   <p>Sudoku'nun masrafını reklamlar karşılar. Uygulama oynarken oyun ekranının
@@ -1157,6 +1185,99 @@
   <a href="https://firebase.google.com/support/privacy">Firebase'de gizlilik ve güvenlik</a>
   ve <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a>.</p>
 
+  <h2 id="game-center-tr">Game Center</h2>
+  <p>Sudoku, sıralamalar, ödüller ve Haftanın Meydan Okuması için Apple'ın Game
+  Center'ını kullanabilir. Game Center isteğe bağlıdır. Ana ekran ilk
+  açıldığında uygulama, bu cihazda Game Center'a giriş yapmış olup
+  olmadığınıza sessizce bakar; giriş yapmamışsanız hiçbir şey çıkmaz ve hiçbir
+  şey gönderilmez. Ben → Game Center'dan ya da Sıralama sekmesinden giriş
+  yapabilir, iOS Ayarları → Game Center'dan çıkış yapabilirsiniz.</p>
+  <p>Giriş yapmış olduğunuz sürece uygulama Game Center'a şunları gönderir:</p>
+  <ul>
+    <li>sıralamalar için skorlarınız: bugün, bu hafta ve bu ay kazandığınız
+    puanlar, Tüm Zamanların Puanı, Yolculuk kupalarınız, Yolculuk seviyeniz, en
+    uzun seriniz ve Haftanın Meydan Okuması süreniz;</li>
+    <li>aynı zamanda Game Center başarımları olan 40 ödüldeki
+    ilerlemeniz.</li>
+  </ul>
+  <p>Bunları ilk giriş yaptığınızda — daha önce, önceki sürümlerde
+  kazandığınız skorlar ve ödüller dahil — sonra her galibiyetten sonra ve
+  uygulamayı açtığınızda ya da uygulamaya döndüğünüzde gönderir; uygulama
+  Haftanın Meydan Okuması sıranızı gösterirken de sürenizi gönderir. iOS 26 ve
+  sonrasında, Haftanın Meydan Okuması'nı bitirdikten sonra Arkadaşına Meydan
+  Oku'ya dokunabilirsiniz: bu, Apple'ın kendi Game Center meydan okuma ekranını
+  açar; davet, orada seçtiğiniz arkadaşlara Apple tarafından gönderilir. Game
+  Center Apple'ın hizmetidir: Apple bu skorları Game Center profilinize bağlar
+  ve diğer oyunculara Game Center adınızla gösterir; bu verileri kendi
+  koşullarına ve
+  <a href="https://www.apple.com/legal/privacy/">gizlilik politikasına</a> göre
+  işler. Uygulama, sıralamaları göstermek için diğer oyuncuların adlarını,
+  resimlerini ve skorlarını ve sizin sıranızı Game Center'dan yükler; bunları
+  gösterir ve saklamaz. Sıralama sekmesini açtığınızda, değiştirilmiş bir
+  cihaz saati başka bir haftanın Haftanın Meydan Okuması'nı açamasın diye
+  hangi haftada olunduğunu Game Center'a sorar; bir Haftanın Meydan Okuması
+  süresini göndermeden önce de Game Center'ın haftasının bitmediğini kontrol
+  eder. Bir hafta bittiğinde, ödülü vermek için o haftanın
+  Haftanın Meydan Okuması'ndaki sıranızı Game Center'a sorar. Game Center
+  verilerinizi Apple'dan almayız; her oyuncu gibi biz de yalnızca Game Center'ın
+  gösterdiği sıralamaları görebiliriz. Game Center adınız ve kimliğiniz reklam
+  şirketlerine ya da kullanım istatistiklerimize hiçbir zaman gönderilmez. Giriş
+  yapmamışsanız bunların hiçbiri gönderilmez ve uygulamanın geri kalanı eskisi
+  gibi çalışır.</p>
+
+  <h2 id="hatirlatmalar">Hatırlatmalar</h2>
+  <p>Hatırlatmalar isteğe bağlıdır. Uygulama bildirim iznini iOS'tan
+  <strong>en fazla bir kez</strong> ister; bu normalde ilk açılış ekranlarından
+  sonra Oyna sekmesine ilk ulaştığınızda olur — ankette
+  <em>Hiç Sudoku oynamadım</em>'ı seçtiyseniz, o sırada açılan yeni başlayan
+  dersini kapattığınızda. Bu olmadıysa, bir kazanmadan sonra bir kez çıkan
+  <em>Hatırlat</em> kartı ya da Ben → Ayarlar → Bildirimler'in üst satırı izni
+  bunun yerine isteyebilir. iOS sorusunu yalnızca bir kez gösterir ve hayır
+  diyebilirsiniz; hayır demek uygulamada başka hiçbir şeyi değiştirmez. Evet
+  derseniz iki hatırlatma da açılır.</p>
+  <p>Cevabı istediğiniz zaman değiştirebilirsiniz. Uygulamada
+  Ben → Ayarlar → Bildirimler'in üst satırı, iOS'un Sudoku için bildirimlere şu
+  an izin verip vermediğini gösterir ve sizi cevabın değiştirildiği,
+  uygulamanın iOS Ayarları'ndaki sayfasına götürür — iOS bir uygulamaya yalnızca
+  bir kez sormasına izin verdiği için cevabı yalnızca iOS değiştirebilir.
+  İki hatırlatma bu satırın altındadır ve onu
+  <strong>izler</strong>: iOS bildirimlere izin verince açılır, vermeyince kapanır;
+  iOS izin verdiği sürece her birini ayrı ayrı kapatabilirsiniz.</p>
+  <p>İki tanedir: bulmaca çözmeniz için <strong>10:00'da Günlük
+  hatırlatma</strong> ve serinizin gece yarısı bittiğini (serisi olanlara) ya da
+  bir seri başlatabileceğinizi (serisi olmayanlara) söyleyen
+  <strong>18:00'de Akşam mesajı</strong>. Bir Günlük Meydan Okuma ya da Yolculuk
+  seviyesi bitirdiğiniz bir günde Günlük hatırlatma yine gelir, ama daha
+  yumuşak, bir tane daha öneren bir mesajla. Akşam mesajı bunu yalnızca bir
+  Günlük Meydan Okuma bitirdiyseniz yapar, çünkü serinize yalnızca Günlük
+  sayılır. Uygulamayı açmayı bırakırsanız, en son açtığınız günden 5, 8, 11,
+  20 ve 29 gün sonra 18:00'de birer hatırlatma daha gelir, sonrasında gelmez;
+  bunlar Akşam mesajı anahtarını izler. Hatırlatmalar
+  <strong>cihazınızda</strong>, bir seferde birkaç gün ilerisi için planlanır.
+  Hatırlatmalara hiçbir sunucu karışmaz ve onlar için oyununuza dair hiçbir şey
+  bir yere gönderilmez. Seçimleriniz kullanım istatistiklerine izin veriyorsa,
+  istatistikler yalnızca bildirim sorusuna verdiğiniz cevabı ve uygulamayı bir
+  hatırlatmadan açıp açmadığınızı sayar.</p>
+
+  <h2 id="baglantilar">Oyuna açılan bağlantılar</h2>
+  <p>Bir bulmacayı paylaştığınızda uygulama
+  <code>yigittamer1.github.io/sudoku/p/</code> adresine, yalnızca bir bulmaca
+  numarası ve bir zorluk seviyesi içeren bir bağlantı oluşturur; bağlantı iOS
+  paylaşım menüsünden seçtiğiniz yere gider. İstatistik paylaşımı ise toplam
+  puanınızı, serinizi, galibiyetlerinizi ve en iyi sürenizi gösteren, bağlantı
+  içermeyen bir görsel oluşturur.</p>
+  <p>Biri paylaşılan bir bağlantıyı açtığında Sudoku yüklüyse iOS bulmacayı
+  doğrudan uygulamada açar. Yüklü değilse tarayıcısı bu siteden paylaşılan
+  bulmaca sayfasını yükler (bkz. Bu web sitesi): sayfa bulmacanın zorluk
+  seviyesini ve App Store bağlantısını gösterir; iPhone'da, bulmacayı Sudoku'da
+  açan <em>Uygulama zaten bende</em>'ye dokunulmazsa birkaç saniye sonra App
+  Store'a geçer. Sayfanın kendi küçük betiği yalnızca bağlantıyı ve tarayıcının
+  dilini okur; çerez bırakmaz, hiçbir şey saklamaz, hiçbir yere bir şey
+  göndermez ve başka web sitelerinden hiçbir şey yüklemez. Paylaşılan bir
+  bulmacayı açmak bize hiçbir şey göndermez; seçimleriniz kullanım
+  istatistiklerine izin veriyorsa, istatistikler yalnızca paylaşılan bir
+  bağlantının açıldığını ve zorluk seviyesini kaydeder.</p>
+
   <h2>Sudoku'nun App Store gizlilik etiketi</h2>
   <p>Sudoku'nun gizlilik manifesti ve App Store'daki gizlilik etiketi, uygulama
   aracılığıyla toplanan verileri listeler. Kullanıcı Kimliği ve Müşteri Desteği
@@ -1209,7 +1330,7 @@
   <table>
     <tr><th>İzin</th><th>Neden</th><th>Ne zaman sorulur</th><th>Hayır derseniz</th></tr>
     <tr><td>Takip (Apple'ın Uygulama Takip Şeffaflığı)</td><td>Reklam kimliğinizle kişiselleştirilmiş reklam</td><td>Bir kez; onay penceresi gösteriliyorsa ondan sonra ve yalnızca seçimleriniz izin veriyorsa</td><td>Oyun ve reklamları çalışır; reklam kimliği paylaşılmaz</td></tr>
-    <tr><td>Bildirimler</td><td>İki hatırlatma</td><td>En fazla bir kez — bkz. Bildirimler</td><td>Hatırlatma gelmez; geri kalan her şey çalışır</td></tr>
+    <tr><td>Bildirimler</td><td>İki hatırlatma</td><td>En fazla bir kez — bkz. Hatırlatmalar</td><td>Hatırlatma gelmez; geri kalan her şey çalışır</td></tr>
   </table>
   </div>
   <p>Uygulama başka hiçbir izin istemez. Rehber, fotoğraf, kamera, mikrofon ya
@@ -1234,91 +1355,6 @@
   <p>Hatırlatmalar ise farklıdır: kendi cihazınızda planlanır ve hiçbir
   sunucudan geçmez. Apple'ın hizmetleri, Apple ile aranızdaki ilişkiye
   tabidir.</p>
-
-  <h2 id="destek-epostalari">Destek e-postaları</h2>
-  <p>Bize e-posta gönderdiğinizde e-posta adresinizi ve mesajınıza ya da
-  eklerinize koymayı seçtiğiniz bilgileri alırız. Bunları yalnızca destek
-  talebinizi yanıtlamak ve çözmek için kullanırız. E-postanız, e-posta
-  sağlayıcımız (Google) aracılığıyla iletilir ve saklanır. Destek yazışmalarını
-  reklam ortaklarına aktarmayız. Sorunu anlatmak için gerekli değilse kişisel
-  bilgi eklememenizi öneririz. Uygulamadaki “Reklam bildir” düğmesi önceden
-  doldurulmuş bir e-posta açar; içinde yalnızca hangi reklamı gördüğünüzü soran
-  bir soru ile uygulama sürümü, derleme numarası ve iOS sürümü bulunur. Destek
-  e-postalarını, talebinizi yanıtlamak için gerekli olduğu sürece saklarız.
-  Silinmesini isterseniz aynı adresten bize yazabilirsiniz; e-postalarınızı
-  posta kutumuzdan sileriz.</p>
-
-  <h2>Bildirimler</h2>
-  <p>Hatırlatmalar isteğe bağlıdır. Uygulama bildirim iznini iOS'tan
-  <strong>en fazla bir kez</strong> ister; bu normalde ilk açılış ekranlarından
-  sonra Oyna sekmesine ilk ulaştığınızda olur — ankette
-  <em>Hiç Sudoku oynamadım</em>'ı seçtiyseniz, o sırada açılan yeni başlayan
-  dersini kapattığınızda. Bu olmadıysa, bir kazanmadan sonra bir kez çıkan
-  <em>Hatırlat</em> kartı ya da Ben → Ayarlar → Bildirimler'in üst satırı izni
-  bunun yerine isteyebilir. iOS sorusunu yalnızca bir kez gösterir ve hayır
-  diyebilirsiniz; hayır demek uygulamada başka hiçbir şeyi değiştirmez. Evet
-  derseniz iki hatırlatma da açılır.</p>
-  <p>Cevabı istediğiniz zaman değiştirebilirsiniz. Uygulamada
-  Ben → Ayarlar → Bildirimler'in üst satırı, iOS'un Sudoku için bildirimlere şu
-  an izin verip vermediğini gösterir ve sizi cevabın değiştirildiği,
-  uygulamanın iOS Ayarları'ndaki sayfasına götürür — iOS bir uygulamaya yalnızca
-  bir kez sormasına izin verdiği için cevabı yalnızca iOS değiştirebilir.
-  İki hatırlatma bu satırın altındadır ve onu
-  <strong>izler</strong>: iOS bildirimlere izin verince açılır, vermeyince kapanır;
-  iOS izin verdiği sürece her birini ayrı ayrı kapatabilirsiniz.</p>
-  <p>İki tanedir: bulmaca çözmeniz için <strong>10:00'da Günlük
-  hatırlatma</strong> ve serinizin gece yarısı bittiğini (serisi olanlara) ya da
-  bir seri başlatabileceğinizi (serisi olmayanlara) söyleyen
-  <strong>18:00'de Akşam mesajı</strong>. Bir Günlük Meydan Okuma ya da Yolculuk
-  seviyesi bitirdiğiniz bir günde Günlük hatırlatma yine gelir, ama daha
-  yumuşak, bir tane daha öneren bir mesajla. Akşam mesajı bunu yalnızca bir
-  Günlük Meydan Okuma bitirdiyseniz yapar, çünkü serinize yalnızca Günlük
-  sayılır. Uygulamayı açmayı bırakırsanız, en son açtığınız günden 5, 8, 11,
-  20 ve 29 gün sonra 18:00'de birer hatırlatma daha gelir, sonrasında gelmez;
-  bunlar Akşam mesajı anahtarını izler. Hatırlatmalar
-  <strong>cihazınızda</strong>, bir seferde birkaç gün ilerisi için planlanır.
-  Hatırlatmalara hiçbir sunucu karışmaz ve onlar için oyununuza dair hiçbir şey
-  bir yere gönderilmez. Seçimleriniz kullanım istatistiklerine izin veriyorsa,
-  istatistikler yalnızca bildirim sorusuna verdiğiniz cevabı ve uygulamayı bir
-  hatırlatmadan açıp açmadığınızı sayar.</p>
-
-  <h2>Bu web sitesi</h2>
-  <p>Bu site GitHub Pages'te barınır. Bu sayfaları açtığınızda — uygulama bu
-  politikayı açtığında da — GitHub, IP adresinizi ve diğer standart bağlantı
-  bilgilerini, örneğin sunucu kayıtlarında, kendi
-  <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">gizlilik bildirimine</a>
-  göre işleyebilir. Bu sayfalar ve paylaşılan bulmaca sayfası analitik
-  çalıştırmaz, çerez bırakmaz ve başka web sitelerinden yazı tipi, betik ya da
-  başka bir dosya yüklemez.</p>
-
-  <h2>Yapmadıklarımız</h2>
-  <ul>
-    <li>Bulmacalarınızı, istatistiklerinizi veya ilerlemenizi toplamayız, almayız
-    ve saklamayız. Onayınızla yalnızca Kullanım istatistikleri bölümünde
-    anlatılan, takma kimlikli kullanım istatistiklerini alırız.</li>
-    <li>Kişisel bilgilerinizi para karşılığı satmayız. Bazı ABD eyalet
-    yasalarına göre, reklam şirketlerinin kişiselleştirilmiş reklam için
-    uygulamada veri toplamasına izin vermek kişisel bilgilerin “satışı” ya da
-    “paylaşılması” sayılabilir; bunu <strong>Ben → Ayarlar → Reklam gizliliği →
-    Gizlilik seçenekleri</strong> bölümünden reddedebilirsiniz.</li>
-    <li>Kullanım istatistiklerini reklamları kişiselleştirmek için kullanmayız
-    ve oyun onları hiçbir zaman geri okumaz.</li>
-    <li>Bir bulmacayı veya istatistiklerinizi paylaşmak bize hiçbir şey
-    göndermez. Bağlantı yalnızca bir bulmaca numarası ve zorluk seviyesi içerir
-    ve iOS paylaşım menüsünden seçtiğiniz yere gider. İstatistik paylaşımı ise
-    toplam puanınızı, serinizi, galibiyetlerinizi ve en iyi sürenizi gösteren,
-    bağlantı içermeyen bir görsel oluşturur.</li>
-    <li>Biri paylaşılan bir bağlantıyı açtığında uygulaması varsa iOS bulmacayı
-    doğrudan uygulamada açar. Yoksa tarayıcısı bu siteden paylaşılan bulmaca
-    sayfasını yükler (bkz. Bu web sitesi); iPhone'da bu sayfa,
-    <em>Uygulama zaten bende</em>'ye dokunulmazsa birkaç saniye sonra App
-    Store'a geçer.</li>
-    <li>iOS Ayarları'nda uygulama geliştiricileriyle tanılama paylaşmayı
-    seçtiyseniz Apple bize anonim ve toplu çökme ve kullanım istatistikleri
-    iletebilir. Bunlar kim olduğunuzu söylemez.</li>
-    <li>Çocuklardan bilerek veri toplamayız.</li>
-    <li>Hiçbir şey satmıyoruz, dolayısıyla görülecek bir ödeme bilgisi yok.</li>
-  </ul>
 
   <h2 id="verilerinizi-silmek">Verilerinizi silmek</h2>
   <p><strong>Ben → Ayarlar → Tüm Verileri Sil</strong> önce sorar, sonra oyun
@@ -1356,6 +1392,49 @@
   verilerini iOS Ayarları'nda iCloud'dan silmek de senkronize ilerlemenizi bütün
   cihazlarınızda siler.</p>
 
+  <h2 id="destek-epostalari">Destek e-postaları</h2>
+  <p>Bize e-posta gönderdiğinizde e-posta adresinizi ve mesajınıza ya da
+  eklerinize koymayı seçtiğiniz bilgileri alırız. Bunları yalnızca destek
+  talebinizi yanıtlamak ve çözmek için kullanırız. E-postanız, e-posta
+  sağlayıcımız (Google) aracılığıyla iletilir ve saklanır. Destek yazışmalarını
+  reklam ortaklarına aktarmayız. Sorunu anlatmak için gerekli değilse kişisel
+  bilgi eklememenizi öneririz. Uygulamadaki “Reklam bildir” düğmesi önceden
+  doldurulmuş bir e-posta açar; içinde yalnızca hangi reklamı gördüğünüzü soran
+  bir soru ile uygulama sürümü, derleme numarası ve iOS sürümü bulunur. Destek
+  e-postalarını, talebinizi yanıtlamak için gerekli olduğu sürece saklarız.
+  Silinmesini isterseniz aynı adresten bize yazabilirsiniz; e-postalarınızı
+  posta kutumuzdan sileriz.</p>
+
+  <h2>Bu web sitesi</h2>
+  <p>Bu site GitHub Pages'te barınır. Bu sayfaları açtığınızda — uygulama bu
+  politikayı açtığında da — GitHub, IP adresinizi ve diğer standart bağlantı
+  bilgilerini, örneğin sunucu kayıtlarında, kendi
+  <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">gizlilik bildirimine</a>
+  göre işleyebilir. Bu sayfalar ve paylaşılan bulmaca sayfası analitik
+  çalıştırmaz, çerez bırakmaz ve başka web sitelerinden yazı tipi, betik ya da
+  başka bir dosya yüklemez.</p>
+
+  <h2>Yapmadıklarımız</h2>
+  <ul>
+    <li>Bulmacalarınızı, istatistiklerinizi veya ilerlemenizi toplamayız, almayız
+    ve saklamayız. Onayınızla yalnızca Kullanım istatistikleri bölümünde
+    anlatılan, takma kimlikli kullanım istatistiklerini alırız.</li>
+    <li>Kişisel bilgilerinizi para karşılığı satmayız. Bazı ABD eyalet
+    yasalarına göre, reklam şirketlerinin kişiselleştirilmiş reklam için
+    uygulamada veri toplamasına izin vermek kişisel bilgilerin “satışı” ya da
+    “paylaşılması” sayılabilir; bunu <strong>Ben → Ayarlar → Reklam gizliliği →
+    Gizlilik seçenekleri</strong> bölümünden reddedebilirsiniz.</li>
+    <li>Kullanım istatistiklerini reklamları kişiselleştirmek için kullanmayız
+    ve oyun onları hiçbir zaman geri okumaz.</li>
+    <li>Bir bulmacayı veya istatistiklerinizi paylaşmak bize hiçbir şey
+    göndermez (bkz. Oyuna açılan bağlantılar).</li>
+    <li>iOS Ayarları'nda uygulama geliştiricileriyle tanılama paylaşmayı
+    seçtiyseniz Apple bize anonim ve toplu çökme ve kullanım istatistikleri
+    iletebilir. Bunlar kim olduğunuzu söylemez.</li>
+    <li>Çocuklardan bilerek veri toplamayız.</li>
+    <li>Hiçbir şey satmıyoruz, dolayısıyla görülecek bir ödeme bilgisi yok.</li>
+  </ul>
+
   <h2>Verileri hangi amaçla ve hangi hukuki sebeple kullanıyoruz</h2>
   <p>AB ya da Birleşik Krallık GDPR'ının (ya da benzer bir yasanın) geçerli
   olduğu yerlerde:</p>
@@ -1372,6 +1451,9 @@
     kullanmayı seçtiğiniz sıralamaları, ödülleri ve Haftanın Meydan Okuması'nı
     sunmak için gereklidir (sözleşmenin ifası). Apple bu verileri kendi
     gizlilik politikasına göre işler.</li>
+    <li><strong>Google'ın onay penceresindeki seçimleriniz</strong> — onlara
+    uyulabilsin diye cihazınızda tutulur: rızanızı sorma ve ona uyma
+    yükümlülüğümüzü yerine getirmek için gereklidir (hukuki yükümlülük).</li>
     <li><strong>Kullanım istatistikleri</strong> — Google'ın onay penceresinde
     verdiğiniz rıza. Rızanızı Gizlilik seçenekleri'nden istediğiniz zaman geri
     alabilirsiniz.</li>
@@ -1410,11 +1492,15 @@
     sorabilir.</li>
     <li>Destek e-postaları: talebinizi yanıtlamak için gerekli olduğu sürece.
     Talebiniz üzerine posta kutumuzdan sileriz.</li>
+    <li>Game Center'a gönderilen skorlar ve ödül ilerlemesi: Apple kendi
+    politikasına göre saklar; Tüm Verileri Sil bunları kaldırmaz.</li>
+    <li>Paylaşılan bulmaca bağlantıları: gönderdiğiniz yerde kalır; bize hiç
+    ulaşmaz.</li>
     <li>Reklam şirketleri, Apple (Game Center dahil) ve GitHub aldıkları
     verileri kendi politikalarına göre saklar.</li>
   </ul>
 
-  <h2>Güvenlik ve paylaşım</h2>
+  <h2>Güvenlik</h2>
   <p>Oyun verileriniz Apple'ın iCloud'u tarafından, Apple'ın kendi güvenlik
   önlemleriyle saklanır ve senkronize edilir. Hiçbir yöntem kusursuz güvenli
   değildir; bu yüzden işlediğimiz veriyi en azda tutarız: destek e-postaları ve
@@ -1510,6 +1596,7 @@
   <h2>İletişim</h2>
   <p>Yiğit Tamer ·
   <a href="mailto:yigittamer99@gmail.com">yigittamer99@gmail.com</a></p>
+
   </section>
 
   <footer>
