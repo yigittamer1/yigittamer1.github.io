@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sudoku - Daily Brain Puzzles</title>
+<meta name="description" content="This link opens today's Daily Challenge in Sudoku.">
+<!-- Shown when the link is pasted into Messages, WhatsApp and so on. -->
+<meta property="og:title" content="Sudoku - Daily Brain Puzzles">
+<meta property="og:description" content="This link opens today's Daily Challenge in Sudoku.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://yigittamer1.github.io/sudoku/icon.png">
+<meta name="twitter:card" content="summary">
+<!-- Safari's own banner: "Open" when the app is installed, "Get" when it is not. -->
+<meta name="apple-itunes-app" content="app-id=6812304929, app-argument=https://yigittamer1.github.io/sudoku/open/daily">
+<style>
+  /* The app's Navy theme and page tones; the same card as /sudoku/p/ (12.12.2026). */
+  :root { --accent: #1F3A68; --accent-ink: #2D5DB8; --page: #F1F4F3; --card: #FFFFFF; --ink: #111A19;
+          --ink-2: #5A6664; --line: #D9E1DF; --shadow: 0 18px 40px -22px rgba(17, 26, 25, 0.4); }
+  @media (prefers-color-scheme: dark) {
+    :root { --accent: #6F9CEB; --accent-ink: #8AB0F0; --page: #0F1012; --card: #1A1B1E; --ink: #EEEEEE;
+            --ink-2: #AEB2B8; --line: #313338; --shadow: 0 18px 40px -20px rgba(0, 0, 0, 0.7); }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 24px;
+         background: var(--page); color: var(--ink);
+         font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; -webkit-font-smoothing: antialiased; }
+  .card { width: 100%; max-width: 380px; background: var(--card); border: 1px solid var(--line); border-radius: 28px;
+          box-shadow: var(--shadow); padding: 32px 26px 26px; text-align: center; }
+  .icon { display: block; width: 88px; height: 88px; border-radius: 20px; margin: 0 auto 18px;
+          box-shadow: 0 10px 24px -12px rgba(0, 0, 0, 0.45), 0 0 0 1px var(--line); }
+  .eyebrow { font-size: 12px; font-weight: 700; letter-spacing: 1.6px; text-transform: uppercase; color: var(--accent-ink); }
+  h1 { font-size: 26px; line-height: 1.2; margin: 8px 0 10px; }
+  p.lede { margin: 0 0 22px; font-size: 16px; line-height: 1.45; color: var(--ink-2); }
+  a.button { display: block; text-decoration: none; border-radius: 18px; padding: 14px 16px; font-weight: 700; font-size: 17px; }
+  a.primary { background: linear-gradient(180deg, #2B4E86, #162B50); color: #fff; box-shadow: 0 14px 26px -16px rgba(22, 43, 80, 0.9); }
+  a.primary .sub { display: block; font-size: 12.5px; font-weight: 600; opacity: 0.85; margin-top: 2px; }
+  a.secondary { margin-top: 10px; color: var(--accent-ink); border: 1.5px solid var(--line); }
+</style>
+</head>
+<body>
+<main class="card">
+  <img class="icon" src="/sudoku/icon.png" width="88" height="88" alt="" aria-hidden="true">
+  <div class="eyebrow">Sudoku</div>
+  <h1 id="title">Daily Challenge</h1>
+  <p class="lede" id="lede">This link opens today's Daily Challenge in Sudoku.</p>
+  <a class="button primary" id="store" href="https://apps.apple.com/app/id6812304929">
+    <span id="storeName">Get Sudoku&nbsp;- Daily Brain Puzzles</span>
+    <span class="sub" id="storeSub">Download on the App Store</span>
+  </a>
+  <a class="button secondary" id="openApp" href="sudokupuzzle://open/daily">Open in the app</a>
+</main>
+<script>
+  // No automatic jump to the App Store: a link opened inside another app's browser lands here even when Sudoku is
+  // installed (12.12.2026). Turkish for Turkish phones, English otherwise.
+  if ((navigator.language || "en").toLowerCase().indexOf("tr") === 0) {
+    document.documentElement.lang = "tr";
+    document.getElementById("title").textContent = "Günlük Meydan Okuma";
+    document.getElementById("lede").textContent = "Bu link Sudoku'da bugünün Günlük Meydan Okuması'nı açar.";
+    document.getElementById("storeName").textContent = "Sudoku\u00a0- Daily Brain Puzzles'ı indir";
+    document.getElementById("storeSub").textContent = "App Store'dan indir";
+    document.getElementById("openApp").textContent = "Uygulamada aç";
+  }
+</script>
+</body>
+</html>
