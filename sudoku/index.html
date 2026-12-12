@@ -243,12 +243,12 @@
   iCloud (the public database of Sudoku's iCloud container) when you open it,
   and again when you return to it, at most once an hour (if a read fails, for
   example offline, it is tried again the next time you return). Every player reads the
-  same record. It lets us make full-screen ads <strong>rarer</strong> or switch
-  the banner or full-screen ads off — for example if an ad network causes
-  problems. It can never make full-screen ads more frequent than the rule built
-  into the app: at most once every 5 times you leave a win screen. The app
-  accepts a value between 5 and 20 only, and anything else falls back to the
-  built-in rule. Rewarded videos have no such switch, because you ask for them.
+  same record. It lets us change how often full-screen ads appear or switch the
+  banner or full-screen ads off — for example if an ad network causes problems.
+  The rule built into the app is at most once every 10 times you leave a win
+  screen; the record can only set it between once every 5 and once every 20
+  times, so full-screen ads are never more frequent than once every 5. Anything
+  else falls back to the built-in rule. Rewarded videos have no such switch, because you ask for them.
   The record contains no personal data, the app only reads it and never writes
   to it, and no iCloud sign-in is needed to read it; Apple only sees the request
   itself, like any connection to its servers. The last values read are kept on
@@ -1007,12 +1007,12 @@
   saatte en fazla bir kez (okuma başarısız olursa, örneğin çevrimdışıyken,
   uygulamaya bir sonraki dönüşünüzde yeniden denenir), Apple'ın iCloud hizmetindeki herkese açık bir ayar
   kaydını (Sudoku'nun iCloud kapsayıcısındaki herkese açık veritabanı) okur.
-  Bütün oyuncular aynı kaydı okur. Bu kayıtla tam ekran reklamları
-  <strong>seyrekleştirebilir</strong> ya da banner'ı veya tam ekran reklamları
-  kapatabiliriz — örneğin bir reklam ağı sorun çıkarırsa. Tam ekran reklamlar
-  bununla hiçbir zaman uygulamanın içine yazılmış kuraldan daha sık hale
-  getirilemez: kazanma ekranından her 5 çıkışta en fazla bir kez. Uygulama
-  yalnızca 5 ile 20 arasındaki bir değeri kabul eder; başka her değerde
+  Bütün oyuncular aynı kaydı okur. Bu kayıtla tam ekran reklamların sıklığını
+  değiştirebilir ya da banner'ı veya tam ekran reklamları kapatabiliriz —
+  örneğin bir reklam ağı sorun çıkarırsa. Uygulamanın içine yazılmış kural,
+  kazanma ekranından her 10 çıkışta en fazla bir kezdir; kayıt bunu yalnızca
+  her 5 ile her 20 çıkış arasında ayarlayabilir, yani tam ekran reklamlar
+  hiçbir zaman 5 çıkışta bir keresinden sık olmaz. Başka her değerde
   uygulamanın kendi kuralı geçerli olur. Ödüllü videoların böyle bir anahtarı
   yoktur, çünkü onları siz istersiniz. Kayıt kişisel veri içermez; uygulama onu
   yalnızca okur, hiçbir zaman yazmaz ve okumak için iCloud'a giriş yapmış olmanız
