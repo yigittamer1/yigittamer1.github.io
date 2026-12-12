@@ -13,6 +13,10 @@
               "difficulty": "?*"
             },
             "comment": "A shared Sudoku puzzle"
+          },
+          {
+            "/": "/sudoku/open/*",
+            "comment": "Sudoku: open the Daily, the Weekly Challenge, the Journey or Play (In-App Events, Game Center activities)"
           }
         ]
       },
