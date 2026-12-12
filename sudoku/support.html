@@ -52,7 +52,7 @@
 <body>
 <main>
   <h1 id="en">Support</h1>
-  <p class="updated">Sudoku - Daily Brain Puzzles · Last updated 10 December 2026 (version 1.1.2)</p>
+  <p class="updated">Sudoku - Daily Brain Puzzles · Last updated 12 December 2026 (version 1.1.2)</p>
 
   <div class="langbar">
     <a href="#tr">Türkçe</a>
@@ -62,7 +62,7 @@
   <div class="summary">
     <p><strong>Need a hand?</strong> Email
     <a href="mailto:yigittamer99@gmail.com">yigittamer99@gmail.com</a>. One
-    person reads it, so please say which iPhone and iOS version you are on —
+    person reads it, so please say which iPhone or iPad and iOS version you are on —
     it usually saves a round trip. Sudoku shows ads and has no in-app
     purchases, so there are no billing questions to answer.</p>
   </div>
@@ -221,19 +221,23 @@
   first; the hint comes once it has played to the end. If no video is
   available, you get no hint (see "A video didn't play"). There are no hints in
   the Weekly Challenge.</p>
-  <p><strong>How does a hint work?</strong> From version 1.1.1 a hint shows
-  you why, in three steps on a card under the board: first the cell to look at
-  (the one you selected, if plain logic can fill it; otherwise the easiest one
-  on the board), then the reason — the row, column or box that leaves only one
-  number or one place lights up, with the numbers that rule the others out — and then the number goes in and the card
-  names the technique. The hint is used as soon as the card opens, because its
-  first step already shows the cell: <em>I'll find it</em> closes the card and
-  leaves the cell for you, but the hint is spent. If you leave the game or close
-  the app with the card open, the number is placed. On a step too hard to show
-  in one picture, the hint gives the number directly, as before. To have every
-  hint fill its cell straight away, turn off Me → Settings → Gameplay → <em>Explain
-  hints</em>. A cell filled by a hint adds nothing to your score, and Undo does
-  not take it back.</p>
+  <p><strong>Which cell does a hint fill?</strong> From version 1.1.2, if you
+  have selected a cell that is empty or holds a wrong number, the hint always
+  goes to that cell. If no cell is selected, or the selected cell is already
+  correct or was given at the start, the hint picks the easiest cell on the
+  board.</p>
+  <p><strong>How does a hint work?</strong> A hint shows you why, in three steps
+  on a card under the board: first the cell to look at; then, when you tap
+  <em>Show why</em>, the reason — the row, column or box that leaves only one
+  number or one place lights up, with the numbers that rule the others out;
+  then the Place button puts the number in and the card names the technique.
+  The hint counts as used as soon as the card opens, and it always ends with
+  its number on the board: if the card closes in any other way, for example
+  when you leave the game or close the app, the number is placed. When the
+  selected cell can't be shown with a simple step, the hint gives its number
+  directly. To have every hint fill its cell straight away, turn off
+  Me → Settings → Gameplay → <em>Explain hints</em>. A cell filled by a hint
+  adds nothing to your score, and Undo does not take it back.</p>
   <p><strong>What does the Magic Pencil do?</strong> It writes every possible
   candidate into all empty cells at once. The first time you use it in a puzzle
   it costs charges — 1 on Easy, 2 on Medium, 3 on Hard, 4 on Expert, 5 on
@@ -367,7 +371,7 @@
   screen first opens, Sudoku quietly checks whether you are signed in to Game
   Center; if you are not, nothing pops up. To sign in, tap the
   <em>Game Center</em> row in the Me tab or <em>Sign In</em> on the
-  Leaderboards tab. If Game Center is turned off on your iPhone, the app asks
+  Leaderboards tab. If Game Center is turned off on your device, the app asks
   you to turn it on in iOS Settings → Game Center. To stop using it, sign out
   in iOS Settings → Game Center. Without Game Center everything else works as
   before: you can still play the Weekly Challenge, but you are not ranked and
@@ -377,16 +381,22 @@
   Center is described in the <a href="./#game-center">Privacy Policy</a>.</p>
   <p><strong>How does the Weekly Challenge work?</strong> Every week there is
   one puzzle, the same for everyone. A new one starts on Monday at 00:00 UTC,
-  and the level goes Hard, Expert, Master, Extreme in turn. You have one try:
+  and the level goes Hard, Expert, Master, Extreme in turn. The week is Game
+  Center's: when you are signed in and online, the app goes by Game Center's
+  week, so a changed device clock doesn't open another week's puzzle. You have one try:
   up to 3 mistakes, and the third ends the try, with no extra life. There are
   no hints and no Magic Pencil, and the puzzle can't be shared or saved. The
   clock starts the first time you open it (the app asks you to confirm) and
   then keeps running in real time, even if you leave the game, close the app
-  or switch to another device; it can't be paused. You can leave and come back
+  or switch to another device; it can't be paused, and setting the device's
+  clock back doesn't shorten it. You can leave and come back
   to the same board. A win pays no coins and doesn't count toward your
   streak, but it counts toward your statistics and your points, and your time goes to Game Center.
   A try you haven't finished when the week ends simply expires: it isn't
-  ranked and doesn't count as a loss. After you finish, on iOS 26 and signed
+  ranked and doesn't count as a loss. A time counts only in its own week: if
+  Game Center's week has already ended when the app would send it, it is not
+  sent. Delete All Data during a try ends it, and the week's try counts as
+  used. After you finish, on iOS 26 or later and signed
   in to Game Center, the result screen shows <em>Challenge a Friend</em>: it
   opens Apple's own Game Center screen, where you pick friends to invite to
   beat your time on that week's puzzle. Apple sends the invitation. A friend
@@ -400,8 +410,10 @@
   third, going by Game Center's ranking. The coins come with a card when you open
   Sudoku, signed in to Game Center, during the following week, once Game Center
   has ranked that week's times (until then the app asks again each time you
-  open it that week); if you don't open it signed in during that week, that
-  week's prize is not paid.
+  open it that week). If you use iCloud, the prize also waits until your coin
+  balance has arrived from iCloud on that device, so the two are not mixed up.
+  If you don't open it signed in during that week, that week's prize is not
+  paid.
   Each week's prize is paid once, even if you use several devices. The prize is
   in-game coins only (see the <a href="terms.html">Terms of Service</a>).</p>
   <p><strong>Awards.</strong> There are 40 awards: 20 general and 20 for the
@@ -430,7 +442,8 @@
   answer, the record that the app tour and How hints work have been shown, your acceptance of
   the Terms of Service, the full-screen ad count, the note that your welcome
   gift has been settled (so the gift is not given again), or this week's Weekly
-  Challenge try and the weeks whose prize you already received (so a week can't be
+  Challenge try (a try still in progress counts as used, because its board is
+  deleted) and the weeks whose prize you already received (so a week can't be
   played or paid twice). Scores and awards
   already sent to Game Center stay there; they are Apple's.</p>
   <p><strong>Is my progress syncing?</strong> Your puzzles and progress sync
@@ -550,8 +563,15 @@
   opens Sudoku's page in iOS Settings; choose the language under Language
   there.
   iOS restarts the app to apply it.</p>
-  <p><strong>Which iPhones?</strong> Sudoku is made for iPhone and needs iOS 17
-  or later.</p>
+  <p><strong>Which devices?</strong> Sudoku runs on iPhone and iPad with iOS 17
+  or later. On iPad it fills the screen in portrait, with the same game and
+  features as on iPhone.</p>
+  <p><strong>Can I play offline?</strong> Yes. Free play, the Daily Challenge
+  and the Journey can be played without an internet connection. Videos and
+  other ads, iCloud sync, Game Center (leaderboards, awards, the Weekly
+  Challenge ranking and its prize), the game settings read from iCloud and
+  Google's consent form need a connection. If no video can be shown, rewards
+  that need one aren't given (see "A video didn't play").</p>
 
   <h2>Anything else</h2>
   <p><a href="mailto:yigittamer99@gmail.com">yigittamer99@gmail.com</a> — how we
@@ -569,12 +589,12 @@
   <section lang="tr">
 
   <h1 id="tr">Destek</h1>
-  <p class="updated">Sudoku - Daily Brain Puzzles · Son güncelleme 10 Aralık 2026 (1.1.2 sürümü)</p>
+  <p class="updated">Sudoku - Daily Brain Puzzles · Son güncelleme 12 Aralık 2026 (1.1.2 sürümü)</p>
 
   <div class="summary">
     <p><strong>Yardım mı lazım?</strong>
     <a href="mailto:yigittamer99@gmail.com">yigittamer99@gmail.com</a> adresine
-    yazın. Gelen postaları tek bir kişi okuyor; hangi iPhone ve iOS sürümünü
+    yazın. Gelen postaları tek bir kişi okuyor; hangi iPhone ya da iPad'i ve hangi iOS sürümünü
     kullandığınızı yazarsanız genelde bir tur zaman kazandırıyor. Sudoku reklam
     gösterir ve uygulama içi satın alma yoktur, dolayısıyla ödeme konulu bir soru
     da olmuyor.</p>
@@ -742,17 +762,20 @@
   bir ipucu daha alabilirsiniz — istediğiniz kadar (düğmede ▶ görünür). Önce
   video oynar; ipucu, video sonuna kadar izlenince gelir. Video yoksa ipucu
   verilmez (bkz. "Video açılmadı"). Haftanın Meydan Okuması'nda ipucu yoktur.</p>
-  <p><strong>İpucu nasıl çalışır?</strong> 1.1.1 sürümünden itibaren ipucu
-  nedenini tahtanın altındaki bir kartta üç adımda gösterir: önce bakılacak
-  hücre (seçtiğiniz hücre düz mantıkla doldurulabiliyorsa o, değilse tahtadaki
-  en kolay hücre), sonra neden — tek bir rakam ya da tek bir yer bırakan
-  satır, sütun ya da kutu, diğer rakamları eleyen rakamlarla birlikte yanar — ve sonra rakam yerleşir, kart
-  tekniğin adını söyler. İpucu kart açılır açılmaz kullanılmış sayılır, çünkü
-  ilk adım hücreyi zaten gösterir: <em>Kendim bulacağım</em> kartı kapatır ve
-  hücreyi size bırakır, ama ipucu harcanmıştır. Kart açıkken oyundan çıkar ya
-  da uygulamayı kapatırsanız rakam yerleşir. Tek bir resimde gösterilemeyecek
-  kadar zor bir adımda ipucu, eskisi gibi rakamı doğrudan verir. Her ipucunun
-  hücresini hemen doldurmasını isterseniz Ben → Ayarlar → Oynanış → <em>İpuçlarını
+  <p><strong>İpucu hangi hücreyi doldurur?</strong> 1.1.2 sürümünden itibaren,
+  boş ya da yanlış rakam taşıyan bir hücre seçtiyseniz ipucu her zaman o
+  hücreye gider. Hiçbir hücre seçili değilse ya da seçili hücre zaten doğruysa
+  veya baştan verilmişse, ipucu tahtadaki en kolay hücreyi seçer.</p>
+  <p><strong>İpucu nasıl çalışır?</strong> İpucu nedenini tahtanın altındaki
+  bir kartta üç adımda gösterir: önce bakılacak hücre; <em>Nedenini
+  göster</em>'e dokununca neden — tek bir rakam ya da tek bir yer bırakan
+  satır, sütun ya da kutu, diğer rakamları eleyen rakamlarla birlikte yanar;
+  sonra yerleştir düğmesi rakamı koyar ve kart tekniğin adını söyler. İpucu
+  kart açılır açılmaz kullanılmış sayılır ve her zaman rakamı tahtaya koyarak
+  biter: kart başka bir yoldan kapanırsa, örneğin oyundan çıkarsanız ya da
+  uygulamayı kapatırsanız, rakam yerleşir. Seçili hücre basit bir adımla
+  gösterilemiyorsa ipucu rakamı doğrudan verir. Her ipucunun hücresini hemen
+  doldurmasını isterseniz Ben → Ayarlar → Oynanış → <em>İpuçlarını
   açıkla</em>'yı kapatın. İpucunun doldurduğu hücre puanınıza bir şey eklemez
   ve Geri Al onu geri almaz.</p>
   <p><strong>Sihirli Kalem ne yapar?</strong> Tüm boş hücrelere olası adayları
@@ -892,7 +915,7 @@
   ilk açıldığında Sudoku, Game Center'a giriş yapmış olup olmadığınıza sessizce
   bakar; giriş yapmamışsanız hiçbir şey çıkmaz. Giriş yapmak için Ben
   sekmesindeki <em>Game Center</em> satırına ya da Sıralama sekmesindeki
-  <em>Giriş Yap</em>'a dokunun. iPhone'unuzda Game Center kapalıysa uygulama
+  <em>Giriş Yap</em>'a dokunun. Cihazınızda Game Center kapalıysa uygulama
   onu iOS Ayarları → Game Center'dan açmanızı ister. Kullanmayı bırakmak için
   iOS Ayarları → Game Center'dan çıkış yapın. Game Center olmadan diğer her şey
   eskisi gibi çalışır: Haftanın Meydan Okuması'nı yine oynayabilirsiniz, ama
@@ -903,16 +926,24 @@
   <a href="./#game-center-tr">Gizlilik Politikası</a> anlatır.</p>
   <p><strong>Haftanın Meydan Okuması nasıl işler?</strong> Her hafta herkes
   için aynı olan bir bulmaca vardır. Yenisi pazartesi UTC'ye göre 00:00'da
-  başlar ve seviye sırayla Zor, Uzman, Usta, Aşırı olur. Tek deneme hakkınız
+  başlar ve seviye sırayla Zor, Uzman, Usta, Aşırı olur. Hafta Game Center'ın
+  haftasıdır: Game Center'a giriş yapmış ve internete bağlıyken uygulama Game
+  Center'ın haftasına bakar; bu yüzden cihaz saatini değiştirmek başka bir
+  haftanın bulmacasını açmaz. Tek deneme hakkınız
   var: en fazla 3 hata; üçüncü hata denemeyi bitirir ve ekstra can yoktur.
   İpucu ve Sihirli Kalem yoktur, bulmaca paylaşılamaz ve kaydedilemez. Süre,
   bulmacayı ilk açtığınızda başlar (uygulama önce onay ister) ve sonra gerçek
   zamanla işlemeye devam eder: oyundan çıksanız, uygulamayı kapatsanız ya da
-  başka bir cihaza geçseniz de durmaz; duraklatılamaz. Çıkıp aynı tahtaya geri
+  başka bir cihaza geçseniz de durmaz; duraklatılamaz ve cihaz saatini geri
+  almak süreyi kısaltmaz. Çıkıp aynı tahtaya geri
   dönebilirsiniz. Galibiyet coin kazandırmaz ve serinize sayılmaz, ama
   istatistiklerinize ve puanınıza sayılır; süreniz Game Center'a gider. Hafta biterken
   bitirmediğiniz deneme sona erer: sıralamaya girmez ve yenilgi sayılmaz.
-  Bitirdikten sonra, iOS 26'da ve Game Center'a giriş yapmışken sonuç ekranında
+  Süre yalnızca kendi haftasında sayılır: uygulama süreyi göndereceği sırada
+  Game Center'ın haftası bitmişse süre gönderilmez. Deneme sürerken Tüm
+  Verileri Sil'i kullanırsanız deneme biter ve o haftanın hakkı kullanılmış
+  sayılır.
+  Bitirdikten sonra, iOS 26 ve sonrasında, Game Center'a giriş yapmışken sonuç ekranında
   <em>Arkadaşına Meydan Oku</em> düğmesi çıkar: Apple'ın kendi Game Center
   ekranını açar; orada o haftanın bulmacasında sürenizi geçmeye davet edeceğiniz
   arkadaşları seçersiniz. Daveti Apple gönderir. Kabul eden arkadaş Sudoku'yu
@@ -925,8 +956,10 @@
   100, ikinciye 50, üçüncüye 25. Coinler, sonraki hafta içinde Sudoku'yu Game
   Center'a giriş yapmış olarak açtığınızda, Game Center o haftanın sürelerini
   sıraladıktan sonra bir kartla gelir (o zamana kadar uygulama o hafta her
-  açılışta yeniden sorar); o hafta içinde giriş yapmış olarak açmazsanız o
-  haftanın ödülü verilmez. Her haftanın
+  açılışta yeniden sorar). iCloud kullanıyorsanız ödül, coin bakiyeniz
+  iCloud'dan o cihaza inene kadar da bekler; böylece ikisi birbirine
+  karışmaz. O hafta içinde giriş yapmış olarak açmazsanız o haftanın ödülü
+  verilmez. Her haftanın
   ödülü, birden çok cihaz kullansanız da bir kez verilir. Ödül yalnızca oyun
   içi coindir (bkz. <a href="terms.html#tr">Kullanım Koşulları</a>).</p>
   <p><strong>Ödüller.</strong> 40 ödül var: 20 genel ve 20 Yolculuk ödülü.
@@ -955,7 +988,8 @@
   İpucu nasıl çalışır'ın gösterildiğine dair kaydı, Kullanım Koşulları'nı kabul ettiğinize dair
   kaydı, tam ekran reklam sayacını, hoş geldin hediyenizin sonuçlandığına
   dair kaydı (hediye yeniden verilmesin diye), bu haftanın Haftanın Meydan Okuması
-  denemesini ve ödülü ödenmiş haftaları (bir hafta iki kez oynanamasın ya da
+  denemesini (süren bir deneme kullanılmış sayılır, çünkü tahtası silinir) ve
+  ödülü ödenmiş haftaları (bir hafta iki kez oynanamasın ya da
   ödenmesin diye) değiştirmez. Game Center'a daha
   önce gönderilmiş skorlar ve ödüller orada kalır; onlar Apple'ındır.</p>
   <p><strong>İlerlemem senkronlanıyor mu?</strong> Bulmacalarınız ve
@@ -1080,8 +1114,16 @@
   Svenska, Türkçe, Українська, 简体中文 ve 繁體中文. Ben → Ayarlar → Dil, iOS
   Ayarları'nda Sudoku'nun sayfasını açar; dili oradaki Dil satırından seçin.
   iOS, uygulanması için uygulamayı yeniden başlatır.</p>
-  <p><strong>Hangi iPhone'lar?</strong> Sudoku iPhone için yapıldı ve iOS 17 ya
-  da üstünü gerektirir.</p>
+  <p><strong>Hangi cihazlar?</strong> Sudoku, iOS 17 ya da üstü yüklü iPhone ve
+  iPad'de çalışır. iPad'de dikey olarak tüm ekranı kaplar; oyun ve özellikler
+  iPhone'dakiyle aynıdır.</p>
+  <p><strong>İnternetsiz oynayabilir miyim?</strong> Evet. Serbest oyun,
+  Günlük Meydan Okuma ve Yolculuk internet bağlantısı olmadan oynanabilir.
+  Videolar ve diğer reklamlar, iCloud senkronu, Game Center (sıralamalar,
+  ödüller, Haftanın Meydan Okuması sıralaması ve ödülü), iCloud'dan okunan
+  oyun ayarları ve Google'ın onay penceresi için bağlantı gerekir. Hiçbir
+  video gösterilemezse, video gerektiren ödüller verilmez (bkz. "Video
+  açılmadı").</p>
 
   <h2>Başka bir konu</h2>
   <p><a href="mailto:yigittamer99@gmail.com">yigittamer99@gmail.com</a> — bize

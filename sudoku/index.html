@@ -65,7 +65,7 @@
 <body>
 <main>
   <h1 id="en">Privacy Policy</h1>
-  <p class="updated">Sudoku - Daily Brain Puzzles · Last updated 10 December 2026 ·
+  <p class="updated">Sudoku - Daily Brain Puzzles · Last updated 12 December 2026 ·
   effective with version 1.1.2</p>
   <p class="updated">A Turkish translation of this policy follows the English text.
   If the two differ, the English text applies.</p>
@@ -106,8 +106,8 @@
     </ul>
   </div>
 
-  <p>This policy describes Sudoku version 1.1.2 and later, on iPhone, and these
-  web pages. Earlier versions used a different ad provider and their own
+  <p>This policy describes Sudoku version 1.1.2 and later, on iPhone and iPad, and
+  these web pages. Earlier versions used a different ad provider and their own
   ad-choice screen; when you update to 1.1.2, the choice you made there is
   deleted from your device and Google's consent form asks you instead.</p>
 
@@ -138,7 +138,8 @@
     your Journey points, how many puzzles you have won without a mistake, in all
     and on Extreme (for the awards), your Weekly Challenge attempt for the
     current week (when you started it, whether you finished or lost it, and your
-    time), how many Weekly Challenges you have finished, and the weeks whose
+    time; this device also keeps the longest time it has seen for that try, so
+    that setting the clock back cannot shorten it), how many Weekly Challenges you have finished, and the weeks whose
     prize you have already received.</li>
     <li>A note that your welcome gift has been settled (whether or not it was
     given), so that it is not given again.</li>
@@ -211,7 +212,8 @@
   <h2 id="remote-settings">Game settings from iCloud</h2>
   <p>From version 1.1.2, the app reads one public settings record from Apple's
   iCloud (the public database of Sudoku's iCloud container) when you open it,
-  and again at most once an hour when you return to it. Every player reads the
+  and again when you return to it, at most once an hour (if a read fails, for
+  example offline, it is tried again the next time you return). Every player reads the
   same record. It lets us make full-screen ads <strong>rarer</strong> or switch
   the banner or full-screen ads off — for example if an ad network causes
   problems. It can never make full-screen ads more frequent than the rule built
@@ -227,7 +229,7 @@
   <p>Sudoku can use Apple's Game Center for its leaderboards, awards and the
   Weekly Challenge. Game Center is optional. When the main screen first opens,
   the app checks quietly whether you are signed in to Game Center on this
-  iPhone; if you are not, nothing appears and nothing is sent. You can sign in
+  device; if you are not, nothing appears and nothing is sent. You can sign in
   from Me → Game Center or the Leaderboards tab, and sign out in iOS Settings →
   Game Center.</p>
   <p>While you are signed in, the app sends Game Center:</p>
@@ -251,8 +253,11 @@
   <a href="https://www.apple.com/legal/privacy/">privacy policy</a>. To show
   the leaderboards, the app loads from Game Center the names, pictures and
   scores of other players and your own rank; it shows them and does not keep
-  them. When a week ends, it asks Game Center for your rank in that week's
-  Weekly Challenge, to pay the prize. We do not receive your Game Center data
+  them. When you open the Leaderboards tab, it asks Game Center which week it
+  is, so that a changed device clock cannot open another week's Weekly
+  Challenge, and before sending a Weekly Challenge time it checks that Game
+  Center's week has not already ended. When a week ends, it asks Game Center
+  for your rank in that week's Weekly Challenge, to pay the prize. We do not receive your Game Center data
   from Apple; like any player, we can only see the leaderboards that Game Center
   shows. Your Game Center name and ID are never sent to the ad companies or to
   our usage statistics. If you are not signed in, none of this is sent and the
@@ -421,9 +426,9 @@
   <p>Events made before you answer the consent form wait in the app's memory and
   are sent only if your answer allows usage statistics; otherwise they are
   dropped when the app closes. Google processes these statistics for us and on
-  our behalf; Google Analytics keeps event-level data for 14 months and then
-  deletes it automatically, and its summary reports keep only totals that are
-  not linked to you. <strong>Delete All Data also resets your usage
+  our behalf; Google Analytics deletes event-level data automatically, at the
+  latest 14 months after your last use of the app, and its summary reports keep
+  only totals that are not linked to you. <strong>Delete All Data also resets your usage
   statistics:</strong> the app asks Firebase for a new app instance ID and
   deletes the Firebase installation, so statistics sent later are not linked to
   those sent before. See also
@@ -593,8 +598,9 @@
   statistics are not linked to earlier ones. This cannot be undone.</p>
   <p>It does not reset your other settings, the full-screen ad count, the copy of
   the game settings read from iCloud, the note that your welcome gift has been
-  settled (on the device or in iCloud), this week's Weekly Challenge attempt and
-  the weeks whose prize you have already received (on the device and in iCloud,
+  settled (on the device or in iCloud), this week's Weekly Challenge attempt (a
+  try still in progress counts as used, because its board is deleted) and the
+  weeks whose prize you have already received (on the device and in iCloud,
   so a week can't be played or paid twice), your survey answer and the record
   that the app tour and How hints work have been shown, your acceptance of the
   Terms of Service, the notification question records, the rating-request
@@ -607,7 +613,8 @@
   those (see Game Center).</p>
   <p>Statistics already sent to Google Analytics are linked only to the earlier
   random ID, which we cannot connect to you, so we cannot look them up by your
-  name or email; they are deleted automatically after 14 months. Data held by
+  name or email; they are deleted automatically, at the latest 14 months after
+  your last use of the app. Data held by
   the ad companies is not covered by Delete All Data; to ask them, use the links
   under Advertising. Deleting Sudoku's data from iCloud in iOS Settings also
   deletes your synced progress on all your devices.</p>
@@ -655,8 +662,9 @@
     <li>What the app keeps on your device and in your iCloud stays there until
     you erase it. Delete All Data erases your game data from both; what it
     leaves is listed under Deleting your data.</li>
-    <li>Usage statistics: event-level data is kept by Google Analytics for 14
-    months and then deleted automatically.</li>
+    <li>Usage statistics: Google Analytics deletes event-level data
+    automatically, at the latest 14 months after your last use of the
+    app.</li>
     <li>Your choices in Google's consent form: on your device until you change
     them or delete the app; Google may ask again when it needs to.</li>
     <li>Support emails: for as long as we need them to answer your request. If
@@ -670,7 +678,8 @@
   security. No method is perfectly secure, so we keep the data we handle to a
   minimum: apart from support emails and the pseudonymous usage statistics, we
   hold no personal data of our own. We share data only with the companies named
-  on this page, and only for the purposes described here. Google processes the
+  on this page, and only for the purposes described here; each of them provides
+  the same or equal protection of user data as described in this policy. Google processes the
   usage statistics on our behalf; the ad companies use the data they receive as
   described in their own policies.</p>
 
@@ -744,7 +753,7 @@
   <section lang="tr">
 
   <h1 id="tr">Gizlilik Politikası</h1>
-  <p class="updated">Sudoku - Daily Brain Puzzles · Son güncelleme 10 Aralık 2026 ·
+  <p class="updated">Sudoku - Daily Brain Puzzles · Son güncelleme 12 Aralık 2026 ·
   1.1.2 sürümüyle geçerli</p>
   <p class="updated">Bu metin İngilizce sürümün Türkçe çevirisidir. Bir uyuşmazlık
   durumunda İngilizce metin esas alınır.</p>
@@ -783,7 +792,7 @@
     </ul>
   </div>
 
-  <p>Bu politika, iPhone'daki Sudoku'nun 1.1.2 ve sonraki sürümlerini ve bu web
+  <p>Bu politika, iPhone ve iPad'deki Sudoku'nun 1.1.2 ve sonraki sürümlerini ve bu web
   sayfalarını anlatır. Önceki sürümler başka bir reklam sağlayıcısı ve kendi
   reklam tercihi ekranlarını kullanıyordu; 1.1.2'ye güncellediğinizde orada
   yaptığınız tercih cihazınızdan silinir ve onun yerine Google'ın onay penceresi
@@ -816,7 +825,8 @@
     göre sayılır), Yolculuk puanınız, hatasız kazandığınız bulmaca sayısı,
     toplamda ve Extreme'de (ödüller için), bu haftaki Haftanın Meydan Okuması
     denemeniz (ne zaman başladığınız, bitirdiğiniz ya da kaybettiğiniz ve
-    süreniz), bitirdiğiniz Haftanın Meydan Okuması sayısı ve ödülünü almış
+    süreniz; saat geri alınarak süre kısaltılamasın diye bu cihaz, o deneme
+    için gördüğü en uzun süreyi de tutar), bitirdiğiniz Haftanın Meydan Okuması sayısı ve ödülünü almış
     olduğunuz haftalar.</li>
     <li>Hoş geldin hediyenizin sonuçlandığına (verilmiş olsun ya da olmasın)
     dair bir kayıt; hediye yeniden verilmesin diye tutulur.</li>
@@ -890,7 +900,8 @@
 
   <h2 id="uzaktan-ayarlar">iCloud'dan gelen oyun ayarları</h2>
   <p>1.1.2 sürümünden itibaren uygulama, açılışta ve uygulamaya döndüğünüzde
-  saatte en fazla bir kez, Apple'ın iCloud hizmetindeki herkese açık bir ayar
+  saatte en fazla bir kez (okuma başarısız olursa, örneğin çevrimdışıyken,
+  uygulamaya bir sonraki dönüşünüzde yeniden denenir), Apple'ın iCloud hizmetindeki herkese açık bir ayar
   kaydını (Sudoku'nun iCloud kapsayıcısındaki herkese açık veritabanı) okur.
   Bütün oyuncular aynı kaydı okur. Bu kayıtla tam ekran reklamları
   <strong>seyrekleştirebilir</strong> ya da banner'ı veya tam ekran reklamları
@@ -908,7 +919,7 @@
   <h2 id="game-center-tr">Game Center</h2>
   <p>Sudoku, sıralamalar, ödüller ve Haftanın Meydan Okuması için Apple'ın Game
   Center'ını kullanabilir. Game Center isteğe bağlıdır. Ana ekran ilk
-  açıldığında uygulama, bu iPhone'da Game Center'a giriş yapmış olup
+  açıldığında uygulama, bu cihazda Game Center'a giriş yapmış olup
   olmadığınıza sessizce bakar; giriş yapmamışsanız hiçbir şey çıkmaz ve hiçbir
   şey gönderilmez. Ben → Game Center'dan ya da Sıralama sekmesinden giriş
   yapabilir, iOS Ayarları → Game Center'dan çıkış yapabilirsiniz.</p>
@@ -933,7 +944,11 @@
   <a href="https://www.apple.com/legal/privacy/">gizlilik politikasına</a> göre
   işler. Uygulama, sıralamaları göstermek için diğer oyuncuların adlarını,
   resimlerini ve skorlarını ve sizin sıranızı Game Center'dan yükler; bunları
-  gösterir ve saklamaz. Bir hafta bittiğinde, ödülü vermek için o haftanın
+  gösterir ve saklamaz. Sıralama sekmesini açtığınızda, değiştirilmiş bir
+  cihaz saati başka bir haftanın Haftanın Meydan Okuması'nı açamasın diye
+  hangi haftada olunduğunu Game Center'a sorar; bir Haftanın Meydan Okuması
+  süresini göndermeden önce de Game Center'ın haftasının bitmediğini kontrol
+  eder. Bir hafta bittiğinde, ödülü vermek için o haftanın
   Haftanın Meydan Okuması'ndaki sıranızı Game Center'a sorar. Game Center
   verilerinizi Apple'dan almayız; her oyuncu gibi biz de yalnızca Game Center'ın
   gösterdiği sıralamaları görebiliriz. Game Center adınız ve kimliğiniz reklam
@@ -1117,8 +1132,8 @@
   <p>Onay penceresini cevaplamadan önce oluşan olaylar uygulamanın belleğinde
   bekler ve yalnızca cevabınız kullanım istatistiklerine izin veriyorsa
   gönderilir; aksi halde uygulama kapanınca atılır. Google bu istatistikleri
-  bizim için ve bizim adımıza işler; Google Analytics olay düzeyindeki verileri
-  14 ay tutar, sonra kendiliğinden siler; Google'ın özet raporlarında yalnızca
+  bizim için ve bizim adımıza işler; Google Analytics olay düzeyindeki verileri,
+  en geç uygulamayı son kullanmanızdan 14 ay sonra kendiliğinden siler; Google'ın özet raporlarında yalnızca
   size bağlı olmayan toplamlar kalır. <strong>Tüm Verileri Sil, kullanım
   istatistiklerinizi de sıfırlar:</strong> uygulama Firebase'den yeni bir
   uygulama örneği kimliği ister ve Firebase kurulumunu siler; böylece sonradan
@@ -1303,8 +1318,9 @@
   alınamaz.</p>
   <p>Diğer ayarlarınızı, tam ekran reklam sayacını, iCloud'dan okunan oyun
   ayarlarının kopyasını, hoş geldin hediyenizin sonuçlandığına dair kaydı (ne
-  cihazda ne iCloud'da), bu haftanın Haftanın Meydan Okuması denemesini ve
-  ödülü ödenmiş haftaları (cihazda ve iCloud'da; bir hafta iki kez oynanamasın
+  cihazda ne iCloud'da), bu haftanın Haftanın Meydan Okuması denemesini
+  (süren bir deneme kullanılmış sayılır, çünkü tahtası silinir) ve ödülü
+  ödenmiş haftaları (cihazda ve iCloud'da; bir hafta iki kez oynanamasın
   ya da ödenmesin diye), anket cevabınızı ve uygulama turunun ve İpucu nasıl
   çalışır'ın gösterildiğine dair kaydı, Kullanım Koşulları'nı kabul ettiğinize
   dair kaydı, bildirim sorusu kayıtlarını, puan verme isteği kaydını, Game
@@ -1317,7 +1333,8 @@
   ödülleri silmez; onları Apple tutar (bkz. Game Center).</p>
   <p>Google Analytics'e daha önce gönderilmiş istatistikler yalnızca önceki
   rastgele kimliğe bağlıdır; bu kimliği size bağlayamadığımız için onları adınız
-  ya da e-postanızla bulamayız; 14 ay sonra kendiliğinden silinirler. Reklam
+  ya da e-postanızla bulamayız; en geç uygulamayı son kullanmanızdan 14 ay
+  sonra kendiliğinden silinirler. Reklam
   şirketlerinin tuttuğu veriler Tüm Verileri Sil'in kapsamında değildir; onlara
   başvurmak için Reklamlar bölümündeki bağlantıları kullanın. Sudoku'nun
   verilerini iOS Ayarları'nda iCloud'dan silmek de senkronize ilerlemenizi bütün
@@ -1370,8 +1387,8 @@
     <li>Uygulamanın cihazınızda ve iCloud hesabınızda tuttukları, siz silene
     kadar orada kalır. Tüm Verileri Sil, oyun verilerinizi ikisinden de siler;
     bu işlemin bıraktıkları Verilerinizi silmek bölümünde listelenmiştir.</li>
-    <li>Kullanım istatistikleri: olay düzeyindeki veriler Google Analytics'te
-    14 ay tutulur, sonra kendiliğinden silinir.</li>
+    <li>Kullanım istatistikleri: Google Analytics olay düzeyindeki verileri,
+    en geç uygulamayı son kullanmanızdan 14 ay sonra kendiliğinden siler.</li>
     <li>Google'ın onay penceresindeki seçimleriniz: siz değiştirene ya da
     uygulamayı silene kadar cihazınızda; Google gerektiğinde yeniden
     sorabilir.</li>
@@ -1387,7 +1404,8 @@
   değildir; bu yüzden işlediğimiz veriyi en azda tutarız: destek e-postaları ve
   takma kimlikli kullanım istatistikleri dışında bize ait hiçbir kişisel veri
   tutmayız. Verileri yalnızca bu sayfada adı geçen şirketlerle ve yalnızca
-  burada anlatılan amaçlarla paylaşırız. Google kullanım istatistiklerini bizim
+  burada anlatılan amaçlarla paylaşırız; bu şirketlerin her biri kullanıcı
+  verilerine bu politikada anlatılanla aynı ya da eşdeğer koruma sağlar. Google kullanım istatistiklerini bizim
   adımıza işler; reklam şirketleri aldıkları verileri kendi politikalarında
   anlatıldığı gibi kullanır.</p>
 
