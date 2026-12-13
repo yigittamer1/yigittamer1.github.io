@@ -195,14 +195,11 @@
     coins), and, while a win screen is open, that win's coins, which are added
     when you leave it (or the next time you open Sudoku).</li>
     <li>Which version of the Terms of Service you have accepted, whether the
-    app has already asked iOS about notifications or shown the Remind Me card,
-    and iOS's last answer about notifications (so the reminders can follow
+    app has already asked iOS about notifications, and iOS's last answer about notifications (so the reminders can follow
     it).</li>
-    <li>For the rating request: how many puzzles you have won, which of those
-    win counts it last asked at, and the dates it asked Apple to show its rating
-    window (Apple limits how often that window can appear in a year). The rating
-    window itself is Apple's; once iOS's yearly limit is reached, Rate Sudoku
-    opens Sudoku's page in the App Store instead.</li>
+    <li>For the rating request: how many puzzles you have won without a mistake
+    and which of those counts (10, 30 or 50) it last asked at. The rating window
+    itself is Apple's, and iOS decides whether it appears.</li>
     <li>If you use Game Center: a record of what the app last sent to Game
     Center (each award's progress and whether this week's Weekly Challenge time
     has been accepted) and which week's prize it last checked, so it does not
@@ -387,7 +384,7 @@
     <li>the first-launch steps (terms, consent step, tour, How hints work,
     survey answer, lesson) and whether they were skipped, screens opened,
     settings changed, your answer to the notification question, opening the app
-    from a reminder (which kind of reminder), the rating card's answer, tapping
+    from a reminder (which kind of reminder), that Apple's rating window was asked for, tapping
     Share, opening a shared puzzle link (difficulty only), and deleting Game
     Data;</li>
     <li>a few rough groups about you as a player: your survey answer, the
@@ -464,12 +461,9 @@
 
   <h2 id="reminders">Reminders</h2>
   <p>Reminders are optional. The app asks iOS for notification permission
-  <strong>at most once</strong>, normally the first time you reach the Play tab
-  after the first-launch screens — or, if you answered the survey with
-  <em>I've never played Sudoku</em>, once you close the beginner lesson that
-  opens then. If that has not happened, a one-time <em>Remind Me</em> card
-  after a win, or the top row in Me → Settings → Notifications, can ask
-  instead. iOS itself shows its question only once, and you can say no; saying
+  <strong>at most once</strong>, after you first finish a puzzle without a
+  mistake — never as soon as you open the app. The top row in Me → Settings →
+  Notifications can also ask. iOS itself shows its question only once, and you can say no; saying
   no changes nothing else in the app. If you say yes, both reminders are
   switched on.</p>
   <p>You can change the answer at any time. In the app,
@@ -575,7 +569,7 @@
     <tr><td>Google User Messaging Platform</td><td>Showing the consent form and storing your choices</td><td>Technical device and app details, IP address</td></tr>
     <tr><td>Google AdMob, Unity Ads, Liftoff Monetize</td><td>Showing and measuring ads, preventing fraud; personalized ads only with consent</td><td>The data listed under Advertising</td></tr>
     <tr><td>Google Analytics for Firebase</td><td>Usage statistics to improve the game — only if your choices allow it</td><td>The data listed under Usage statistics</td></tr>
-    <tr><td>The App Store</td><td>Rating Sudoku, from the rating card</td><td>Handled by Apple</td></tr>
+    <tr><td>The App Store</td><td>Rating Sudoku, in Apple's rating window</td><td>Handled by Apple</td></tr>
     <tr><td>GitHub Pages</td><td>These web pages and the shared-puzzle page, when you open them</td><td>Standard connection details such as your IP address</td></tr>
   </table>
   </div>
@@ -957,15 +951,11 @@
     ödemez) ve bir kazanma ekranı açıkken, o galibiyetin ekrandan çıkınca (ya
     da Sudoku'yu bir sonraki açışınızda) eklenecek coin'leri.</li>
     <li>Kullanım Koşulları'nın hangi sürümünü kabul ettiğiniz, uygulamanın
-    bildirimler için iOS'a daha önce sorup sormadığı ya da Hatırlat kartını
-    gösterip göstermediği ve iOS'un bildirimlere verdiği son cevap
+    bildirimler için iOS'a daha önce sorup sormadığı ve iOS'un bildirimlere verdiği son cevap
     (hatırlatmalar onu izlesin diye).</li>
-    <li>Puan verme isteği için: kaç bulmaca kazandığınız, en son hangi galibiyet
-    sayısında sorulduğu ve Apple'ın puanlama penceresinin hangi tarihlerde
-    istendiği (Apple bu pencerenin bir yılda kaç kez çıkabileceğini
-    sınırlar). Puanlama penceresinin kendisi Apple'ındır; iOS'un yıllık sınırı
-    dolduğunda Sudoku'ya puan ver düğmesi bunun yerine Sudoku'nun App Store
-    sayfasını açar.</li>
+    <li>Puan verme isteği için: kaç bulmacayı hatasız kazandığınız ve en son
+    hangi sayıda (10, 30 ya da 50) sorulduğu. Puanlama penceresinin kendisi
+    Apple'ındır; çıkıp çıkmayacağına iOS karar verir.</li>
     <li>Game Center kullanıyorsanız: uygulamanın Game Center'a en son ne
     gönderdiğine dair bir kayıt (her ödülün ilerlemesi ve bu haftaki Haftanın
     Meydan Okuması sürenizin kabul edilip edilmediği) ve en son hangi haftanın
@@ -1163,7 +1153,7 @@
     <li>ilk açılış adımları (koşullar, onay adımı, tur, İpucu nasıl çalışır,
     anket cevabı, ders) ve atlanıp atlanmadıkları, açılan ekranlar, değiştirilen
     ayarlar, bildirim sorusuna verdiğiniz cevap, uygulamanın bir hatırlatmadan
-    açılması (hangi tür hatırlatma), puan kartına verilen cevap, Paylaş'a
+    açılması (hangi tür hatırlatma), Apple'ın puanlama penceresinin istendiği, Paylaş'a
     dokunmak, paylaşılan bir bulmaca bağlantısını açmak (yalnızca zorluk) ve
     Oyun Verileri'nin silinmesi;</li>
     <li>oyuncu olarak sizinle ilgili birkaç kaba grup: anket cevabınız, açtığınız
@@ -1244,12 +1234,9 @@
 
   <h2 id="hatirlatmalar">Hatırlatmalar</h2>
   <p>Hatırlatmalar isteğe bağlıdır. Uygulama bildirim iznini iOS'tan
-  <strong>en fazla bir kez</strong> ister; bu normalde ilk açılış ekranlarından
-  sonra Oyna sekmesine ilk ulaştığınızda olur — ankette
-  <em>Hiç Sudoku oynamadım</em>'ı seçtiyseniz, o sırada açılan yeni başlayan
-  dersini kapattığınızda. Bu olmadıysa, bir kazanmadan sonra bir kez çıkan
-  <em>Hatırlat</em> kartı ya da Ben → Ayarlar → Bildirimler'in üst satırı izni
-  bunun yerine isteyebilir. iOS sorusunu yalnızca bir kez gösterir ve hayır
+  <strong>en fazla bir kez</strong> ister: ilk kez bir bulmacayı hatasız
+  bitirdikten sonra — uygulamayı açar açmaz asla. Ben → Ayarlar →
+  Bildirimler'in üst satırı da izni isteyebilir. iOS sorusunu yalnızca bir kez gösterir ve hayır
   diyebilirsiniz; hayır demek uygulamada başka hiçbir şeyi değiştirmez. Evet
   derseniz iki hatırlatma da açılır.</p>
   <p>Cevabı istediğiniz zaman değiştirebilirsiniz. Uygulamada
@@ -1365,7 +1352,7 @@
     <tr><td>Google User Messaging Platform</td><td>Onay penceresini göstermek ve seçimlerinizi saklamak</td><td>Teknik cihaz ve uygulama bilgileri, IP adresi</td></tr>
     <tr><td>Google AdMob, Unity Ads, Liftoff Monetize</td><td>Reklam göstermek ve ölçmek, dolandırıcılığı önlemek; kişiselleştirilmiş reklam yalnızca onayla</td><td>Reklamlar bölümünde listelenen veriler</td></tr>
     <tr><td>Google Analytics for Firebase</td><td>Oyunu geliştirmek için kullanım istatistikleri — yalnızca seçimleriniz izin veriyorsa</td><td>Kullanım istatistikleri bölümünde listelenen veriler</td></tr>
-    <tr><td>App Store</td><td>Puan kartından Sudoku'ya puan vermek</td><td>Apple yürütür</td></tr>
+    <tr><td>App Store</td><td>Apple'ın puanlama penceresinde Sudoku'ya puan vermek</td><td>Apple yürütür</td></tr>
     <tr><td>GitHub Pages</td><td>Açtığınızda bu web sayfaları ve paylaşılan bulmaca sayfası</td><td>IP adresiniz gibi standart bağlantı bilgileri</td></tr>
   </table>
   </div>
