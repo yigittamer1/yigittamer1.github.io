@@ -140,7 +140,7 @@
   <div class="table-scroll" role="region" aria-label="Data at a glance" tabindex="0">
   <table class="wide">
     <tr><th>Data</th><th>Who receives it</th><th>Where it is kept</th><th>Why</th><th>Legal basis</th><th>How long</th></tr>
-    <tr><td><strong>Your game data</strong>: games in progress, Saved Puzzles, Daily Challenge results, statistics and awards, streaks, Journey progress, coins, Magic Pencil charges, colour themes, number styles, points and your Weekly Challenge try</td><td>Nobody but Apple, which stores your iCloud. Never us</td><td>On your device and, if you are signed in to iCloud, in your own private iCloud (CloudKit and iCloud Key-Value Storage)</td><td>To run the game and bring your progress to your other devices</td><td>Needed to provide the app (contract)</td><td>Until you use Delete Your Data → Game Data, or delete the app and its iCloud data</td></tr>
+    <tr><td><strong>Your game data</strong>: games in progress, Saved Puzzles, Daily Challenge results, statistics and awards, streaks, Journey progress, trophies, coins, Magic Pencil charges, colour themes, number styles, points and your Weekly Challenge try</td><td>Nobody but Apple, which stores your iCloud. Never us</td><td>On your device and, if you are signed in to iCloud, in your own private iCloud (CloudKit and iCloud Key-Value Storage)</td><td>To run the game and bring your progress to your other devices</td><td>Needed to provide the app (contract)</td><td>Until you use Delete Your Data → Game Data, or delete the app and its iCloud data</td></tr>
     <tr><td><strong>Settings and app records</strong>: your settings, survey answer, which Terms you accepted, notification and rating records, the full-screen ad count, the last game settings read</td><td>Nobody</td><td>On this device only</td><td>To make the app work the way you set it</td><td>Needed to provide the app (contract)</td><td>Until you delete the app; Delete Your Data → Game Data leaves most of them (see Deleting your data)</td></tr>
     <tr><td><strong>Your choices in Google's consent form</strong></td><td>Google's consent software, which receives technical device and app details and your IP address to show the form</td><td>On your device</td><td>To ask for, record and respect your choices</td><td>Our legal duty to ask for consent (legal obligation)</td><td>Until you change them or delete the app</td></tr>
     <tr><td><strong>Game settings record</strong>, the same for every player</td><td>Nothing about you is sent; the app only reads it</td><td>Apple's iCloud public database; the last copy read on your device</td><td>To space out or switch off ads</td><td>Not personal data</td><td>The copy is replaced at the next read</td></tr>
@@ -161,8 +161,8 @@
   <ul>
     <li>Your in-progress puzzles (including whether you have used the free hint),
     Saved Puzzles, Daily Challenge results, statistics (and the awards worked out
-    from them), streaks, Journey progress, coins, Magic Pencil charges, colour
-    themes and the Shop's daily bonus-video count; the points you won on each of
+    from them), streaks, Journey progress, trophies, coins, Magic Pencil charges, colour
+    themes, number styles and the Shop's daily bonus-video count; the points you won on each of
     the last 62 days (counted in UTC, for the day, week and month leaderboards),
     your Journey points, how many puzzles you have won without a mistake, in all
     and on Extreme (for the awards), your Weekly Challenge attempt for the
@@ -385,8 +385,8 @@
     survey answer, lesson) and whether they were skipped, screens opened,
     settings changed, your answer to the notification question, opening the app
     from a reminder (which kind of reminder), that Apple's rating window was asked for, tapping
-    Share, opening a shared puzzle link (difficulty only), and deleting Game
-    Data;</li>
+    Share, opening a shared puzzle link (difficulty only) or a link to a place in the
+    game (place and event ID only), and deleting Game Data;</li>
     <li>a few rough groups about you as a player: your survey answer, the
     hardest difficulty you have unlocked, a Journey level range, a streak range,
     the current full-screen ad spacing, whether you are signed in to Game Center,
@@ -496,14 +496,22 @@
   games won and best time instead; it holds no link.</p>
   <p>If someone opens a shared link and has Sudoku, iOS opens the puzzle in the
   app directly. If they do not, their browser loads the shared-puzzle page from
-  this site (see This website): it shows the puzzle's difficulty and a link to
-  the App Store, and on iPhone it moves on to the App Store after a few seconds
-  unless they tap <em>I already have the app</em>, which opens the puzzle in
-  Sudoku. The page's own small script reads only the link and the browser's
+  this site (see This website): it shows the puzzle's difficulty, a link to
+  the App Store and an <em>Open in the app</em> button that opens the puzzle in
+  Sudoku. It does not move on to the App Store by itself. The page's own small script reads only the link and the browser's
   language; it sets no cookies, stores nothing, sends nothing anywhere and
   loads nothing from other websites. Opening a shared puzzle sends us nothing;
   if your choices allow usage statistics, they record only that a shared link
   was opened and its difficulty.</p>
+  <p>Links to places in the game
+  (<code>yigittamer1.github.io/sudoku/open/…</code>, for example in App Store
+  in-app events) and Game Center activities in Apple's Games app open the
+  Daily tab, the Weekly Challenge, the Journey map or the Play tab. Without
+  Sudoku, the link shows a page like the shared-puzzle page, with an App Store
+  link and an <em>Open in the app</em> button; it works the same way and sends
+  nothing. The links contain no personal data; if your choices allow usage
+  statistics, they record only which place was opened, how, and the event's
+  short ID.</p>
 
   <h2>Sudoku's App Store privacy label</h2>
   <p>Sudoku's privacy manifest, and its privacy label on the App Store, list the
@@ -583,7 +591,7 @@
   <p><strong>Game Data</strong> asks first, then erases
   your game data on the device and in iCloud: your games in progress, statistics
   and awards, streaks, coins, Magic Pencil charges, colour themes, number styles, Journey
-  progress, Daily results, Saved Puzzles, your points and how many Weekly
+  progress, trophies, Daily results, Saved Puzzles, your points and how many Weekly
   Challenges you finished. It also clears the coin history, the list of puzzles
   opened from a link or from Saved Puzzles and the puzzle cache, and it turns
   both reminders off. Deleting Game Data also resets your usage statistics: the app
@@ -894,7 +902,7 @@
   <div class="table-scroll" role="region" aria-label="Bir bakışta veriler" tabindex="0">
   <table class="wide">
     <tr><th>Veri</th><th>Kimler alır</th><th>Nerede tutulur</th><th>Neden</th><th>Hukuki sebep</th><th>Ne kadar süre</th></tr>
-    <tr><td><strong>Oyun verileriniz</strong>: devam eden oyunlar, Kayıtlı Bulmacalar, Günlük Meydan Okuma sonuçları, istatistikler ve ödüller, seriler, Yolculuk ilerlemesi, coinler, Sihirli Kalem hakları, renk temaları, rakam stilleri, puanlar ve Haftanın Meydan Okuması denemeniz</td><td>iCloud'unuzu saklayan Apple dışında kimse. Biz asla</td><td>Cihazınızda ve, iCloud'a giriş yaptıysanız, kendi özel iCloud'unuzda (CloudKit ve iCloud Key-Value Storage)</td><td>Oyunu çalıştırmak ve ilerlemenizi diğer cihazlarınıza taşımak</td><td>Uygulamayı sunmak için gerekli (sözleşmenin ifası)</td><td>Verilerini Sil → Oyun Verileri'ni kullanana ya da uygulamayı ve iCloud verilerini silene kadar</td></tr>
+    <tr><td><strong>Oyun verileriniz</strong>: devam eden oyunlar, Kayıtlı Bulmacalar, Günlük Meydan Okuma sonuçları, istatistikler ve ödüller, seriler, Yolculuk ilerlemesi, kupalar, coinler, Sihirli Kalem hakları, renk temaları, rakam stilleri, puanlar ve Haftanın Meydan Okuması denemeniz</td><td>iCloud'unuzu saklayan Apple dışında kimse. Biz asla</td><td>Cihazınızda ve, iCloud'a giriş yaptıysanız, kendi özel iCloud'unuzda (CloudKit ve iCloud Key-Value Storage)</td><td>Oyunu çalıştırmak ve ilerlemenizi diğer cihazlarınıza taşımak</td><td>Uygulamayı sunmak için gerekli (sözleşmenin ifası)</td><td>Verilerini Sil → Oyun Verileri'ni kullanana ya da uygulamayı ve iCloud verilerini silene kadar</td></tr>
     <tr><td><strong>Ayarlar ve uygulama kayıtları</strong>: ayarlarınız, anket cevabınız, kabul ettiğiniz Koşullar, bildirim ve puanlama kayıtları, tam ekran reklam sayacı, en son okunan oyun ayarları</td><td>Kimse</td><td>Yalnızca bu cihazda</td><td>Uygulamanın sizin ayarladığınız gibi çalışması</td><td>Uygulamayı sunmak için gerekli (sözleşmenin ifası)</td><td>Uygulamayı silene kadar; Verilerini Sil → Oyun Verileri çoğunu bırakır (bkz. Verilerinizi silmek)</td></tr>
     <tr><td><strong>Google'ın onay penceresindeki seçimleriniz</strong></td><td>Pencereyi göstermek için teknik cihaz ve uygulama bilgilerini ve IP adresinizi alan Google onay yazılımı</td><td>Cihazınızda</td><td>Seçimlerinizi sormak, kaydetmek ve onlara uymak</td><td>Rıza sorma yükümlülüğümüz (hukuki yükümlülük)</td><td>Siz değiştirene ya da uygulamayı silene kadar</td></tr>
     <tr><td><strong>Oyun ayarları kaydı</strong>, bütün oyuncular için aynı</td><td>Hakkınızda hiçbir şey gönderilmez; uygulama yalnızca okur</td><td>Apple iCloud'un herkese açık veritabanı; en son okunan kopya cihazınızda</td><td>Reklamları seyrekleştirmek ya da kapatmak</td><td>Kişisel veri değil</td><td>Kopya bir sonraki okumada yenilenir</td></tr>
@@ -917,8 +925,8 @@
     <li>Devam eden bulmacalarınız (ücretsiz ipucunu kullanıp kullanmadığınız
     bilgisi de dahil), Kayıtlı Bulmacalar, Günlük Meydan Okuma sonuçlarınız,
     istatistikleriniz (ve onlardan hesaplanan ödülleriniz), serileriniz, Yolculuk
-    ilerlemeniz, coinleriniz, Sihirli Kalem haklarınız, renk temalarınız ve
-    Mağaza'nın günlük bonus video sayısı; son 62 günün her birinde
+    ilerlemeniz, kupalarınız, coinleriniz, Sihirli Kalem haklarınız, renk
+    temalarınız, rakam stilleriniz ve Mağaza'nın günlük bonus video sayısı; son 62 günün her birinde
     kazandığınız puanlar (günlük, haftalık ve aylık sıralamalar için, UTC'ye
     göre sayılır), Yolculuk puanınız, hatasız kazandığınız bulmaca sayısı,
     toplamda ve Extreme'de (ödüller için), bu haftaki Haftanın Meydan Okuması
@@ -1154,8 +1162,9 @@
     anket cevabı, ders) ve atlanıp atlanmadıkları, açılan ekranlar, değiştirilen
     ayarlar, bildirim sorusuna verdiğiniz cevap, uygulamanın bir hatırlatmadan
     açılması (hangi tür hatırlatma), Apple'ın puanlama penceresinin istendiği, Paylaş'a
-    dokunmak, paylaşılan bir bulmaca bağlantısını açmak (yalnızca zorluk) ve
-    Oyun Verileri'nin silinmesi;</li>
+    dokunmak, paylaşılan bir bulmaca bağlantısını açmak (yalnızca zorluk) ya da oyunda bir
+    yere açılan bağlantıyı açmak (yalnızca yer ve etkinlik kimliği) ve Oyun
+    Verileri'nin silinmesi;</li>
     <li>oyuncu olarak sizinle ilgili birkaç kaba grup: anket cevabınız, açtığınız
     en zor zorluk, bir Yolculuk seviye aralığı, bir seri aralığı, o anki tam
     ekran reklam aralığı, Game Center'a giriş yapıp yapmadığınız, bildirimlere
@@ -1273,14 +1282,22 @@
   <p>Biri paylaşılan bir bağlantıyı açtığında Sudoku yüklüyse iOS bulmacayı
   doğrudan uygulamada açar. Yüklü değilse tarayıcısı bu siteden paylaşılan
   bulmaca sayfasını yükler (bkz. Bu web sitesi): sayfa bulmacanın zorluk
-  seviyesini ve App Store bağlantısını gösterir; iPhone'da, bulmacayı Sudoku'da
-  açan <em>Uygulama zaten bende</em>'ye dokunulmazsa birkaç saniye sonra App
-  Store'a geçer. Sayfanın kendi küçük betiği yalnızca bağlantıyı ve tarayıcının
+  seviyesini, App Store bağlantısını ve bulmacayı Sudoku'da açan
+  <em>Uygulamada aç</em> düğmesini gösterir; kendiliğinden App Store'a geçmez. Sayfanın kendi küçük betiği yalnızca bağlantıyı ve tarayıcının
   dilini okur; çerez bırakmaz, hiçbir şey saklamaz, hiçbir yere bir şey
   göndermez ve başka web sitelerinden hiçbir şey yüklemez. Paylaşılan bir
   bulmacayı açmak bize hiçbir şey göndermez; seçimleriniz kullanım
   istatistiklerine izin veriyorsa, istatistikler yalnızca paylaşılan bir
   bağlantının açıldığını ve zorluk seviyesini kaydeder.</p>
+  <p>Oyunda bir yere açılan bağlantılar
+  (<code>yigittamer1.github.io/sudoku/open/…</code>; örneğin App Store
+  etkinliklerinde) ve Apple'ın Oyunlar uygulamasındaki Game Center etkinlikleri
+  Günlük sekmesini, Haftanın Meydan Okuması'nı, Yolculuk haritasını ya da Oyna
+  sekmesini açar. Sudoku yüklü değilse bağlantı, paylaşılan bulmaca sayfası
+  gibi App Store bağlantısı ve <em>Uygulamada aç</em> düğmesi olan bir sayfa
+  gösterir; aynı şekilde çalışır ve hiçbir şey göndermez. Bu bağlantılar kişisel
+  veri içermez; seçimleriniz kullanım istatistiklerine izin veriyorsa yalnızca
+  hangi yerin, nasıl açıldığı ve etkinliğin kısa kimliği kaydedilir.</p>
 
   <h2>Sudoku'nun App Store gizlilik etiketi</h2>
   <p>Sudoku'nun gizlilik manifesti ve App Store'daki gizlilik etiketi, uygulama
@@ -1366,7 +1383,7 @@
   <p><strong>Oyun Verileri</strong> önce sorar, sonra oyun
   verilerinizi cihazdan ve iCloud'dan siler: devam eden oyunlarınız,
   istatistikleriniz ve ödülleriniz, serileriniz, coinleriniz, Sihirli Kalem
-  haklarınız, renk temalarınız, rakam stilleriniz, Yolculuk ilerlemeniz, Günlük sonuçlarınız,
+  haklarınız, renk temalarınız, rakam stilleriniz, Yolculuk ilerlemeniz, kupalarınız, Günlük sonuçlarınız,
   Kayıtlı Bulmacalar, puanlarınız ve bitirdiğiniz Haftanın Meydan Okuması
   sayısı. Ayrıca coin geçmişini, bağlantıdan ya da Kayıtlı Bulmacalar'dan açılan
   bulmacaların listesini ve hazır bulmaca önbelleğini temizler ve iki
