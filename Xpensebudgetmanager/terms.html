@@ -3,47 +3,47 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Xpense Budget Manager — Terms of Service</title>
+<title>Xpense — Terms of Service</title>
 <style>
   :root {
-    --bg: #f5f6f7;
+    --bg: #f2f4f9;
     --surface: #ffffff;
-    --surface-2: #eef1f2;
-    --text: #1b1f27;
-    --text-muted: #5b6572;
-    --accent: #6952d8;
-    --accent-strong: #4f3bb0;
-    --rule: #d8dce1;
-    --rule-strong: #b9c0c7;
+    --surface-2: #e9effd;
+    --text: #0c1a38;
+    --text-muted: #5a6782;
+    --accent: #2257e0;
+    --accent-strong: #12306e;
+    --rule: #e0e5ef;
+    --rule-strong: #c3ccdd;
     --font-mono: ui-monospace, "SF Mono", "Menlo", "Cascadia Code", monospace;
     --font-body: -apple-system, "SF Pro Text", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
   }
- 
+
   @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]) {
-      --bg: #0c1017;
-      --surface: #161c26;
-      --surface-2: #202836;
-      --text: #e7e9ec;
-      --text-muted: #98a2ae;
-      --accent: #7c6cf5;
-      --accent-strong: #a396ff;
-      --rule: #262e3d;
-      --rule-strong: #3a424d;
+      --bg: #0b1b3c;
+      --surface: #142343;
+      --surface-2: #1d2e55;
+      --text: #f1f5ff;
+      --text-muted: #a3afc9;
+      --accent: #8db1ff;
+      --accent-strong: #a9c4ff;
+      --rule: #26375f;
+      --rule-strong: #3a4d7d;
     }
   }
   :root[data-theme="dark"] {
-    --bg: #0c1017;
-    --surface: #161c26;
-    --surface-2: #202836;
-    --text: #e7e9ec;
-    --text-muted: #98a2ae;
-    --accent: #7c6cf5;
-    --accent-strong: #a396ff;
-    --rule: #262e3d;
-    --rule-strong: #3a424d;
+    --bg: #0b1b3c;
+    --surface: #142343;
+    --surface-2: #1d2e55;
+    --text: #f1f5ff;
+    --text-muted: #a3afc9;
+    --accent: #8db1ff;
+    --accent-strong: #a9c4ff;
+    --rule: #26375f;
+    --rule-strong: #3a4d7d;
   }
- 
+
   * { box-sizing: border-box; }
   body {
     background: var(--bg);
@@ -54,7 +54,7 @@
     padding: 56px 24px 100px;
   }
   .page { max-width: 680px; margin: 0 auto; }
- 
+
   .kicker {
     font-family: var(--font-mono);
     font-size: 12px;
@@ -70,7 +70,7 @@
     text-wrap: balance;
   }
   .dek { color: var(--text-muted); font-size: 15px; margin: 0 0 40px; }
- 
+
   .lang-nav {
     display: flex;
     gap: 8px;
@@ -87,7 +87,7 @@
     border-radius: 999px;
   }
   .lang-nav a:hover { border-color: var(--accent); color: var(--accent-strong); }
- 
+
   section { margin: 44px 0; scroll-margin-top: 24px; }
   h2 {
     font-family: var(--font-mono);
@@ -112,13 +112,13 @@
     border-radius: 4px;
     padding: 0.1em 0.4em;
   }
- 
+
   .divider {
     margin: 56px 0;
     border: none;
     border-top: 2px dashed var(--rule-strong);
   }
- 
+
   table {
     width: 100%;
     border-collapse: collapse;
@@ -143,7 +143,7 @@
     text-transform: uppercase;
     color: var(--text-muted);
   }
- 
+
   .foot {
     margin-top: 56px;
     padding-top: 18px;
@@ -161,62 +161,82 @@
     margin: 0 0 14px;
   }
   .summary p { margin: 0; }
+  .summary ul { margin: 0; }
+
+  /* Header in the navy of the app */
+  .hero {
+    margin: -56px calc(50% - 50vw) 32px;
+    padding: 56px 24px 36px;
+    background: linear-gradient(165deg, #19397a 0%, #0f2759 48%, #071536 100%);
+    border-radius: 0 0 28px 28px;
+    color: #ffffff;
+  }
+  .hero-in { max-width: 680px; margin: 0 auto; }
+  .hero .kicker { color: #a9c4ff; }
+  .hero .dek { color: #c5d0e8; margin-bottom: 22px; }
+  .hero .lang-nav { margin-bottom: 0; }
+  .hero .lang-nav a { background: rgba(255,255,255,0.14); border-color: rgba(255,255,255,0.26); color: #ffffff; font-family: var(--font-body); font-size: 14px; padding: 8px 16px; }
+  .hero .lang-nav a:hover { background: rgba(255,255,255,0.24); color: #ffffff; }
+  body { overflow-x: hidden; }
+  @media (max-width: 600px) { .hero { margin-top: -32px; padding: 36px 16px 28px; } }
 </style>
 </head>
 <body>
 <div class="page">
-  <p class="kicker">Xpense Budget Manager · Legal</p>
+  <header class="hero"><div class="hero-in">
+  <p class="kicker">Xpense · Legal</p>
   <h1>Terms of Service</h1>
-  <p class="dek">Last updated / Son güncelleme: October 17, 2026 / 17 Ekim 2026</p>
+  <p class="dek">Last updated / Son güncelleme: 23 December 2026 / 23 Aralık 2026</p>
 
   <nav class="lang-nav">
     <a href="#en">English</a>
-    <a href="#tr">Türkçe</a>
+    <a href="#tr" lang="tr">Türkçe</a>
   </nav>
+  </div></header>
 
   <section id="en">
-    <h2>01 — English</h2>
+    <h2>01 · English</h2>
 
     <p>A Turkish translation of these terms follows the English text. If the two differ, the English text applies.</p>
 
     <h3>The short version</h3>
     <div class="summary">
-      <p>Xpense Budget Manager is free, with ads and no in-app purchases. There is no account: your records stay on your device and in your own private iCloud, never with us. It is a bookkeeping tool, not financial, tax or accounting advice.</p>
+      <p>Xpense is free, with ads and no in-app purchases. There is no account: your records stay on your device and in your own private iCloud, never with us. It is a bookkeeping tool, not financial, tax or accounting advice.</p>
     </div>
 
     <h3>These terms and Apple's Standard EULA</h3>
-    <p>Xpense Budget Manager ("Xpense", "the App") is provided by <strong>Yiğit Tamer</strong> ("we", "us"). Your licence to use the App is granted under Apple's <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener">Licensed Application End User License Agreement</a> (the "Standard EULA"). These terms are additional terms that apply alongside it. If anything in these terms conflicts with the Standard EULA, the Standard EULA applies. When you tap <em>Accept and continue</em> on the App's first screen, you agree to these terms and to the <a href="index.html">Privacy Policy</a>.</p>
+    <p>Xpense ("the App"; in the App Store "Xpense: Bill &amp; Budget Planner", up to version 1.0.4 "Xpense Budget Manager") is provided by <strong>Yiğit Tamer</strong> ("we", "us"). Your licence to use the App is granted under Apple's <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener">Licensed Application End User License Agreement</a> (the "Standard EULA"). These terms are additional terms that apply alongside it. If anything in these terms conflicts with the Standard EULA, the Standard EULA applies. When you tap <b>Accept and continue</b> on the card the App shows at first start, and again after an important change, you agree to these terms and to the <a href="index.html">Privacy Policy</a>.</p>
 
     <h3>Using the app</h3>
     <p>Xpense is free to download and use. You may use it for personal use. Please don't try to reverse-engineer it, tamper with how it works, or use it in a way that breaks the law. The App can send local reminder notifications if you allow them in iOS. You can change your answer at any time in iOS Settings; the <a href="index.html">Privacy Policy</a> and the <a href="support.html">Support</a> page have the details.</p>
 
     <h3>Ads</h3>
-    <p>The App shows ads: banners on some screens (including inline 300×250 MREC banners), a full-screen ad every now and then after you save entries, and a rewarded video you can choose to watch to export a CSV report. The ads come from ironSource Ads, Unity Ads and Liftoff Monetize, through Unity LevelPlay.</p>
-    <p>Before you start using the App, it asks you to choose Personalized or Limited ads. You can change this at any time in Settings → Privacy and iCloud → Advertising privacy. Your new choice applies to ads at the latest the next time you open Xpense. Both choices show ads. With Personalized, the App may ask iOS for tracking permission and tells the ad networks you agree to personalized ads while tracking is allowed for Xpense in iOS; with Limited, it tells them not to personalize your ads and does not ask iOS for tracking permission. There is no setting that turns ads off. The <a href="index.html">Privacy Policy</a> explains both choices and what data the ad networks receive.</p>
-    <p>These ad networks, and Apple for iCloud sync, are third parties: their own terms and privacy policies apply to what they do, and the Privacy Policy links to the ad networks' policies. The ads you see are supplied by the ad networks. If you see one that isn't appropriate, you can tell us with Settings → Privacy and iCloud → Advertising privacy → Report an ad.</p>
+    <p>Xpense is paid for by ads: a full-screen ad from time to time after you save a new entry or mark a payment as paid, and a video you can choose to watch before a PDF report opens. Ads are delivered by Google AdMob, which also brings in ads from Unity Ads and Liftoff Monetize. No setting turns ads off. We may change how often full-screen ads appear, within limits built into the App.</p>
+    <p>Where the law asks for it, Google's consent form asks for your choice about ads and usage statistics before any ad is requested. Apple's tracking prompt follows only if your choices allow it. You can change your choices at any time in <b>Settings → Privacy and support → Privacy choices</b>. The App works the same whichever way you choose. The <a href="index.html">Privacy Policy</a> explains the choices and what data is used.</p>
+    <p>The ad companies, Google (for usage statistics) and Apple (for iCloud) are third parties with their own terms and privacy policies. We do not choose each ad and are not responsible for its content. If you see one that isn't appropriate, use the reporting control in the ad itself or write to us.</p>
     <p>There are no in-app purchases: nothing in the App can be paid for with real money. If that changes, this page and the <a href="index.html">Privacy Policy</a> will be updated before it does.</p>
 
     <h3>Rewarded video</h3>
-    <p>The rewarded video is optional and is offered in one place: when you export a CSV report from Analytics. If you watch it, you can export the report. If no video can be loaded or shown, or it is closed before the reward is earned, the App offers one more try; if that also fails, you can export the CSV without an ad.</p>
+    <p>The rewarded video is optional and is offered in one place: when you make a PDF report from Analytics. If you watch it, the report of the period you chose opens, and that period opens without an ad for the rest of the day; every period needs its own video. If no video is ready after a few seconds, a full-screen ad can be shown instead; if none is ready either, the report opens without an ad. If you close the video before the reward is earned, the report stays closed, and you can tap the button again.</p>
 
     <h3>Your data</h3>
-    <p>We don't operate a server for your records. Your entries, budgets, categories, notes, recurring plans and subscriptions are stored on your device and, if you use iCloud, in your own private iCloud account. Keeping that data is therefore between you, your device and Apple; please see the <a href="index.html">Privacy Policy</a>. Settings → Delete All Data removes your records from this device and, through Apple's sync, from your iCloud account.</p>
-    <p>The ad networks that show ads in the App receive some technical data from your device; the <a href="index.html">Privacy Policy</a> explains what, and how to change your ad choice.</p>
+    <p>We don't operate a server for your records. Your entries, budgets, categories, notes, recurring plans, subscriptions and main currency are stored on your device and, if you use iCloud, in your own private iCloud. <b>Settings → Delete your data → Your records</b> deletes them in one step from this device and, through Apple's sync, from your iCloud; this cannot be undone. The <a href="index.html">Privacy Policy</a> explains this, and how to have usage statistics deleted.</p>
+    <p>The ad companies receive some technical data from your device, and usage statistics are collected where your choices allow it. Neither contains your financial records. Details are in the <a href="index.html">Privacy Policy</a>.</p>
 
-    <h3>Reports and CSV exports</h3>
-    <p>A CSV report can contain your financial entries, including notes and merchant names. When you export one, you choose where it goes through the iOS share sheet. We don't receive it. You are responsible for where you send or save the file, who can see it, and what you do with it.</p>
+    <h3>PDF reports and backup files</h3>
+    <p>A PDF report or a backup file can contain your financial entries, including notes and merchant names. A backup file is not encrypted. When you share or save one, you choose where it goes through the iOS share sheet. We don't receive it. You are responsible for where you send or save the file, who can see it, and what you do with it.</p>
 
     <h3>Exchange rates</h3>
-    <p>When an entry is in a currency other than your main currency, the App can convert it using exchange rates fetched from api.frankfurter.dev (European Central Bank reference rates). The rates are for information only. We don't guarantee that they are accurate, complete or current, and a saved rate may be older than today's rate. Please don't rely on them for large or official transactions.</p>
+    <p>When an entry is in a currency other than your main currency, the App converts it using exchange rates fetched from api.frankfurter.dev (reference rates published by the European Central Bank and other central banks) or, if you type one, your own rate. The rates are for information only. We don't guarantee that they are accurate, complete or current, and a saved rate may be older than today's rate. Please don't rely on them for large or official transactions.</p>
 
     <h3>Receipt scanning</h3>
-    <p>Receipt scanning reads text on your device and suggests an amount, date and merchant. It can make mistakes. You are responsible for checking the suggestions and correcting them before you save.</p>
+    <p>Receipt scanning reads text on your device and suggests an amount, date and merchant. It can make mistakes, and it does not read every language. You are responsible for checking the suggestions and correcting them before you save.</p>
 
     <h3>Not financial, tax or accounting advice</h3>
     <p>Xpense is a personal bookkeeping tool. Nothing in the App or on this site is financial, tax, legal or accounting advice, and the App is not an official accounting or banking service. Totals, budgets and reports are only as accurate as the entries and rates behind them.</p>
 
     <h3>Warranty and liability</h3>
-    <p>The Standard EULA's terms on warranty and on limitation of liability apply to the App. We try to keep it working correctly, but we can't promise that it will always be available or error-free, or that your records or synced data will never be lost. Export important records from time to time. Nothing in these terms limits liability that cannot be limited by law, or rights you have under mandatory consumer law.</p>
+    <p>The Standard EULA's terms on warranty and on limitation of liability apply to the App. We try to keep it working correctly, but we can't promise that it will always be available or error-free, or that your records or synced data will never be lost. Make a backup file from time to time. Nothing in these terms limits liability that cannot be limited by law, or rights you have under mandatory consumer law.</p>
 
     <h3>Apple's role</h3>
     <p>This agreement is between <strong>you and us</strong>, not between you and Apple. Apple is not responsible for the App or its content.</p>
@@ -239,49 +259,49 @@
 
   <hr class="divider" />
 
-  <section id="tr">
-    <h2>02 — Türkçe</h2>
+  <section id="tr" lang="tr">
+    <h2>02 · Türkçe</h2>
 
     <p>Bu metin İngilizce sürümün Türkçe çevirisidir. Bir uyuşmazlık durumunda İngilizce metin esas alınır.</p>
 
     <h3>Kısacası</h3>
     <div class="summary">
-      <p>Xpense Bütçe Yöneticisi ücretsizdir; reklam gösterir, uygulama içi satın alması yoktur. Hesap yok: kayıtların cihazında ve kendi özel iCloud'unda kalır, asla bizde değil. Bir kayıt tutma aracıdır; finansal, vergi ya da muhasebe tavsiyesi değildir.</p>
+      <p>Xpense ücretsizdir; reklam gösterir, uygulama içi satın alması yoktur. Hesap yok: kayıtların cihazında ve kendi özel iCloud'unda kalır, asla bizde değil. Bir kayıt tutma aracıdır; finansal, vergi ya da muhasebe tavsiyesi değildir.</p>
     </div>
 
     <h3>Bu koşullar ve Apple'ın Standart EULA'sı</h3>
-    <p>Xpense Bütçe Yöneticisi'ni ("Xpense", "Uygulama") <strong>Yiğit Tamer</strong> ("biz") sunar. Uygulamayı kullanma lisansın Apple'ın <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener">Licensed Application End User License Agreement</a> ("Standart EULA") kapsamında verilir. Bu koşullar, onunla birlikte geçerli olan ek koşullardır. Bu koşullardaki bir hüküm Standart EULA ile çelişirse Standart EULA uygulanır. Uygulamanın ilk ekranında <em>Kabul et ve devam et</em> düğmesine dokunduğunda bu koşulları ve <a href="index.html#tr">Gizlilik Politikası</a>'nı kabul etmiş olursun.</p>
+    <p>Xpense'i ("Uygulama"; App Store'da "Xpense: Gelir Gider Takibi", 1.0.4 sürümüne kadar "Xpense Bütçe Yöneticisi") <strong>Yiğit Tamer</strong> ("biz") sunar. Uygulamayı kullanma lisansın Apple'ın <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener">Licensed Application End User License Agreement</a> ("Standart EULA") kapsamında verilir. Bu koşullar, onunla birlikte geçerli olan ek koşullardır. Bu koşullardaki bir hüküm Standart EULA ile çelişirse Standart EULA uygulanır. Uygulamanın ilk açılışta, önemli bir değişiklikten sonra da yeniden gösterdiği kartta <b>Kabul et ve devam et</b> düğmesine dokunduğunda bu koşulları ve <a href="index.html#tr">Gizlilik Politikası</a>'nı kabul etmiş olursun.</p>
 
     <h3>Uygulamayı kullanmak</h3>
     <p>Xpense'i indirmek ve kullanmak ücretsizdir. Kişisel kullanım içindir. Lütfen tersine mühendislik yapmaya, çalışma biçimini kurcalamaya veya hukuka aykırı bir şekilde kullanmaya çalışma. Uygulama, iOS'ta izin verirsen yerel hatırlatma bildirimleri gönderebilir. Cevabını istediğin zaman iOS Ayarları'nda değiştirebilirsin; ayrıntılar <a href="index.html#tr">Gizlilik Politikası</a>'nda ve <a href="support.html#tr">Destek</a> sayfasında.</p>
 
     <h3>Reklamlar</h3>
-    <p>Uygulama reklam gösterir: bazı ekranlarda banner (inline 300×250 MREC bannerlar dahil), kayıt ekledikten sonra ara sıra tam ekran bir reklam ve CSV raporu dışa aktarmak için izlemeyi seçebileceğin ödüllü bir video. Reklamları Unity LevelPlay üzerinden ironSource Ads, Unity Ads ve Liftoff Monetize sunar.</p>
-    <p>Uygulamayı kullanmaya başlamadan önce Uygulama senden Kişiselleştirilmiş ya da Kişiselleştirilmemiş (sınırlı) reklamlar arasında seçim yapmanı ister. Bunu istediğin zaman Ayarlar → Gizlilik ve iCloud → Reklam gizliliği bölümünden değiştirebilirsin. Yeni tercihin, en geç Xpense'i bir sonraki açtığında reklamlara uygulanır. İki seçenekte de reklam gösterilir. Kişiselleştirilmiş'te Uygulama iOS'tan izleme izni isteyebilir ve iOS'ta Xpense için izlemeye izin verildiği sürece reklam ağlarına kişiselleştirilmiş reklamları kabul ettiğini bildirir; Kişiselleştirilmemiş'te onlara reklamlarını kişiselleştirmemelerini söyler ve iOS'tan izleme izni istemez. Reklamları kapatan bir ayar yoktur. İki seçeneği ve reklam ağlarının hangi verileri aldığını <a href="index.html#tr">Gizlilik Politikası</a> anlatır.</p>
-    <p>Bu reklam ağları ve iCloud eşzamanlamasını sağlayan Apple üçüncü taraflardır: yaptıklarına kendi koşulları ve gizlilik politikaları uygulanır; reklam ağlarının politikalarına Gizlilik Politikası'nda bağlantı verilir. Gördüğün reklamları reklam ağları sağlar. Uygunsuz bir reklam görürsen bunu Ayarlar → Gizlilik ve iCloud → Reklam gizliliği → Reklam bildir ile bize iletebilirsin.</p>
+    <p>Xpense'in masrafını reklamlar karşılar: yeni bir kayıt ekledikten ya da bir ödemeyi ödendi olarak işaretledikten sonra zaman zaman tam ekran bir reklam ve PDF rapor açılmadan önce izlemeyi seçebileceğin bir video. Reklamları Google AdMob getirir; AdMob, Unity Ads ve Liftoff Monetize reklamlarını da sunar. Reklamları kapatan bir ayar yoktur. Tam ekran reklamların ne sıklıkta çıkacağını, Uygulamanın içine yazılmış sınırlar içinde değiştirebiliriz.</p>
+    <p>Yasanın gerektirdiği yerlerde Google'ın onay penceresi, herhangi bir reklam istenmeden önce reklamlar ve kullanım istatistikleri için seçimini sorar. Apple'ın takip penceresi yalnızca seçimlerin izin veriyorsa ardından gelir. Seçimlerini istediğin zaman <b>Ayarlar → Gizlilik ve destek → Gizlilik seçimleri</b> bölümünden değiştirebilirsin. Hangi seçimi yaparsan yap Uygulama aynı şekilde çalışır. Seçenekleri ve hangi verilerin kullanıldığını <a href="index.html#tr">Gizlilik Politikası</a> anlatır.</p>
+    <p>Reklam şirketleri, Google (kullanım istatistikleri için) ve Apple (iCloud için) kendi koşulları ve gizlilik politikaları olan üçüncü taraflardır. Her reklamı tek tek biz seçmeyiz ve içeriğinden sorumlu değiliz. Uygunsuz bir reklam görürsen reklamın kendi içindeki bildirme düğmesini kullan ya da bize yaz.</p>
     <p>Uygulama içi satın alma yok: Uygulamada gerçek parayla ödenebilecek bir şey yoktur. Bu değişirse, değişmeden önce bu sayfa ve <a href="index.html#tr">Gizlilik Politikası</a> güncellenir.</p>
 
     <h3>Ödüllü video</h3>
-    <p>Ödüllü video isteğe bağlıdır ve tek bir yerde sunulur: Analiz'den CSV raporu dışa aktarırken. İzlersen raporu dışa aktarabilirsin. Hiçbir video yüklenemez veya gösterilemezse ya da ödül kazanılmadan kapatılırsa Uygulama bir kez daha denemeni önerir; o da olmazsa CSV'yi reklamsız dışa aktarabilirsin.</p>
+    <p>Ödüllü video isteğe bağlıdır ve tek bir yerde sunulur: Analiz'den PDF rapor alırken. İzlersen seçtiğin dönemin raporu açılır ve o dönem gün boyunca reklamsız açılır; her dönem için ayrı video gerekir. Birkaç saniye içinde video hazır olmazsa onun yerine tam ekran bir reklam gösterilebilir; o da hazır değilse rapor reklamsız açılır. Videoyu ödül kazanılmadan kapatırsan rapor kapalı kalır; düğmeye yeniden dokunabilirsin.</p>
 
     <h3>Verilerin</h3>
-    <p>Kayıtların için bir sunucu işletmiyoruz. Kayıtların, bütçelerin, kategorilerin, notların, tekrarlayan işlem planların ve aboneliklerin cihazında ve iCloud kullanıyorsan kendi özel iCloud hesabında saklanır. Dolayısıyla bu verinin saklanması senin, cihazının ve Apple'ın arasındadır; lütfen <a href="index.html#tr">Gizlilik Politikası</a>'na bak. Ayarlar → Tüm Verileri Sil, kayıtlarını bu cihazdan ve Apple'ın eşzamanlamasıyla iCloud hesabından siler.</p>
-    <p>Uygulamada reklam gösteren ağlar cihazından bazı teknik veriler alır; neleri aldıklarını ve reklam tercihini nasıl değiştireceğini <a href="index.html#tr">Gizlilik Politikası</a> açıklar.</p>
+    <p>Kayıtların için bir sunucu işletmiyoruz. Kayıtların, bütçelerin, kategorilerin, notların, tekrarlayan planların, aboneliklerin ve ana para birimin cihazında ve iCloud kullanıyorsan kendi özel iCloud'unda saklanır. <b>Ayarlar → Verilerini sil → Kayıtlarım</b>, bunları tek adımda bu cihazdan ve Apple'ın eşitlemesiyle iCloud'undan siler; bu işlem geri alınamaz. Bunu ve kullanım istatistiklerinin nasıl sildirileceğini <a href="index.html#tr">Gizlilik Politikası</a> anlatır.</p>
+    <p>Reklam şirketleri cihazından bazı teknik veriler alır; kullanım istatistikleri de seçimlerin izin verdiği yerlerde toplanır. İkisinde de finansal kayıtların yer almaz. Ayrıntılar <a href="index.html#tr">Gizlilik Politikası</a> metninde.</p>
 
-    <h3>Raporlar ve CSV dışa aktarma</h3>
-    <p>Bir CSV raporu, notlar ve mağaza adları dahil finansal kayıtlarını içerebilir. Dışa aktardığında dosyanın nereye gideceğini iOS paylaşım sayfasından sen seçersin. Dosya bize ulaşmaz. Dosyayı nereye gönderdiğinden veya kaydettiğinden, kimlerin görebileceğinden ve onunla ne yaptığından sen sorumlusun.</p>
+    <h3>PDF raporlar ve yedek dosyaları</h3>
+    <p>Bir PDF rapor ya da yedek dosyası, notlar ve mağaza adları dahil finansal kayıtlarını içerebilir. Yedek dosyası şifreli değildir. Paylaştığında ya da kaydettiğinde dosyanın nereye gideceğini iOS paylaşım sayfasından sen seçersin. Dosya bize ulaşmaz. Dosyayı nereye gönderdiğinden veya kaydettiğinden, kimlerin görebileceğinden ve onunla ne yaptığından sen sorumlusun.</p>
 
     <h3>Döviz kurları</h3>
-    <p>Bir kayıt ana para biriminden farklı bir para biriminde olduğunda Uygulama, api.frankfurter.dev'den (Avrupa Merkez Bankası referans kurları) alınan döviz kurlarıyla çevrim yapabilir. Kurlar yalnızca bilgi amaçlıdır. Doğru, eksiksiz veya güncel olduklarını garanti etmeyiz; kayıtlı bir kur bugünkü kurdan eski olabilir. Büyük miktarlı veya resmi işlemlerde bu kurlara güvenme.</p>
+    <p>Bir kayıt ana para biriminden farklı bir para biriminde olduğunda Uygulama, api.frankfurter.dev'den (Avrupa Merkez Bankası'nın ve başka merkez bankalarının yayımladığı referans kurlar) alınan döviz kurlarıyla ya da kendin yazdıysan senin kurunla çevrim yapar. Kurlar yalnızca bilgi amaçlıdır. Doğru, eksiksiz veya güncel olduklarını garanti etmeyiz; kayıtlı bir kur bugünkü kurdan eski olabilir. Büyük miktarlı veya resmi işlemlerde bu kurlara güvenme.</p>
 
     <h3>Fiş tarama</h3>
-    <p>Fiş tarama, metni cihazında okur ve bir tutar, tarih ve mağaza önerir. Hata yapabilir. Önerileri kontrol etmek ve kaydetmeden önce düzeltmek senin sorumluluğundadır.</p>
+    <p>Fiş tarama, metni cihazında okur ve bir tutar, tarih ve mağaza önerir. Hata yapabilir ve her dili okumaz. Önerileri kontrol etmek ve kaydetmeden önce düzeltmek senin sorumluluğundadır.</p>
 
     <h3>Finansal, vergi veya muhasebe tavsiyesi değildir</h3>
     <p>Xpense kişisel bir kayıt tutma aracıdır. Uygulamadaki veya bu sitedeki hiçbir şey finansal, vergi, hukuki ya da muhasebe tavsiyesi değildir; Uygulama resmi bir muhasebe ya da bankacılık hizmeti değildir. Toplamlar, bütçeler ve raporlar, arkasındaki kayıtlar ve kurlar kadar doğrudur.</p>
 
     <h3>Garanti ve sorumluluk</h3>
-    <p>Uygulamaya, Standart EULA'nın garanti ve sorumluluğun sınırlandırılmasına ilişkin hükümleri uygulanır. Uygulamanın doğru çalışması için çaba gösteriyoruz, ancak her zaman kullanılabilir veya hatasız olacağını, kayıtlarının ya da eşzamanlanan verinin hiç kaybolmayacağını taahhüt edemeyiz. Önemli kayıtlarını zaman zaman dışa aktar. Bu koşullardaki hiçbir ifade, hukuken sınırlandırılamayan sorumluluğu ya da emredici tüketici hukukundan doğan haklarını sınırlamaz.</p>
+    <p>Uygulamaya, Standart EULA'nın garanti ve sorumluluğun sınırlandırılmasına ilişkin hükümleri uygulanır. Uygulamanın doğru çalışması için çaba gösteriyoruz, ancak her zaman kullanılabilir veya hatasız olacağını, kayıtlarının ya da eşzamanlanan verinin hiç kaybolmayacağını taahhüt edemeyiz. Zaman zaman bir yedek dosyası al. Bu koşullardaki hiçbir ifade, hukuken sınırlandırılamayan sorumluluğu ya da emredici tüketici hukukundan doğan haklarını sınırlamaz.</p>
 
     <h3>Apple'ın rolü</h3>
     <p>Bu sözleşme <strong>seninle bizim aramızdadır</strong>, seninle Apple arasında değil. Apple, Uygulamadan veya içeriğinden sorumlu değildir.</p>

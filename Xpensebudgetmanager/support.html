@@ -3,47 +3,47 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Xpense Budget Manager — Support</title>
+<title>Xpense — Support</title>
 <style>
   :root {
-    --bg: #f5f6f7;
+    --bg: #f2f4f9;
     --surface: #ffffff;
-    --surface-2: #eef1f2;
-    --text: #1b1f27;
-    --text-muted: #5b6572;
-    --accent: #6952d8;
-    --accent-strong: #4f3bb0;
-    --rule: #d8dce1;
-    --rule-strong: #b9c0c7;
+    --surface-2: #e9effd;
+    --text: #0c1a38;
+    --text-muted: #5a6782;
+    --accent: #2257e0;
+    --accent-strong: #12306e;
+    --rule: #e0e5ef;
+    --rule-strong: #c3ccdd;
     --font-mono: ui-monospace, "SF Mono", "Menlo", "Cascadia Code", monospace;
     --font-body: -apple-system, "SF Pro Text", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
   }
- 
+
   @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]) {
-      --bg: #0c1017;
-      --surface: #161c26;
-      --surface-2: #202836;
-      --text: #e7e9ec;
-      --text-muted: #98a2ae;
-      --accent: #7c6cf5;
-      --accent-strong: #a396ff;
-      --rule: #262e3d;
-      --rule-strong: #3a424d;
+      --bg: #0b1b3c;
+      --surface: #142343;
+      --surface-2: #1d2e55;
+      --text: #f1f5ff;
+      --text-muted: #a3afc9;
+      --accent: #8db1ff;
+      --accent-strong: #a9c4ff;
+      --rule: #26375f;
+      --rule-strong: #3a4d7d;
     }
   }
   :root[data-theme="dark"] {
-    --bg: #0c1017;
-    --surface: #161c26;
-    --surface-2: #202836;
-    --text: #e7e9ec;
-    --text-muted: #98a2ae;
-    --accent: #7c6cf5;
-    --accent-strong: #a396ff;
-    --rule: #262e3d;
-    --rule-strong: #3a424d;
+    --bg: #0b1b3c;
+    --surface: #142343;
+    --surface-2: #1d2e55;
+    --text: #f1f5ff;
+    --text-muted: #a3afc9;
+    --accent: #8db1ff;
+    --accent-strong: #a9c4ff;
+    --rule: #26375f;
+    --rule-strong: #3a4d7d;
   }
- 
+
   * { box-sizing: border-box; }
   body {
     background: var(--bg);
@@ -55,7 +55,7 @@
   }
   .page { max-width: 680px; margin: 0 auto; }
   @media (max-width: 600px) { body { padding: 32px 16px 72px; } }
- 
+
   .kicker {
     font-family: var(--font-mono);
     font-size: 12px;
@@ -71,7 +71,7 @@
     text-wrap: balance;
   }
   .dek { color: var(--text-muted); font-size: 15px; margin: 0 0 40px; }
- 
+
   section { margin: 44px 0; scroll-margin-top: 24px; }
   h2 {
     font-family: var(--font-mono);
@@ -96,7 +96,7 @@
     border-radius: 4px;
     padding: 0.1em 0.4em;
   }
- 
+
   .contact-card {
     background: var(--surface);
     border: 1px solid var(--rule);
@@ -121,7 +121,7 @@
     font-weight: 600;
   }
   .contact-card a.button {
-    font-family: var(--font-mono);
+    font-family: var(--font-body); font-weight: 600;
     font-size: 13px;
     text-decoration: none;
     color: var(--bg);
@@ -130,7 +130,7 @@
     border-radius: 999px;
     white-space: nowrap;
   }
- 
+
   .faq-item {
     border-bottom: 1px solid var(--rule);
     padding: 16px 0;
@@ -138,13 +138,14 @@
   .faq-item:last-child { border-bottom: none; }
   .faq-q { font-weight: 600; margin: 0 0 6px; }
   .faq-a { color: var(--text-muted); margin: 0; }
- 
+  h4 { font-size: 14px; margin: 32px 0 0; }
+
   .divider {
     margin: 56px 0;
     border: none;
     border-top: 2px dashed var(--rule-strong);
   }
- 
+
   .foot {
     margin-top: 56px;
     padding-top: 18px;
@@ -153,220 +154,444 @@
     font-size: 13px;
   }
   .foot a { color: var(--accent-strong); }
+  .lang-nav {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 40px;
+  }
+  .lang-nav a {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    text-decoration: none;
+    color: var(--text);
+    background: var(--surface);
+    border: 1px solid var(--rule);
+    padding: 6px 12px;
+    border-radius: 999px;
+  }
+  .lang-nav a:hover { border-color: var(--accent); color: var(--accent-strong); }
+  .summary ul { margin: 0; }
+
+  /* Header in the navy of the app */
+  .hero {
+    margin: -56px calc(50% - 50vw) 32px;
+    padding: 56px 24px 36px;
+    background: linear-gradient(165deg, #19397a 0%, #0f2759 48%, #071536 100%);
+    border-radius: 0 0 28px 28px;
+    color: #ffffff;
+  }
+  .hero-in { max-width: 680px; margin: 0 auto; }
+  .hero .kicker { color: #a9c4ff; }
+  .hero .dek { color: #c5d0e8; margin-bottom: 22px; }
+  .hero .lang-nav { margin-bottom: 0; }
+  .hero .lang-nav a { background: rgba(255,255,255,0.14); border-color: rgba(255,255,255,0.26); color: #ffffff; font-family: var(--font-body); font-size: 14px; padding: 8px 16px; }
+  .hero .lang-nav a:hover { background: rgba(255,255,255,0.24); color: #ffffff; }
+  body { overflow-x: hidden; }
+  @media (max-width: 600px) { .hero { margin-top: -32px; padding: 36px 16px 28px; } }
 </style>
 </head>
 <body>
 <div class="page">
-  <p class="kicker">Xpense Budget Manager · Support</p>
-  <h1>Destek / Support</h1>
-  <p class="dek">Türkçe içerik aşağıda; English follows further down the page.</p>
- 
-  <section id="tr">
-    <h2>01 — Türkçe</h2>
- 
-    <p>Xpense Bütçe Yöneticisi ile ilgili bir sorun mu yaşıyorsun, bir öneri mi iletmek istiyorsun? Aşağıdaki adresten bize ulaşabilirsin; en kısa sürede yanıt vermeye çalışıyoruz.</p>
- 
-    <div class="contact-card">
-      <div>
-        <div class="label">E-posta</div>
-        <div class="email">yigittamer99@gmail.com</div>
-      </div>
-      <a class="button" href="mailto:yigittamer99@gmail.com?subject=Xpense%20Budget%20Manager%20Destek">E-posta gönder</a>
-    </div>
-    <p style="margin-top:14px;color:var(--text-muted);font-size:14px;">Bize e-posta gönderdiğinde e-posta adresini ve mesajına ya da eklerine koymayı seçtiğin bilgileri alırız. Bunları yalnızca destek talebini yanıtlamak ve çözmek için kullanırız. E-postan, e-posta sağlayıcımız aracılığıyla iletilir ve saklanır. Destek yazışmalarını reklam ortaklarına aktarmayız. Sorunu anlatmak için gerekli değilse hassas finansal ayrıntı veya fiş görseli göndermemeni öneririz. Silinmesini istersen aynı adresten bize yazabilirsin.</p>
- 
-    <h3>Sık sorulan sorular</h3>
-    <div class="faq-item">
-      <p class="faq-q">Ana Sayfa'da neden sadece bugünün kayıtları görünüyor?</p>
-      <p class="faq-a">Ana Sayfa'daki günlük kayıt listesi bugünü gösterir; üstteki Tüm kayıtları gör bağlantısından geçmişe ulaşabilirsin. Aylık/yıllık toplamlar ve kategori dağılımı Analiz sekmesindedir. Tekrarlayan işlemlerin bu aya ait planı ayrı bir kartta görünür.</p>
-    </div>
-    <div class="faq-item">
-      <p class="faq-q">Bir kaydı nasıl düzenlerim ya da silerim?</p>
-      <p class="faq-a">Ana Sayfa'daki bugünkü bir kaydı sağa kaydırınca Düzenle, sola kaydırınca Sil seçeneği çıkar; o satıra dokunmak bir ekran açmaz. Tüm kayıtları gör ekranında ise bir kayda dokununca detay sayfası açılır. Kaydı bu sayfadaki Düzenle ve Sil düğmeleriyle değiştirebilirsin.</p>
-    </div>
-    <div class="faq-item">
-      <p class="faq-q">Kayıtlarım kayboldu / farklı bir cihazda göremiyorum, ne yapmalıyım?</p>
-      <p class="faq-a">iCloud hesabın kullanılabiliyorsa Apple'ın otomatik eşitlemesi kayıtlarını aynı Apple Hesabındaki cihazlara taşıyabilir; bu işlem anlık değildir. Kayıtlar görünmüyorsa iCloud hesabını (iOS Ayarlar → [Adın]) ve internet bağlantını kontrol et. iCloud'a giriş yapmadıysan kayıtlar yalnızca o cihazda kalır.</p>
-    </div>
-    <div class="faq-item">
-      <p class="faq-q">Uygulamayı silip tekrar kurdum, verilerim geri gelir mi?</p>
-      <p class="faq-a">Kayıtların silmeden önce iCloud'a eşzamanlandıysa ve aynı Apple Hesabıyla giriş yaptıysan, uygulama yeniden kurulduğunda iCloud'daki kopya geri gelebilir. Yalnızca cihazda kalmış ve henüz eşzamanlanmamış kayıtlar geri yüklenemez.</p>
-    </div>
-    <div class="faq-item">
-      <p class="faq-q">iCloud'dan çıkış yaptım (ya da hesap değiştirdim), verilerim ne olacak?</p>
-      <p class="faq-a">iCloud'dan çıkış yapmak veya Apple Hesabını değiştirmek, eşzamanlama güncellenirken cihazda görünen kayıtları etkileyebilir; yerel kopyanın mutlaka aynı kalacağını garanti edemeyiz. Önce önemli kayıtlarını dışa aktar, eşzamanlama için zaman tanı ve hesap değişikliğinden sonra kayıtlarını kontrol et. Ayarlar'daki iCloud durumu hesabının kullanılabilirliğini gösterir; internet bağlantısını veya her kaydın yüklendiğini doğrulamaz.</p>
-    </div>
-    <div class="faq-item">
-      <p class="faq-q">İnternet kapalıyken neden “iCloud hesabı kullanılabilir” görünüyor?</p>
-      <p class="faq-a">Bu gösterge Apple Hesabının iCloud için kullanılabilirliğini kontrol eder; internet bağlantısını veya eşitlemenin o anda tamamlanıp tamamlanmadığını ölçmez. Çevrimdışıyken yeni kayıtların cihazda kalabilir. İnternet geri geldiğinde Apple'ın otomatik eşitlemesi bunları daha sonra aktarabilir; gösterge tek başına yüklendiklerini garanti etmez.</p>
-    </div>
-    <div class="faq-item">
-      <p class="faq-q">Finansal kayıtlarımı nasıl silerim?</p>
-      <p class="faq-a">Ayarlar → Tüm Verileri Sil, onaydan sonra cihazındaki finansal kayıtları siler. iCloud eşitlemesi kullanılabiliyorsa silme işlemi Apple'ın eşzamanlamasıyla iCloud'a daha sonra yansıyabilir; çevrimdışıyken tamamlandığı doğrulanamaz. iCloud kopyasını doğrudan kaldırmak için iOS Ayarlar → [Adın] → iCloud → Hesap Depolamasını Yönet → Xpense Budget Manager → Veriyi Sil yolunu kullanabilirsin. Bu işlem destek e-postalarını veya reklam ortaklarının kendi teknik verilerini doğrudan silmez; ayrıntılar için Gizlilik Politikası'na bakabilirsin.</p>
-    </div>
-    <div class="faq-item">
-      <p class="faq-q">Fiş tarama ne kadar doğru çalışıyor, fotoğrafım nereye gidiyor?</p>
-      <p class="faq-a">Fiş metni cihazında okunur; uygulama fotoğrafı internete yüklemez veya finansal kayda kalıcı ek olarak saklamaz. Fişin dili uygulama dilinden farklı olabilir; Almanca “Summe” gibi toplam satırları da öneride dikkate alınır. Yine de tutar/tarih/mağaza yanlış okunabilir: önerilen tutarı ve diğer alanları kontrol edip gerekirse düzelt; Kaydet'e bastığında tutar son bir onay penceresinde gösterilir.</p>
-    </div>
-    <div class="faq-item">
-      <p class="faq-q">Özel kategori ekleyip silersem eski kayıtlarıma ne olur?</p>
-      <p class="faq-a">Yeni gider veya gelir ekranındaki Kategori ekle düğmesiyle özel kategori oluşturabilirsin. Silme yalnızca Ayarlar → Kategoriler bölümünde, özel kategoriler için kullanılabilir; yerleşik kategoriler silinmez. Sildiğin kategoriye bağlı eski kayıtlar, abonelikler ve tekrarlayan planlar silinmez; aynı türdeki yerleşik Diğer kategorisine taşınır. İstersen kayıtları daha sonra tek tek farklı kategorilere atayabilirsin.</p>
-    </div>
-    <div class="faq-item">
-      <p class="faq-q">Tekrarlayan gelir veya gideri nasıl eklerim? Abonelikten farkı ne?</p>
-      <p class="faq-a">Yeni gelir veya gider ekranında Tekrarlayan işlem seçeneğini açıp günlük, haftalık, aylık veya yıllık sıklığı seç. Süresiz bırakabilir ya da ilk ödeme dahil toplam ödeme sayısını belirleyebilirsin; son tarihi formda görürsün. Ana Sayfa bu ayın sabit gelirlerini, sabit giderlerini ve aboneliklerini gerçekleşmiş kayıtlardan ayrı gösterir. Bugün başlayan bir planı kaydettikten sonra bugünkü ödemenin veya gelirin gerçekleşip gerçekleşmediği sorulur: Şimdi kaydet dersen yalnızca bugünkü vade gerçek kayda dönüşür, Henüz değil dersen planda bekler. Daha sonraki vadeleri aylık plandan tek tek onaylarsın. Bildirim iznin ve tekrarlayan işlem hatırlatmaların açıksa vade günü cihazında yerel hatırlatma planlanır. Bildirim tek başına finansal kayıt oluşturmaz. Abonelikler de ödeme onayından sonra gidere eklenir.</p>
-    </div>
-    <div class="faq-item">
-      <p class="faq-q">Tekrarlayan ödemeyi durdurursam eski kayıtlar silinir mi?</p>
-      <p class="faq-a">Hayır. Ana Sayfa'daki aylık plan kartından ilgili tekrarlayan işlemi açıp Gelecek tekrarları düzenle seçeneğiyle ileri tarihli tutarı, sıklığı veya kalan ödeme sayısını değiştirebilir ya da tekrarı durdurabilirsin. Bugünkü vade henüz kaydedilmediyse değişiklik bugünden; kaydedildiyse sonraki vadeden başlar. Daha önce kaydedilmiş gelir ve giderler geçmişte kalır. Tek bir eski kaydı silersen o vade yeniden oluşturulmaz; diğer tekrarlar devam eder.</p>
-    </div>
-    <div class="faq-item">
-      <p class="faq-q">Aboneliği nasıl ekler, düzenler veya silerim?</p>
-      <p class="faq-a">Ekle → Abonelik ekle bölümünde tutarı, para birimini, ödeme gününü ve kategoriyi belirle. Abonelik her ayın planında görünür; bu, ödeme yapıldığı anlamına gelmez. Ödediğinde Abonelikler ekranından onayla: gider, onayladığın günün gerçek kayıtlarına eklenir. Ödemediysen onaylama; otomatik gider oluşmaz. Henüz gelmemiş ve ödenmemiş bu ayki vadeyi düzenlersen değişiklik bu aya uygulanabilir. Vade geçmişse veya ödeme kaydedilmişse düzenleme sonraki aydan başlar. Aboneliği bu ay ödemeden silersen bu ayın ve gelecek ayların planından çıkar. Bu ay ödedikten sonra silersen onaylanmış gider ve bu ayın planı kalır; abonelik gelecek ayların planından ve aktif listeden çıkar. Silme onay penceresi bu sonucu açıklar; geçmiş gider kayıtları silinmez.</p>
-    </div>
-    <div class="faq-item">
-      <p class="faq-q">Bu ayın planlanan tutarı ile gerçek kayıtlar neden farklı?</p>
-      <p class="faq-a">Planlanan tutarlar o ay için beklediğin sabit gelirleri, sabit giderleri ve abonelikleri gösterir; ödeme durumlarını göstermez. Gerçek gelir ve gider toplamına yalnızca onayladığın işlemler eklenir. Abonelik veya tekrarlayan gelir/gider vadesi için bildirim açıksa hatırlatma alabilirsin, ancak bildirim kendi başına finansal kayıt oluşturmaz.</p>
-    </div>
-    <div class="faq-item">
-      <p class="faq-q">Uygulama dilini ve ana para birimini nereden değiştiririm?</p>
-      <p class="faq-a">İkisini de Ayarlar'dan değiştirebilirsin. Yeni kullanıcıya tanıtımın ardından ana para birimi açıklanıp onaylatılır; özet ve analiz toplamları bu birimde gösterilir. Kayıtları başka para birimlerinde de girebilirsin. Destek, gizlilik ve kullanım koşulları sayfaları yalnızca Türkçe ve İngilizce sunulur.</p>
-    </div>
-    <div class="faq-item">
-      <p class="faq-q">Döviz kurları ne kadar güncel?</p>
-      <p class="faq-a">Kurlar gerektiğinde Avrupa Merkez Bankası referans kurlarından (Frankfurter servisi üzerinden) alınır. Ana para biriminde girdiğin kayıt için kur gerekmez. İnternet yoksa, aynı para birimi çifti için cihazda daha önce kaydedilmiş uygun bir kur varsa kullanılır; kurun ait olduğu tarih kayıt ayrıntısında gösterilir. Uygun kur yoksa kayıt saklanır ancak ana para birimine çevrimi beklemede kalır ve çözülene kadar çevrilmiş toplamlara katılmaz. Kuru daha sonra yeniden alabilir veya elle girebilirsin. Büyük miktarlı veya resmi işlemlerde bu kurlara güvenmemeni öneririz.</p>
-    </div>
-    <div class="faq-item">
-      <p class="faq-q">Abonelik hatırlatmaları gelmiyor.</p>
-      <p class="faq-a">iOS Ayarlar'da Xpense için bildirim izni, uygulamadaki Ayarlar → Bildirimler bölümünde de abonelik veya tekrarlayan işlem hatırlatması açık olmalı. İlk sistem izin isteği kurulumdan ve reklam tercihinden yaklaşık 10 saniye sonra gelir. Hatırlatmalar uygulamada seçtiğin dilde ve cihazında planlanır; iletilmeleri için internete ihtiyaç duymaz. Günlük kayıt hatırlatması varsayılan olarak kapalıdır. Tekrarlayan gelir/gider bildirimi yalnızca hatırlatır; gerçek kayıt için uygulamada ayrıca onay gerekir.</p>
-    </div>
-    <div class="faq-item">
-      <p class="faq-q">Uygulama reklam gösteriyor mu?</p>
-      <p class="faq-a">Evet. Uygulama ücretsizdir ve reklam gösterir: bazı ekranlarda banner (inline 300×250 MREC bannerlar dahil), kayıt ekledikten sonra ara sıra tam ekran bir reklam ve CSV raporu dışa aktarmak için izlemeyi seçebileceğin ödüllü bir video. Reklamları Unity LevelPlay üzerinden ironSource Ads, Unity Ads ve Liftoff Monetize sunar. Uygulama içi satın alma yoktur ve reklamları kapatan bir ayar yoktur. Uygulamayı kullanmaya başlamadan önce Kişiselleştirilmiş ya da Kişiselleştirilmemiş (sınırlı) reklam tercihini sorar; ikisinde de reklam gösterilir. Kişiselleştirilmemiş reklamlarda ATT izni istenmez, ancak reklam ağları IP adresi, cihaz türü ve reklamlarla etkileşim gibi teknik verileri yine alır. Kişiselleştirilmiş reklamları seçersen, iOS daha önce sormadıysa ATT izni istenir; reddedersen seçimin Kişiselleştirilmiş olarak kalır ama iOS'ta Xpense için izlemeye izin verene kadar kişiselleştirilmemiş reklamlar görürsün. Ayrıntılar için <a href="index.html#tr">Gizlilik Politikası</a>'na bakabilirsin.</p>
-    </div>
-    <div class="faq-item">
-      <p class="faq-q">Reklam tercihimi nereden değiştiririm?</p>
-      <p class="faq-a">Ayarlar → Gizlilik ve iCloud → Reklam gizliliği bölümünden Kişiselleştirilmiş ile Kişiselleştirilmemiş arasında geçiş yapabilirsin. Yeni seçimin, en geç Xpense'i bir sonraki açtığında reklamlara uygulanır. Uygulamadaki bu seçim iOS'taki ATT iznini ayrıca kapatmaz ya da açmaz; ATT iznini iOS Ayarlar → Gizlilik ve Güvenlik → Takip bölümünden değiştirebilirsin. Reklam ağlarına kişiselleştirilmiş reklamları kabul ettiğin yalnızca ikisi birden açıkken bildirilir: seçimin Kişiselleştirilmiş ve iOS'ta Xpense için izlemeye izin verilmiş. Kişiselleştirilmemiş seçimi kendiliğinden Kişiselleştirilmiş'e dönmez. 1.0.4 sürümünde herkese reklam tercihi bir kez yeniden sorulur.</p>
-    </div>
-    <div class="faq-item">
-      <p class="faq-q">Uygunsuz bir reklamı nasıl bildiririm?</p>
-      <p class="faq-a">Ayarlar → Gizlilik ve iCloud → Reklam gizliliği → Reklam bildir'e dokun. Göndermeden önce düzenleyebileceğin hazır bir e-posta açılır: hangi reklam olduğunu ve nerede gördüğünü soran bir soru ile Uygulama sürümü, build numarası ve iOS sürümü içerir; başka bir şey eklenmez.</p>
-    </div>
-    <div class="faq-item">
-      <p class="faq-q">CSV raporunu nasıl dışa aktarırım? Neden video izletiliyor?</p>
-      <p class="faq-a">Analiz sekmesinde dönemi seç ve CSV raporunu dışa aktar düğmesine dokun. CSV'yi ücretsiz dışa aktarmak için kısa bir ödüllü video izlersin; bu, Uygulamada ödüllü videonun sunulduğu tek yerdir. Video yüklenemez veya gösterilemezse ya da ödül kazanılmadan kapatılırsa bir kez daha deneyebilirsin; yine olmazsa CSV'yi reklamsız dışa aktarabilirsin. Dosyayı iOS paylaşım sayfasından istediğin yere gönderirsin; bize ulaşmaz.</p>
-    </div>
-    <div class="faq-item">
-      <p class="faq-q">Verilerim nasıl kullanılıyor?</p>
-      <p class="faq-a">Detaylar için <a href="index.html#tr">Gizlilik Politikası</a> ve <a href="terms.html#tr">Kullanım Koşulları</a> sayfalarımıza bakabilirsin.</p>
-    </div>
-  </section>
- 
-  <hr class="divider" />
- 
+  <header class="hero"><div class="hero-in">
+  <p class="kicker">Xpense · Support</p>
+  <h1>Support</h1>
+  <p class="dek">Last updated / Son güncelleme: 23 December 2026 / 23 Aralık 2026</p>
+
+  <nav class="lang-nav">
+    <a href="#en">English</a>
+    <a href="#tr" lang="tr">Türkçe</a>
+  </nav>
+  </div></header>
+
   <section id="en">
-    <h2>02 — English</h2>
- 
-    <p>Running into an issue with Xpense Budget Manager, or have a suggestion? Reach out below; we aim to respond as soon as we can.</p>
- 
+    <h2>01 · English</h2>
+
+    <p>Running into an issue with Xpense, or have a suggestion? Reach out below; we aim to respond as soon as we can.</p>
+
     <div class="contact-card">
       <div>
         <div class="label">Email</div>
         <div class="email">yigittamer99@gmail.com</div>
       </div>
-      <a class="button" href="mailto:yigittamer99@gmail.com?subject=Xpense%20Budget%20Manager%20Support">Send an email</a>
+      <a class="button" href="mailto:yigittamer99@gmail.com?subject=Xpense%20Support">Send an email</a>
     </div>
-    <p style="margin-top:14px;color:var(--text-muted);font-size:14px;">When you email us, we receive your email address and whatever you choose to include in the message or attachments. We use it only to respond to and resolve your support request. Your email is delivered and stored by our email provider. We do not pass support correspondence to advertising partners. Please avoid sending sensitive financial details or receipt images unless needed to explain the issue. You can ask us to delete a support conversation at the same address.</p>
- 
+    <p style="margin-top:14px;color:var(--text-muted);font-size:14px;">When you email us, we receive your email address and whatever you choose to include in the message or attachments. We use it only to respond to and resolve your support request. Your email is delivered and stored by our email provider. We do not pass support correspondence to advertising partners. Telling us your App version, iOS version and device model helps us find the problem. Please avoid sending sensitive financial details or receipt images unless needed to explain the issue. You can ask us to delete a support conversation at the same address.</p>
+
     <h3>Frequently asked questions</h3>
+    <h4>Starting and updating</h4>
     <div class="faq-item">
-      <p class="faq-q">Why does Home only show today's entries now?</p>
-      <p class="faq-a">Home's daily entry list shows today. Use View all records near the top to see your history; monthly/yearly totals and category breakdowns are in Analytics. This month's recurring plan appears in a separate card.</p>
+      <p class="faq-q">I updated from version 1.0.4. What happens to my records?</p>
+      <p class="faq-a">They stay. Your records, budgets, limits and subscriptions are carried over into the new screens: <b>Home</b>, <b>Records</b>, <b>Analytics</b> and <b>Plan</b>. Subscriptions and repeating payments are now together in <b>Plan</b>. Payments from before last month that were never marked as paid are shown there as <b>Not recorded</b> and do not count as still to pay.</p>
     </div>
     <div class="faq-item">
-      <p class="faq-q">How do I edit or delete an entry?</p>
-      <p class="faq-a">On Home, swipe one of today's entries right to reveal Edit or left for Delete; tapping that row does not open another screen. In View all records, tapping an entry opens its detail page, where you can use the Edit and Delete buttons.</p>
+      <p class="faq-q">I updated the App. Why am I asked about ads and terms again?</p>
+      <p class="faq-a">Version 1.0.5 replaces the old choice between personalized and limited ads with Google's consent form, where that form applies. The terms and the privacy policy changed too, so the App shows them once with <b>Accept and continue</b>. Your records are not affected.</p>
     </div>
     <div class="faq-item">
-      <p class="faq-q">My entries disappeared, or I can't see them on another device.</p>
-      <p class="faq-a">If your iCloud account is available, Apple's automatic sync can bring your records to devices signed into the same Apple Account; this is not instantaneous. If records are missing, check your iCloud account (iOS Settings → [Your Name]) and internet connection. Without an iCloud sign-in, entries remain on that device.</p>
+      <p class="faq-q">How do I change the App language or the dark look?</p>
+      <p class="faq-a">Open <b>Settings → App language</b>. The row below it, <b>Appearance</b>, offers <b>System</b>, <b>Light</b> or <b>Dark</b>. The App speaks 34 languages; these web pages exist only in English and Turkish.</p>
+    </div>
+    <h4>Home and records</h4>
+    <div class="faq-item">
+      <p class="faq-q">What does the big number on Home mean?</p>
+      <p class="faq-a">With a budget it is <b>Left of your budget</b>: your budget for this month minus what you have spent. Without a budget it is <b>Spent this month</b>. Tap it to set or change your budget. Below it are today's records, this month's payments and your category limits.</p>
     </div>
     <div class="faq-item">
-      <p class="faq-q">I deleted and reinstalled the app — will my data come back?</p>
-      <p class="faq-a">Records can return after reinstalling if they synced to iCloud before you removed the App and you sign into the same Apple Account. Records that existed only on the device and had not synced cannot be restored from iCloud.</p>
+      <p class="faq-q">How are “After payments” and “To spend per day” worked out?</p>
+      <p class="faq-a"><b>After payments</b> is what is left of your budget once this month's unpaid payments are taken off. <b>To spend per day</b> divides that by the days left in the month, today included. If the payments are larger than what is left, you see <b>Short for this month’s payments</b> instead. Both need a monthly budget.</p>
     </div>
     <div class="faq-item">
-      <p class="faq-q">I signed out of iCloud (or switched accounts) — what happens to my data?</p>
-      <p class="faq-a">Signing out of iCloud or switching Apple Accounts can affect which records remain visible locally while sync updates. We cannot guarantee the local copy stays unchanged. Export important records first, allow time for syncing, and check your records after the account change. The iCloud status in Settings shows account availability; it does not confirm internet connectivity or that every record has uploaded.</p>
+      <p class="faq-q">How do I add an expense or income?</p>
+      <p class="faq-a">On <b>Home</b> tap <b>Expense</b> or <b>Income</b>, or tap the plus button at the bottom. Type the amount, choose a category and tap <b>Save</b>. For the date, the place or a note, tap <b>Details</b> (or <b>All</b>) above the categories. After saving you can tap <b>Undo</b> for a few seconds.</p>
     </div>
     <div class="faq-item">
-      <p class="faq-q">Why does “iCloud account available” appear when I'm offline?</p>
-      <p class="faq-a">This indicator checks whether your Apple Account is available for iCloud; it does not measure internet connectivity or whether syncing has finished. New entries may remain on your device while offline. Apple's automatic sync can upload them later when the connection returns, but the indicator alone does not guarantee that they have uploaded.</p>
+      <p class="faq-q">How do I change or delete a record?</p>
+      <p class="faq-a">Tap the record on <b>Home</b> or in <b>Records</b>, then tap <b>Edit</b> or <b>Delete</b>. The App asks before it deletes. If the record came from a subscription or a repeating payment, only the record goes; the plan stays.</p>
     </div>
     <div class="faq-item">
-      <p class="faq-q">How do I delete my financial records?</p>
-      <p class="faq-a">Settings → Delete All Data removes financial records from this device after confirmation. If iCloud sync is available, Apple's automatic sync may propagate the deletion to iCloud later; completion cannot be confirmed while offline. To remove the iCloud copy directly, use iOS Settings → [Your Name] → iCloud → Manage Account Storage → Xpense Budget Manager → Delete Data. This action does not directly delete support emails or technical data held by advertising partners; see the Privacy Policy for details.</p>
+      <p class="faq-q">How do I find an older record?</p>
+      <p class="faq-a"><b>Records</b> shows everything, newest day first. The search looks in the place, the note and the category. Under it you can narrow the list with <b>This month</b>, <b>Expenses</b>, <b>Income</b> and <b>Category</b>; the <b>Filters</b> button has more dates. <b>Clear filters</b> shows everything again.</p>
     </div>
     <div class="faq-item">
-      <p class="faq-q">How accurate is receipt scanning, and where does my photo go?</p>
-      <p class="faq-a">Receipt text is read on your device; the App does not upload the photo to a server or keep it as a permanent attachment to your financial entry. The receipt can be in a different language from the App; total labels such as German “Summe” are considered. The amount, date, or merchant may still be misread — review and correct them before saving. The amount appears again in a final confirmation alert when you tap Save.</p>
+      <p class="faq-q">How do categories work, and what happens when I delete one?</p>
+      <p class="faq-a">Add one with <b>New</b> in the entry form or with the plus in <b>Settings → Categories</b>. Tap a category there to change its name or symbol. Only categories you added can be deleted: their records and subscriptions move to the built-in category for everything else, the amounts stay, and the monthly limit of that category goes.</p>
+    </div>
+    <h4>Receipts</h4>
+    <div class="faq-item">
+      <p class="faq-q">How do I scan a receipt, and where does my photo go?</p>
+      <p class="faq-a">Tap <b>Scan receipt</b> on <b>Home</b> and use the camera or choose a photo. The App reads the text on this device and suggests the amount, the date and the place. The photo is not uploaded and not kept.</p>
     </div>
     <div class="faq-item">
-      <p class="faq-q">What happens to entries when I delete a custom category?</p>
-      <p class="faq-a">You can create a custom category from the Add Category button on a new income or expense form. Deletion is available only under Settings → Categories and only for custom categories; built-in categories cannot be deleted. Existing entries, subscriptions, and recurring plans are preserved and moved to the built-in Other category of the same type. You can reassign entries individually afterward.</p>
+      <p class="faq-q">What can receipt scanning not do?</p>
+      <p class="faq-a">It can misread, so check every field before you save. If the amount is wrong, tap the right one among the other amounts of the receipt, or type it. A receipt becomes one record with one total, not a list of items. iOS does not read every language and script, and a faded or crumpled receipt may give nothing; then type the amount yourself.</p>
+    </div>
+    <h4>Plan: payments, subscriptions, instalments</h4>
+    <div class="faq-item">
+      <p class="faq-q">What do I see in Plan?</p>
+      <p class="faq-a"><b>Plan</b> has three parts: <b>This month</b>, <b>Subscriptions</b> and <b>Fixed payments</b>. <b>This month</b> shows a calendar, what is due, what is <b>Upcoming</b> and what is <b>Paid</b>. The number at the top, <b>Still to pay</b>, is what is open this month. A planned payment is not an expense until you mark it as paid.</p>
     </div>
     <div class="faq-item">
-      <p class="faq-q">How do I add recurring income or expenses? How is that different from a subscription?</p>
-      <p class="faq-a">Turn on Recurring in a new income or expense form, choose daily, weekly, monthly, or yearly, then leave it open-ended or set the total number of payments including the first. The form shows the final date when there is one. Home shows this month's fixed income, fixed expenses, and subscriptions separately from actual records. After saving a plan that starts today, you are asked whether today's payment or income happened: Record now posts only today's due entry, while Not yet leaves it in the plan. Confirm later due dates individually from the monthly plan. If notifications and recurring reminders are enabled, a local due-day reminder is scheduled; the reminder itself never creates a financial record. Subscriptions likewise become expenses only after you confirm payment.</p>
+      <p class="faq-q">How do I mark a payment as paid? What does “Overdue” mean?</p>
+      <p class="faq-a">On the payment day tap <b>Paid</b> in <b>Plan</b> or on <b>Home</b>; only then is it recorded. <b>Overdue</b> means that the day has passed and you have neither paid nor skipped it. If you are not paying this time, tap <b>Skip</b>. A wrong tap can be taken back with <b>Undo</b> for a few seconds.</p>
     </div>
     <div class="faq-item">
-      <p class="faq-q">Does stopping a recurring payment delete its history?</p>
-      <p class="faq-a">No. Open a recurring item from the monthly-plan card on Home and use Edit future repeats to change its amount, frequency, or remaining payment count, or stop future repeats. If today's due entry is still unpaid, the change can start today; if it is recorded, it starts with the next due date. Existing income and expense entries stay in your history. Deleting one past entry does not recreate that occurrence; other repeats continue.</p>
+      <p class="faq-q">How do I add, change or delete a subscription?</p>
+      <p class="faq-a">Tap <b>Subscription</b> on <b>Home</b> or the plus in <b>Plan</b>, then set the name, the amount, how often it repeats and the first payment. To change it, tap it under <b>Plan → Subscriptions</b>. A new price counts for this month only if this month's payment is still ahead; otherwise it starts next month. To delete it, touch and hold it there and choose <b>Delete</b>; past expenses stay.</p>
     </div>
     <div class="faq-item">
-      <p class="faq-q">How do I add, edit, or delete a subscription?</p>
-      <p class="faq-a">Under Add → Add subscription, set the amount, currency, billing day, and category. The subscription appears in each month's plan; that does not mean it has been paid. When you pay, confirm it in Subscriptions: the expense is added to the actual records for the day you confirm. If you have not paid, do not confirm it; no expense is created automatically. An edit can affect this month's upcoming unpaid due date. If the due date has passed or payment is recorded, the edit starts next month. Deleting an unpaid subscription removes it from this and future monthly plans. If you delete it after paying this month, the confirmed expense and this month's plan remain; it leaves future plans and the active list. The deletion confirmation explains the effect, and past expense records are preserved.</p>
+      <p class="faq-q">How do I enter rent, a salary or another repeating payment?</p>
+      <p class="faq-a">While adding an expense turn on <b>Repeat or pay in instalments</b>; for income it is called <b>Repeat this entry</b>. Choose how often it repeats and, if you like, the number of payments. It then appears under <b>Plan → Fixed payments</b>. If it starts in the past, you decide whether the earlier payments are added; nothing is recorded without you.</p>
     </div>
     <div class="faq-item">
-      <p class="faq-q">Why do this month's planned amounts differ from my actual records?</p>
-      <p class="faq-a">Planned amounts show this month's expected fixed income, fixed expenses, and subscriptions; they do not indicate that a payment has happened. Only transactions you confirm enter actual income or expense totals. If reminders are enabled, a subscription or recurring-entry due date can trigger a notification, but the notification itself never creates a financial record.</p>
+      <p class="faq-q">How do instalments work? What does 3/12 mean?</p>
+      <p class="faq-a">Type the full price, turn on <b>Repeat or pay in instalments</b> and <b>Pay in instalments</b>, and choose the <b>Number of payments</b>. Xpense works out each payment; if it does not divide evenly, the last one takes the difference. 3/12 is the third of twelve instalments.</p>
     </div>
     <div class="faq-item">
-      <p class="faq-q">Where can I change the App language and main currency?</p>
-      <p class="faq-a">Both are available in Settings. New users are asked to confirm their main currency after onboarding; summaries and analytics use this currency. You can still record entries in other currencies. Support, privacy and terms pages are available only in English and Turkish.</p>
+      <p class="faq-q">How do I change or stop a repeating payment?</p>
+      <p class="faq-a">Tap it under <b>Plan → Fixed payments</b> and choose <b>Edit payment</b>. There you can change the amount, how often it repeats and the number of payments, or tap <b>Stop repeating</b>. What is already recorded stays as it is.</p>
+    </div>
+    <h4>Budget</h4>
+    <div class="faq-item">
+      <p class="faq-q">Do I have to set my budget again every month?</p>
+      <p class="faq-a">No. With <b>Continue every month</b> on, the next month starts with the same budget and limits. <b>Carry over what is left</b> also adds what you did not spend last month; an overrun is not carried over. You find both under <b>Settings → Budget</b> or by tapping the big number on <b>Home</b>.</p>
     </div>
     <div class="faq-item">
-      <p class="faq-q">How current are the exchange rates?</p>
-      <p class="faq-a">Rates are fetched when needed from European Central Bank reference rates (via the Frankfurter service). No rate is needed for an entry in your main currency. Without internet, the App uses a suitable rate previously saved on the device for the same currency pair, if one is available; the rate's date appears in the entry details. Otherwise, the entry is saved but its conversion to your main currency remains pending and is excluded from converted totals until resolved. You can fetch the rate later or enter one manually. We don't recommend relying on these rates for large or official transactions.</p>
+      <p class="faq-q">What are category limits?</p>
+      <p class="faq-a">A limit for one category, for example eating out. It turns orange at 80 percent and red when it is used up. Limits do not have to add up to your budget, and you can also use them without one.</p>
+    </div>
+    <h4>Analytics and PDF report</h4>
+    <div class="faq-item">
+      <p class="faq-q">What do Analytics and Trends show?</p>
+      <p class="faq-a"><b>Analytics</b> shows income, expenses and categories for <b>This month</b>, <b>Last month</b>, <b>This year</b> or your own dates; tap a category to see its records. <b>Details</b> on the trends card opens <b>Trends</b>: 6 or 12 months next to each other, one category over time and where you spent most. A running month is compared only with the same days of last month. The monthly charts appear after your second month.</p>
     </div>
     <div class="faq-item">
-      <p class="faq-q">I'm not getting subscription reminders.</p>
-      <p class="faq-a">Check that iOS Settings allows Xpense notifications and that subscription or recurring-entry reminders are enabled under the App's Settings → Notifications. The first system permission request is delayed until about 10 seconds after setup and the advertising choice. Reminders use the selected App language, are scheduled on your device, and do not require internet to arrive. Daily entry reminders are off by default. A recurring reminder only alerts you; you still confirm the actual record in the App.</p>
+      <p class="faq-q">How do I make a PDF report?</p>
+      <p class="faq-a">In <b>Analytics</b> choose the period at the top, then tap the row under it: <b>Watch a video, get the PDF</b>. Each period (this month, last month, this year, a custom range) needs its own short video; after it, that period shows <b>Open the PDF</b> and opens without an ad for the rest of the day. If no video is ready within a few seconds, a full-screen ad can come instead; if none is ready either, the report opens without an ad. In the report you can switch between <b>Day</b>, <b>Week</b>, <b>Month</b>, <b>Year</b> and <b>Custom</b>, and turn <b>List of records</b> off if you only want the summary. Tap <b>Share</b> or <b>Print</b>. The report is made on this device and does not reach us.</p>
     </div>
     <div class="faq-item">
-      <p class="faq-q">Does the app show ads?</p>
-      <p class="faq-a">Yes. The App is free and shows ads: banners on some screens (including inline 300×250 MREC banners), a full-screen ad every now and then after you save entries, and an optional rewarded video you can choose to watch to export a CSV report. Ads come from ironSource Ads, Unity Ads and Liftoff Monetize through Unity LevelPlay. There are no in-app purchases, and no setting turns ads off. Before you start using the App, it asks you to choose Personalized or Limited ads; both show ads. Limited ads do not request ATT, but the ad networks still receive technical data such as your IP address, device type and how you interact with ads. If you choose Personalized, ATT is requested if iOS has not asked before; if you decline, your choice stays Personalized but you see limited ads until you allow tracking for Xpense in iOS. See the <a href="index.html#en">Privacy Policy</a> for details.</p>
+      <p class="faq-q">Why is there a video before the report?</p>
+      <p class="faq-a">It helps pay for the App, and you choose to watch it. If no video is ready after a few seconds, a full-screen ad can come instead; if none is ready either, the report opens without an ad. If you close the video early, the report stays closed and you can tap the button again.</p>
+    </div>
+    <h4>Widgets and Control Center</h4>
+    <div class="faq-item">
+      <p class="faq-q">How do I add a widget?</p>
+      <p class="faq-a">Touch and hold an empty spot on the Home Screen, tap <b class="sys">Edit</b>, then <b class="sys">Add Widget</b>, and search for Xpense. There are <b>Budget left</b>, <b>Quick add</b>, <b>Overview</b>, <b>Next payments</b> and <b>This month</b>. For the Lock Screen, touch and hold it and tap <b class="sys">Customize</b>; <b>Budget left</b> and <b>Add expense</b> fit there.</p>
     </div>
     <div class="faq-item">
-      <p class="faq-q">Where do I change my advertising choice?</p>
-      <p class="faq-a">In Settings → Privacy and iCloud → Advertising privacy you can switch between Personalized and Limited. Your new choice applies to ads at the latest the next time you open Xpense. Choosing Limited in the App does not turn off the iOS ATT permission, and choosing Personalized does not turn it on; you can change ATT in iOS Settings → Privacy &amp; Security → Tracking. The ad networks are told you agree to personalized ads only while both are on: your choice is Personalized and tracking is allowed for Xpense in iOS. Limited never switches to Personalized by itself. In version 1.0.4, everyone is asked to choose their advertising option once more.</p>
+      <p class="faq-q">Can I add an expense from Control Center?</p>
+      <p class="faq-a">Yes, with iOS 18 or later. Open Control Center, tap the plus at the top, then <b class="sys">Add a Control</b>, and search for Xpense. <b>Add expense</b> opens the expense form with one tap. Where a device has an Action button, you can put it there too.</p>
     </div>
     <div class="faq-item">
-      <p class="faq-q">How do I report an inappropriate ad?</p>
-      <p class="faq-a">Tap Settings → Privacy and iCloud → Advertising privacy → Report an ad. It opens a ready-made email that you can edit before sending: a question about which ad you saw and where, followed by the App version, build number and iOS version. Nothing else is added.</p>
+      <p class="faq-q">Who can see the amounts in a widget? Why is it sometimes behind?</p>
+      <p class="faq-a">Anyone who can see your screen can see a widget. On a locked device iOS can hide the amounts; that depends on your iOS settings. Widgets show what the App last wrote on this device, and iOS decides when it draws them again. If one looks old, open Xpense once.</p>
+    </div>
+    <h4>Currencies and rates</h4>
+    <div class="faq-item">
+      <p class="faq-q">What is the main currency, and can I change it?</p>
+      <p class="faq-a">Your totals, budgets and reports are shown in it; you can still enter records in other currencies. Change it under <b>Settings → Main currency</b>. The amounts you typed stay as they are, and the totals are converted again. The choice is part of your data, so with iCloud it applies to all your devices; if two of them disagree, the App asks <b>Which main currency?</b></p>
     </div>
     <div class="faq-item">
-      <p class="faq-q">How do I export a CSV report? Why is there a video?</p>
-      <p class="faq-a">In the Analytics tab, choose the period and tap the export CSV report button. To export the CSV for free, you watch a short rewarded video; this is the only place in the App where a rewarded video is offered. If the video can't be loaded or shown, or it is closed before the reward is earned, you can try once more; if that also fails, you can export the CSV without an ad. You send the file wherever you like through the iOS share sheet; it does not reach us.</p>
+      <p class="faq-q">Where do the exchange rates come from?</p>
+      <p class="faq-a">From the European Central Bank and other central banks, through the Frankfurter service. All 37 currencies in the App convert by themselves, with the rate of the record's day; on weekends and holidays that is the last rate published before it. The rates are for information, so please do not rely on them for large or official transactions.</p>
+    </div>
+    <div class="faq-item">
+      <p class="faq-q">A record is waiting for a rate. What does that mean?</p>
+      <p class="faq-a">There was no rate yet, usually because there was no internet. The record is saved but not in your totals. The App tries again when you open it with a connection. You can also open <b>Settings → Waiting for a rate</b> and tap <b>Get the rate of each day</b>, or type a rate yourself; the row is there only while something waits.</p>
+    </div>
+    <h4>iCloud, backup and several devices</h4>
+    <div class="faq-item">
+      <p class="faq-q">How do my records get to my other device?</p>
+      <p class="faq-a">Sign in to the same Apple Account on both devices, with iCloud on for Xpense. Apple's iCloud then carries your records over by itself. How fast a change arrives is decided by Apple and iOS; it can take a while, and opening Xpense with an internet connection usually helps.</p>
+    </div>
+    <div class="faq-item">
+      <p class="faq-q">Records are missing on one device. What can I do?</p>
+      <p class="faq-a">Open <b>Settings → iCloud and backup</b> on both devices. <b>iCloud is up to date</b> means the last upload went through. With <b>Waiting to upload to iCloud</b>, keep Xpense open for a moment while you are online. <b>iCloud is off</b> means that no iCloud account is available, and <b>Your iCloud storage is full</b> means that you need to free up space. If there is a problem code, send it to us.</p>
+    </div>
+    <div class="faq-item">
+      <p class="faq-q">How do I make a backup, and how do I restore it?</p>
+      <p class="faq-a">Open <b>Settings → iCloud and backup → Back up and restore</b> and tap <b>Create backup file</b>. It holds all your records in one file, is not encrypted and does not reach us, so keep it somewhere safe. To restore, tap <b>Choose file</b>: the App shows what is in the file and adds only what is missing. Nothing is changed or deleted.</p>
+    </div>
+    <div class="faq-item">
+      <p class="faq-q">I deleted and reinstalled the App. Will my records come back?</p>
+      <p class="faq-a">Records that had reached your iCloud can come back when you use the same Apple Account; this can take some time. Records that had not reached it cannot. So before you delete the App, check that <b>iCloud is up to date</b> is shown, and make a backup file.</p>
+    </div>
+    <div class="faq-item">
+      <p class="faq-q">I signed out of iCloud or changed my Apple Account. What happens?</p>
+      <p class="faq-a">It can change which records you see on this device, and we cannot promise that the copy here stays as it was. Make a backup file first under <b>Settings → iCloud and backup</b> and wait until <b>iCloud is up to date</b> is shown.</p>
+    </div>
+    <div class="faq-item">
+      <p class="faq-q">The App says that my records can't be opened. Are they lost?</p>
+      <p class="faq-a">Usually not. iOS keeps the records locked while the device is locked, for example right after a restart. Unlock it and tap <b>Try again</b>. If that does not help, write to us before you start with an empty app.</p>
+    </div>
+    <h4>Deleting data</h4>
+    <div class="faq-item">
+      <p class="faq-q">How do I delete all my records?</p>
+      <p class="faq-a">Open <b>Settings → Delete your data → Your records</b> and tap <b>Delete all</b>. This one step deletes everything from this device and from your iCloud, and it cannot be undone. The deletion in iCloud and on your other devices goes through Apple's sync: it needs an internet connection and can take some time, so keep Xpense open for a moment. If older records appear again because iCloud was still loading, delete once more.</p>
+    </div>
+    <div class="faq-item">
+      <p class="faq-q">How do I have my usage statistics deleted?</p>
+      <p class="faq-a">Open <b>Settings → Delete your data → Usage statistics</b>, tap your analytics ID to copy it and send it to yigittamer99@gmail.com from any mail app. Do this before you delete your records, because that gives this device a new ID. We ask Google to delete the data within one month. To stop new statistics, use <b>Settings → Privacy and support → Privacy choices</b>.</p>
+    </div>
+    <h4>Reminders</h4>
+    <div class="faq-item">
+      <p class="faq-q">Which reminders are there, and how do I turn them on?</p>
+      <p class="faq-a">Under <b>Settings → Notifications</b> you find reminders for subscriptions and repeating payments, budget warnings, a daily reminder, a weekly summary and one for the new month. iOS must allow notifications first; the App asks when a reminder is useful, not at first start. For subscriptions you choose the time: <b>On due date</b>, <b>1 day before</b> or <b>3 days before</b>. The daily reminder is off until you turn it on.</p>
+    </div>
+    <div class="faq-item">
+      <p class="faq-q">I am not getting reminders.</p>
+      <p class="faq-a">Check <b>Settings → Notifications</b>: the first row must be on, and so must the reminder you want. Also check that no iOS Focus is silencing Xpense. A payment you have already paid or skipped does not remind you. Reminders are planned on this device and need no internet; open Xpense now and then so that new ones are planned.</p>
+    </div>
+    <h4>Ads and privacy</h4>
+    <div class="faq-item">
+      <p class="faq-q">Does the App show ads?</p>
+      <p class="faq-a">Yes. Ads pay for Xpense: a full-screen ad from time to time after you save a new entry or mark a payment as paid, and a video you can choose to watch before a PDF report opens. They come from Google AdMob, which also brings in ads from Unity Ads and Liftoff Monetize. There are no in-app purchases, and no setting turns ads off. The ad companies never receive your entries, amounts, merchants or notes. See the <a href="index.html#en-ads">Privacy Policy</a>.</p>
+    </div>
+    <div class="faq-item">
+      <p class="faq-q">How do I change my choices for ads and usage statistics?</p>
+      <p class="faq-a">Open <b>Settings → Privacy and support → Privacy choices</b>. In most countries this opens Google's consent form; in US states with privacy laws it opens the opt-out screen. A change applies at the latest the next time you open the App. Apple's tracking permission is separate: change it in <b class="sys">iOS Settings → Privacy &amp; Security → Tracking</b>. Where Google has no form for your region, the App says so and leads you to iOS Settings for tracking.</p>
     </div>
     <div class="faq-item">
       <p class="faq-q">How is my data used?</p>
       <p class="faq-a">See our <a href="index.html#en">Privacy Policy</a> and <a href="terms.html#en">Terms of Service</a> for details.</p>
     </div>
   </section>
- 
+
+  <hr class="divider" />
+
+  <section id="tr" lang="tr">
+    <h2>02 · Türkçe</h2>
+
+    <p>Xpense ile ilgili bir sorun mu yaşıyorsun, bir öneri mi iletmek istiyorsun? Aşağıdaki adresten bize ulaşabilirsin; en kısa sürede yanıt vermeye çalışıyoruz.</p>
+
+    <div class="contact-card">
+      <div>
+        <div class="label">E-posta</div>
+        <div class="email">yigittamer99@gmail.com</div>
+      </div>
+      <a class="button" href="mailto:yigittamer99@gmail.com?subject=Xpense%20Destek">E-posta gönder</a>
+    </div>
+    <p style="margin-top:14px;color:var(--text-muted);font-size:14px;">Bize e-posta gönderdiğinde e-posta adresini ve mesajına ya da eklerine koymayı seçtiğin bilgileri alırız. Bunları yalnızca destek talebini yanıtlamak ve çözmek için kullanırız. E-postan, e-posta sağlayıcımız aracılığıyla iletilir ve saklanır. Destek yazışmalarını reklam ortaklarına aktarmayız. Uygulama sürümünü, iOS sürümünü ve cihaz modelini yazman sorunu bulmamıza yardım eder. Sorunu anlatmak için gerekli değilse hassas finansal ayrıntı veya fiş görseli göndermemeni öneririz. Silinmesini istersen aynı adresten bize yazabilirsin.</p>
+
+    <h3>Sık sorulan sorular</h3>
+    <h4>Başlangıç ve güncelleme</h4>
+    <div class="faq-item">
+      <p class="faq-q">1.0.4 sürümünden güncelledim. Kayıtlarıma ne olur?</p>
+      <p class="faq-a">Yerinde kalır. Kayıtların, bütçelerin, limitlerin ve aboneliklerin yeni ekranlara taşınır: <b>Ana Sayfa</b>, <b>Kayıtlar</b>, <b>Analiz</b> ve <b>Plan</b>. Abonelikler ve tekrarlayan ödemeler artık <b>Plan</b> içinde bir arada. Geçen aydan daha eski olup hiç ödendi olarak işaretlemediğin ödemeler orada <b>Kaydedilmedi</b> diye görünür ve ödenecekler arasında sayılmaz.</p>
+    </div>
+    <div class="faq-item">
+      <p class="faq-q">Uygulamayı güncelledim. Reklamlar ve koşullar neden yeniden soruluyor?</p>
+      <p class="faq-a">1.0.5 sürümünde kişiselleştirilmiş ve sınırlı reklam seçiminin yerini, geçerli olduğu yerlerde Google'ın onay penceresi aldı. Kullanım koşulları ve gizlilik politikası da değişti; bu yüzden Uygulama bunları <b>Kabul et ve devam et</b> düğmesiyle bir kez gösterir. Kayıtların bundan etkilenmez.</p>
+    </div>
+    <div class="faq-item">
+      <p class="faq-q">Uygulamanın dilini ya da koyu görünümü nasıl değiştiririm?</p>
+      <p class="faq-a"><b>Ayarlar → Uygulama dili</b> satırını aç. Hemen altındaki <b>Görünüm</b> satırında üç seçenek var: <b>Sistem</b>, <b>Açık</b> ya da <b>Koyu</b>. Uygulama 34 dil konuşur; bu web sayfaları yalnızca Türkçe ve İngilizcedir.</p>
+    </div>
+    <h4>Ana Sayfa ve kayıtlar</h4>
+    <div class="faq-item">
+      <p class="faq-q">Ana Sayfa'daki büyük sayı ne demek?</p>
+      <p class="faq-a">Bütçen varsa <b>Bütçenden kalan</b> yazar: bu ayın bütçesinden harcadıkların çıkınca kalan para. Bütçen yoksa <b>Bu ay harcanan</b> yazar. Bütçe koymak ya da değiştirmek için sayıya dokun. Altında bugünkü kayıtların, bu ayın ödemeleri ve kategori limitlerin durur.</p>
+    </div>
+    <div class="faq-item">
+      <p class="faq-q">“Ödemelerden sonra” ve “Günde harcanabilir” nasıl hesaplanır?</p>
+      <p class="faq-a"><b>Ödemelerden sonra</b>, bütçenden kalandan bu ayın ödenmemiş ödemeleri çıkınca elinde kalandır. <b>Günde harcanabilir</b>, bunu bugün dahil ayın kalan günlerine böler. Ödemeler kalandan fazlaysa bunun yerine <b>Ödemeler için eksik</b> yazar. İkisi için de aylık bütçe gerekir.</p>
+    </div>
+    <div class="faq-item">
+      <p class="faq-q">Gider ya da gelir nasıl eklerim?</p>
+      <p class="faq-a"><b>Ana Sayfa</b> ekranında <b>Gider</b> ya da <b>Gelir</b> düğmesine, istersen alttaki artı düğmesine dokun. Tutarı yaz, kategoriyi seç, <b>Kaydet</b> düğmesine dokun. Tarih, yer ya da not için kategorilerin üstündeki <b>Ayrıntılar</b> (ya da <b>Tümü</b>) yazısına dokun. Kaydettikten sonra birkaç saniye boyunca <b>Geri al</b> diyebilirsin.</p>
+    </div>
+    <div class="faq-item">
+      <p class="faq-q">Bir kaydı nasıl değiştirir ya da silerim?</p>
+      <p class="faq-a"><b>Ana Sayfa</b> ya da <b>Kayıtlar</b> ekranında kayda dokun, sonra <b>Düzenle</b> ya da <b>Sil</b> düğmesine dokun. Uygulama silmeden önce sorar. Kayıt bir abonelikten ya da tekrarlayan ödemeden geldiyse yalnızca kayıt silinir; plan kalır.</p>
+    </div>
+    <div class="faq-item">
+      <p class="faq-q">Eski bir kaydı nasıl bulurum?</p>
+      <p class="faq-a"><b>Kayıtlar</b> ekranı her şeyi gösterir, en yeni gün üsttedir. Arama; yere, nota ve kategoriye bakar. Altındaki <b>Bu ay</b>, <b>Gider</b>, <b>Gelir</b> ve <b>Kategori</b> düğmeleriyle listeyi daraltırsın; <b>Filtreler</b> düğmesinde başka tarihler de var. <b>Filtreleri temizle</b> her şeyi yeniden gösterir.</p>
+    </div>
+    <div class="faq-item">
+      <p class="faq-q">Kategoriler nasıl çalışır, birini silersem ne olur?</p>
+      <p class="faq-a">Kayıt formunda <b>Yeni</b> ile ya da <b>Ayarlar → Kategoriler</b> bölümünde artı düğmesiyle eklersin. Adını veya simgesini değiştirmek için orada kategoriye dokun. Yalnızca kendi eklediğin kategoriler silinir: kayıtları ve abonelikleri hazır “diğer” kategorisine geçer, tutarlar değişmez, o kategorinin aylık limiti de silinir.</p>
+    </div>
+    <h4>Fişler</h4>
+    <div class="faq-item">
+      <p class="faq-q">Fişi nasıl tararım, fotoğrafım nereye gider?</p>
+      <p class="faq-a"><b>Ana Sayfa</b> ekranında <b>Fiş tara</b> düğmesine dokun; kamerayı kullan ya da bir fotoğraf seç. Uygulama yazıyı bu cihazda okur; tutarı, tarihi ve yeri önerir. Fotoğraf hiçbir yere yüklenmez ve saklanmaz.</p>
+    </div>
+    <div class="faq-item">
+      <p class="faq-q">Fiş tarama neyi yapamaz?</p>
+      <p class="faq-a">Yanlış okuyabilir; bu yüzden kaydetmeden önce her alanı kontrol et. Tutar yanlışsa fişteki diğer tutarlardan doğrusuna dokun ya da kendin yaz. Bir fiş, ürün listesi değil, tek toplamlı tek bir kayıt olur. iOS her dili ve yazıyı okumaz; solmuş ya da buruşmuş bir fişten hiçbir şey çıkmayabilir. O zaman tutarı kendin yaz.</p>
+    </div>
+    <h4>Plan: ödemeler, abonelikler, taksitler</h4>
+    <div class="faq-item">
+      <p class="faq-q">Plan'da ne görürüm?</p>
+      <p class="faq-a"><b>Plan</b> üç bölümdür: <b>Bu ay</b>, <b>Abonelikler</b> ve <b>Sabit ödemeler</b>. <b>Bu ay</b> bölümünde takvim, günü gelenler, <b>Yaklaşan</b> ödemeler ve <b>Ödendi</b> olanlar durur. Üstteki <b>Ödenecek</b> sayısı bu ay açık kalan tutardır. Planlanan bir ödeme, sen ödendi demeden gider sayılmaz.</p>
+    </div>
+    <div class="faq-item">
+      <p class="faq-q">Bir ödemeyi nasıl ödendi yaparım? “Vadesi geçti” ne demek?</p>
+      <p class="faq-a">Ödeme günü <b>Plan</b> ya da <b>Ana Sayfa</b> ekranında <b>Ödendi</b> düğmesine dokun; kayıt ancak o zaman oluşur. <b>Vadesi geçti</b>, günün geçtiği ama ödemeyi ne ödediğin ne de atladığın anlamına gelir. Bu sefer ödemeyeceksen <b>Atla</b> düğmesine dokun. Yanlış dokunursan birkaç saniye içinde <b>Geri al</b> diyebilirsin.</p>
+    </div>
+    <div class="faq-item">
+      <p class="faq-q">Aboneliği nasıl ekler, değiştirir ya da silerim?</p>
+      <p class="faq-a"><b>Ana Sayfa</b> ekranında <b>Abonelik</b> düğmesine ya da <b>Plan</b> ekranında artıya dokun; adını, tutarını, ne sıklıkta tekrarlandığını ve ilk ödemeyi gir. Değiştirmek için <b>Plan → Abonelikler</b> bölümünde ona dokun. Yeni fiyat, bu ayın ödemesi henüz gelmediyse bu ay geçerli olur; geldiyse gelecek ay başlar. Silmek için orada basılı tut ve <b>Sil</b> seçeneğine dokun; geçmiş giderler kalır.</p>
+    </div>
+    <div class="faq-item">
+      <p class="faq-q">Kira, maaş ya da başka bir tekrarlayan ödemeyi nasıl girerim?</p>
+      <p class="faq-a">Gider eklerken <b>Tekrarla ya da taksitle</b> seçeneğini aç; gelirde bunun adı <b>Bu işlemi tekrarla</b>. Ne sıklıkta tekrarlanacağını, istersen ödeme sayısını da seç. Sonra <b>Plan → Sabit ödemeler</b> bölümünde görünür. Geçmişte başlıyorsa önceki ödemelerin eklenip eklenmeyeceğine sen karar verirsin; sensiz hiçbir şey kaydedilmez.</p>
+    </div>
+    <div class="faq-item">
+      <p class="faq-q">Taksitler nasıl çalışır? 3/12 ne demek?</p>
+      <p class="faq-a">Toplam fiyatı yaz, <b>Tekrarla ya da taksitle</b> ve <b>Taksitle öde</b> seçeneklerini aç, <b>Ödeme sayısı</b> seç. Her taksidi Xpense hesaplar; tam bölünmezse fark son taksite eklenir. 3/12, on iki taksidin üçüncüsüdür.</p>
+    </div>
+    <div class="faq-item">
+      <p class="faq-q">Tekrarlayan bir ödemeyi nasıl değiştirir ya da durdururum?</p>
+      <p class="faq-a"><b>Plan → Sabit ödemeler</b> bölümünde ona dokun ve <b>Ödemeyi düzenle</b> seçeneğini seç. Orada tutarı, sıklığı ve ödeme sayısını değiştirebilir ya da <b>Tekrarı durdur</b> düğmesine dokunabilirsin. Kaydedilmiş olanlar aynen kalır.</p>
+    </div>
+    <h4>Bütçe</h4>
+    <div class="faq-item">
+      <p class="faq-q">Bütçemi her ay yeniden mi koymam gerekiyor?</p>
+      <p class="faq-a">Hayır. <b>Her ay devam etsin</b> açıksa gelecek ay aynı bütçe ve limitlerle başlar. <b>Kalanı bir sonraki aya aktar</b>, geçen ay harcamadığın parayı da ekler; aşım aktarılmaz. İkisini de <b>Ayarlar → Bütçe</b> bölümünde ya da <b>Ana Sayfa</b> ekranındaki büyük sayıya dokununca bulursun.</p>
+    </div>
+    <div class="faq-item">
+      <p class="faq-q">Kategori limiti nedir?</p>
+      <p class="faq-a">Tek bir kategori için koyduğun sınırdır, örneğin dışarıda yemek. Yüzde 80'e gelince turuncu, dolunca kırmızı olur. Limitlerin toplamının bütçene eşit olması gerekmez; bütçe koymadan da kullanabilirsin.</p>
+    </div>
+    <h4>Analiz ve PDF rapor</h4>
+    <div class="faq-item">
+      <p class="faq-q">Analiz ve Eğilimler ne gösterir?</p>
+      <p class="faq-a"><b>Analiz</b>; <b>Bu ay</b>, <b>Geçen ay</b>, <b>Bu yıl</b> ya da kendi seçtiğin tarihler için gelir, gider ve kategorileri gösterir. Kayıtlarını görmek için bir kategoriye dokun. Eğilimler kartındaki <b>Ayrıntılar</b>, <b>Eğilimler</b> sayfasını açar: yan yana 6 ya da 12 ay, bir kategorinin aylara göre gidişi ve en çok harcadığın yerler. Süren ay, geçen ayın yalnızca aynı günleriyle karşılaştırılır. Aylık grafikler ikinci ayından sonra görünür.</p>
+    </div>
+    <div class="faq-item">
+      <p class="faq-q">PDF raporu nasıl alırım?</p>
+      <p class="faq-a"><b>Analiz</b> ekranında üstten dönemi seç, sonra altındaki satıra dokun: <b>Video izle, PDF’i al</b>. Her dönem (bu ay, geçen ay, bu yıl, özel aralık) için ayrı kısa bir video gerekir; videodan sonra o dönemde <b>PDF’i aç</b> yazar ve o gün boyunca reklamsız açılır. Birkaç saniye içinde video hazır olmazsa onun yerine tam ekran bir reklam gelebilir; o da hazır değilse rapor reklamsız açılır. Raporda <b>Gün</b>, <b>Hafta</b>, <b>Ay</b>, <b>Yıl</b> ve <b>Özel</b> arasında geçebilir, yalnızca özeti istiyorsan <b>Kayıt listesi</b> seçeneğini kapatabilirsin. <b>Paylaş</b> ya da <b>Yazdır</b> düğmesine dokun. Rapor bu cihazda hazırlanır, bize ulaşmaz.</p>
+    </div>
+    <div class="faq-item">
+      <p class="faq-q">Rapordan önce neden video var?</p>
+      <p class="faq-a">Uygulamanın masrafını karşılamaya yardım eder ve izlemeyi sen seçersin. Birkaç saniye içinde video hazır olmazsa onun yerine tam ekran bir reklam gelebilir; o da hazır değilse rapor reklamsız açılır. Videoyu erken kapatırsan rapor kapalı kalır; düğmeye yeniden dokunabilirsin.</p>
+    </div>
+    <h4>Widget'lar ve Denetim Merkezi</h4>
+    <div class="faq-item">
+      <p class="faq-q">Widget'ı nasıl eklerim?</p>
+      <p class="faq-a">Ana ekranda boş bir yere basılı tut, <b class="sys">Düzenle</b>'ye, sonra <b class="sys">Widget Ekle</b>'ye dokun ve Xpense'i ara. <b>Kalan bütçe</b>, <b>Hızlı ekle</b>, <b>Özet</b>, <b>Sıradaki ödemeler</b> ve <b>Bu ay</b> widget'ları var. Kilit ekranı için ekrana basılı tut ve <b class="sys">Özelleştir</b>'e dokun; oraya <b>Kalan bütçe</b> ve <b>Gider ekle</b> sığar.</p>
+    </div>
+    <div class="faq-item">
+      <p class="faq-q">Denetim Merkezi'nden gider ekleyebilir miyim?</p>
+      <p class="faq-a">Evet, iOS 18 ve sonrasında. Denetim Merkezi'ni aç, üstteki artıya, sonra <b class="sys">Denetim Ekle</b>'ye dokun ve Xpense'i ara. <b>Gider ekle</b>, tek dokunuşla gider formunu açar. Cihazında Eylem düğmesi varsa oraya da koyabilirsin.</p>
+    </div>
+    <div class="faq-item">
+      <p class="faq-q">Widget'taki tutarları kim görebilir? Neden bazen geç güncellenir?</p>
+      <p class="faq-a">Ekranını gören herkes widget'ı da görür. Kilitli cihazda iOS tutarları gizleyebilir; bu, iOS ayarlarına bağlıdır. Widget'lar, Uygulamanın bu cihaza en son yazdığını gösterir; ne zaman yeniden çizileceklerine iOS karar verir. Eski görünüyorsa Xpense'i bir kez aç.</p>
+    </div>
+    <h4>Para birimleri ve kurlar</h4>
+    <div class="faq-item">
+      <p class="faq-q">Ana para birimi nedir, değiştirebilir miyim?</p>
+      <p class="faq-a">Toplamların, bütçen ve raporların onunla gösterilir; başka para birimlerinde de kayıt girebilirsin. <b>Ayarlar → Ana para birimi</b> satırından değiştir. Yazdığın tutarlar aynı kalır, toplamlar yeniden çevrilir. Bu seçim verilerinin parçasıdır; iCloud ile bütün cihazlarında geçerli olur. İki cihaz farklıysa Uygulama sorar: <b>Ana para birimi hangisi olsun?</b></p>
+    </div>
+    <div class="faq-item">
+      <p class="faq-q">Döviz kurları nereden geliyor?</p>
+      <p class="faq-a">Avrupa Merkez Bankası'ndan ve başka merkez bankalarından, Frankfurter hizmeti üzerinden. Uygulamadaki 37 para biriminin hepsi kendiliğinden, kaydın gününe ait kurla çevrilir; hafta sonu ve tatilde bu, o günden önce yayımlanan son kurdur. Kurlar bilgi içindir; büyük ya da resmi işlemlerde bunlara güvenme.</p>
+    </div>
+    <div class="faq-item">
+      <p class="faq-q">Bir kayıt kur bekliyor. Bu ne demek?</p>
+      <p class="faq-a">Henüz kur yoktu; çoğunlukla internet olmadığı için. Kayıt saklanır ama toplamlara katılmaz. Uygulamayı internet varken açtığında yeniden dener. İstersen <b>Ayarlar → Kur bekleyenler</b> satırını açıp <b>Her günün kurunu al</b> düğmesine dokun ya da kuru kendin yaz; bu satır yalnızca bekleyen bir şey varken görünür.</p>
+    </div>
+    <h4>iCloud, yedek ve birden çok cihaz</h4>
+    <div class="faq-item">
+      <p class="faq-q">Kayıtlarım öbür cihazıma nasıl geçer?</p>
+      <p class="faq-a">İki cihazda da aynı Apple Hesabıyla giriş yap ve Xpense için iCloud açık olsun. Kayıtlarını Apple'ın iCloud'u kendiliğinden taşır. Bir değişikliğin ne kadar çabuk geleceğine Apple ve iOS karar verir; biraz sürebilir. Xpense'i internet varken açmak çoğu zaman yardımcı olur.</p>
+    </div>
+    <div class="faq-item">
+      <p class="faq-q">Bir cihazda kayıtlar eksik. Ne yapabilirim?</p>
+      <p class="faq-a">İki cihazda da <b>Ayarlar → iCloud ve yedekleme</b> bölümünü aç. <b>iCloud güncel</b>, son yüklemenin tamamlandığını gösterir. <b>iCloud ile eşitlenmeyi bekliyor</b> yazıyorsa internete bağlıyken Xpense'i bir süre açık tut. <b>iCloud kapalı</b>, kullanılabilir bir iCloud hesabı olmadığını; <b>iCloud alanın dolu</b> ise yer açman gerektiğini söyler. Bir sorun kodu görürsen bize gönder.</p>
+    </div>
+    <div class="faq-item">
+      <p class="faq-q">Nasıl yedek alırım, nasıl geri yüklerim?</p>
+      <p class="faq-a"><b>Ayarlar → iCloud ve yedekleme → Yedekle ve geri yükle</b> bölümünü aç ve <b>Yedek dosyası oluştur</b> düğmesine dokun. Bütün kayıtların tek dosyada toplanır; dosya şifreli değildir ve bize ulaşmaz, güvenli bir yerde sakla. Geri yüklemek için <b>Dosya seç</b> düğmesine dokun: Uygulama dosyada ne olduğunu gösterir ve yalnızca eksik olanı ekler. Hiçbir şey değişmez ve silinmez.</p>
+    </div>
+    <div class="faq-item">
+      <p class="faq-q">Uygulamayı silip yeniden kurdum. Kayıtlarım geri gelir mi?</p>
+      <p class="faq-a">iCloud'una ulaşmış kayıtlar, aynı Apple Hesabını kullanırsan geri gelebilir; bu biraz sürebilir. Ulaşmamış olanlar gelemez. Bu yüzden Uygulamayı silmeden önce <b>iCloud güncel</b> yazdığını kontrol et ve bir yedek dosyası al.</p>
+    </div>
+    <div class="faq-item">
+      <p class="faq-q">iCloud'dan çıktım ya da Apple Hesabımı değiştirdim. Ne olur?</p>
+      <p class="faq-a">Bu cihazda gördüğün kayıtlar değişebilir; buradaki kopyanın aynı kalacağına söz veremeyiz. Önce <b>Ayarlar → iCloud ve yedekleme</b> bölümünden bir yedek dosyası al ve <b>iCloud güncel</b> yazana kadar bekle.</p>
+    </div>
+    <div class="faq-item">
+      <p class="faq-q">Uygulama kayıtlarımın açılamadığını söylüyor. Kayboldular mı?</p>
+      <p class="faq-a">Çoğunlukla hayır. Cihaz kilitliyken, örneğin yeniden başlattıktan hemen sonra, iOS kayıtları da kilitli tutar. Kilidi aç ve <b>Tekrar dene</b> düğmesine dokun. İşe yaramazsa boş uygulamayla başlamadan önce bize yaz.</p>
+    </div>
+    <h4>Veri silme</h4>
+    <div class="faq-item">
+      <p class="faq-q">Bütün kayıtlarımı nasıl silerim?</p>
+      <p class="faq-a"><b>Ayarlar → Verilerini sil → Kayıtlarım</b> bölümünü aç ve <b>Hepsini sil</b> düğmesine dokun. Bu tek adım her şeyi bu cihazdan ve iCloud'undan siler; geri alınamaz. iCloud'daki ve diğer cihazlarındaki silme Apple'ın eşitlemesiyle olur: internet gerekir ve biraz sürebilir, bu yüzden Xpense'i bir süre açık tut. iCloud hâlâ yüklendiği için eski kayıtlar yeniden görünürse bir kez daha sil.</p>
+    </div>
+    <div class="faq-item">
+      <p class="faq-q">Kullanım istatistiklerimi nasıl sildiririm?</p>
+      <p class="faq-a"><b>Ayarlar → Verilerini sil → Kullanım istatistikleri</b> bölümünü aç, istatistik kimliğine dokunup kopyala ve herhangi bir e-posta uygulamasından yigittamer99@gmail.com adresine gönder. Bunu kayıtlarını silmeden önce yap; çünkü silince bu cihaz yeni bir kimlik alır. Bir ay içinde Google'dan bu verileri silmesini isteriz. Yeni istatistikleri durdurmak için <b>Ayarlar → Gizlilik ve destek → Gizlilik seçimleri</b> bölümünü kullan.</p>
+    </div>
+    <h4>Hatırlatmalar</h4>
+    <div class="faq-item">
+      <p class="faq-q">Hangi hatırlatmalar var, nasıl açarım?</p>
+      <p class="faq-a"><b>Ayarlar → Bildirimler</b> bölümünde abonelik ve tekrarlayan ödeme hatırlatmaları, bütçe uyarıları, günlük hatırlatma, haftalık özet ve yeni ay hatırlatması var. Önce iOS'un bildirimlere izin vermesi gerekir; Uygulama bunu ilk açılışta değil, bir hatırlatma işe yarayacağı zaman sorar. Abonelikler için zamanı sen seçersin: <b>Ödeme gününde</b>, <b>1 gün önce</b> ya da <b>3 gün önce</b>. Günlük hatırlatma, sen açana kadar kapalıdır.</p>
+    </div>
+    <div class="faq-item">
+      <p class="faq-q">Hatırlatmalar gelmiyor.</p>
+      <p class="faq-a"><b>Ayarlar → Bildirimler</b> bölümüne bak: ilk satır da istediğin hatırlatma da açık olmalı. Bir iOS Odak modunun Xpense'i susturmadığını da kontrol et. Ödediğin ya da atladığın bir ödeme için hatırlatma gelmez. Hatırlatmalar bu cihazda planlanır, internet gerekmez; yenileri planlansın diye Xpense'i ara sıra aç.</p>
+    </div>
+    <h4>Reklamlar ve gizlilik</h4>
+    <div class="faq-item">
+      <p class="faq-q">Uygulama reklam gösteriyor mu?</p>
+      <p class="faq-a">Evet. Xpense'in masrafını reklamlar karşılar: yeni bir kayıt ekledikten ya da bir ödemeyi ödendi olarak işaretledikten sonra zaman zaman tam ekran bir reklam ve PDF rapor açılmadan önce izlemeyi seçebileceğin bir video. Reklamları Google AdMob getirir; AdMob, Unity Ads ve Liftoff Monetize reklamlarını da sunar. Uygulama içi satın alma yoktur ve reklamları kapatan bir ayar yoktur. Reklam şirketleri kayıtlarını, tutarlarını, mağaza adlarını ya da notlarını hiçbir zaman almaz. Bkz. <a href="index.html#tr-ads">Gizlilik Politikası</a>.</p>
+    </div>
+    <div class="faq-item">
+      <p class="faq-q">Reklam ve kullanım istatistiği seçimlerimi nasıl değiştiririm?</p>
+      <p class="faq-a"><b>Ayarlar → Gizlilik ve destek → Gizlilik seçimleri</b> bölümünü aç. Çoğu ülkede Google'ın onay penceresi, gizlilik yasası olan ABD eyaletlerinde vazgeçme ekranı açılır. Değişiklik en geç Uygulamayı bir sonraki açışında geçerli olur. Apple'ın takip izni ayrıdır: <b class="sys">iOS Ayarlar → Gizlilik ve Güvenlik → Takip</b> bölümünden değiştirirsin. Google'ın bölgen için bir onay penceresi yoksa Uygulama bunu söyler ve takip için seni iOS Ayarlar'a yönlendirir.</p>
+    </div>
+    <div class="faq-item">
+      <p class="faq-q">Verilerim nasıl kullanılıyor?</p>
+      <p class="faq-a">Ayrıntılar <a href="index.html#tr">Gizlilik Politikası</a> ve <a href="terms.html#tr">Kullanım Koşulları</a> sayfalarında.</p>
+    </div>
+  </section>
+
   <p class="foot"><a href="index.html">Privacy Policy / Gizlilik Politikası</a> · <a href="terms.html">Terms of Service / Kullanım Koşulları</a> · <a href="support.html">Support / Destek</a> · yigittamer99@gmail.com</p>
 </div>
 </body>
 </html>
- 
