@@ -73,7 +73,7 @@
 
 <p class="kicker">Cubico: Color Block Sort</p>
 <h1 id="en">Privacy Policy</h1>
-<p class="updated">Last updated: 15 December 2026 · Version 1</p>
+<p class="updated">Last updated: 27 December 2026 · Version 1</p>
 <p class="note">This page is in English and Turkish. If the two differ, the English text prevails.</p>
 
 <div class="summary">
@@ -81,7 +81,7 @@
 <ul>
 <li>There is no account and no sign-up. We never ask for your name, email address, phone number or contacts.</li>
 <li>Your progress, coins, powers and stars are kept on your device and in your own iCloud. We cannot open your saved game; with analytics consent we only receive gameplay statistics (see Analytics).</li>
-<li>The game shows video ads only when you tap <strong>Watch</strong>. They come from Google AdMob, which also brings in
+<li>The game shows video ads only when you tap a button marked <strong>Watch</strong> or with a round video sign. They come from Google AdMob, which also brings in
 ads from Unity Ads and Liftoff Monetize.</li>
 <li>In most countries, Google's consent form asks for your choice about ads and analytics when you first open the game. In
 US states with privacy laws, you can instead opt out at any time. You can change your choices in
@@ -115,10 +115,11 @@ and your recent results;</li>
 <li>the level you are playing, so that you can continue it;</li>
 <li>your settings: sound, haptics, color-blind mode, reminders, and the avatar and frame you picked (these stay on this
 device only);</li>
-<li>small counters, for example how many videos you have watched today, and a random key that tells your devices apart
+<li>small counters, for example how many videos you have watched today or when the game last asked you for a rating, and a random key that tells your devices apart
 when they sync;</li>
 <li>a Daily Puzzle time you set while offline, until it can be sent to Game Center the same day;</li>
-<li>the choices you made in Google's consent form, and a note that the consent step has been answered;</li>
+<li>the choices you made in Google's consent form, a note that the consent step has been answered and, from version 1.0.2, your last answer, so that a “no”
+still counts if you later play from another country;</li>
 <li>that you accepted the Terms of Use on the card shown at first launch, which version, and when.</li>
 </ul>
 
@@ -133,14 +134,14 @@ progress cannot be read, the game keeps one copy of it on the device so that it 
 anywhere except in your own device backup, if you make one.</p>
 
 <h2>Game settings from iCloud</h2>
-<p>To run its events and keep its limits up to date, the game reads one public settings record from Apple's iCloud (for
-example event dates and limits, always inside the limits built into the game). Every player reads the same record. The
+<p>To run its events and keep the game in balance, the game reads one public settings record from Apple's iCloud (for
+example event dates, time and move limits, coin prices, gift amounts, how the difficulty follows your play and the level at which a feature opens, always inside the limits built into the game). Every player reads the same record. The
 game sends no personal data and no ID of ours to read it, and no iCloud sign-in is needed; Apple only sees the request
 itself, like any connection to its servers.</p>
 
 <h2 id="en-ads">Advertising</h2>
 <p>Cubico is paid for by ads. There are only rewarded videos: a video starts only when you tap a button that says
-<strong>Watch</strong>, and in return you can get, for example, a heart, a power, an extra pocket slot, more time or moves
+<strong>Watch</strong> or shows a round video sign, and in return you can get, for example, a heart, a power, an extra pocket slot, more time or moves
 when they run out, or more coins after a win. The reward is given only when the video has finished. There are no ads that
 appear on their own between levels.</p>
 <p>Ads are delivered by <strong>Google AdMob</strong> (Google), which also requests ads from <strong>Unity Ads</strong>
@@ -180,7 +181,7 @@ stored on your device.</p>
 <p>After that, and only if your choices allow it, Apple's prompt asks whether Cubico may track you. If you do not
 agree in Google's form, this prompt is not shown.</p>
 <p>In US states with privacy laws, no consent form is shown when you start: ads and analytics are on, and Apple's tracking
-prompt may be shown. You can opt out at any time in <strong>Settings › Privacy choices</strong>; analytics and tests then
+prompt may be shown. From version 1.0.2, if you said no in Google's form before, for example in another country, that answer still counts. You can opt out at any time in <strong>Settings › Privacy choices</strong>; analytics and tests then
 stop and the ad companies are told about your choice.</p>
 <p>You can change your choices at any time in <strong>Settings › Privacy choices</strong>. If you live in a US state with a
 privacy law, the same menu lets you opt out of the “sale” or “sharing” of your personal information and of targeted
@@ -193,11 +194,11 @@ write to us and we will help.</p>
 in US states with privacy laws, until you opt out — to collect statistics about how the game is used, so that we can
 improve it — for example to find levels that are too hard, time or move limits that are too tight, or parts of the game
 that are hard to understand. Nothing is sent before you answer the consent form. Analytics data is not used to personalize
-ads, and the game never reads it back: how hard your next level is depends on how you play on your device and on game
+ads, and the game never reads it back: how hard your next level is and how much time or how many moves it gives depend on how you play on your device and on game
 settings that are the same for every player — or, if you are in one of the small tests below, the same for everyone in your
 test group.</p>
 <p>What is sent: gameplay and usage statistics (for example levels started and finished, time and moves used, stars,
-powers, coins, videos watched (how long each video ran and which ad network showed it), screens and buttons used, and settings), the app and iOS version, the device language, an approximate country or
+the difficulty step the game has chosen for you, powers, coins, videos watched (how long each video ran and which ad network showed it), screens and buttons used, and settings), the app and iOS version, the device language, an approximate country or
 region worked out from your IP address, and a random ID that Firebase creates for this installation. What is not sent:
 your name, email address, Game Center name, advertising identifier (IDFA), identifier for vendors (IDFV) or precise
 location. Our Google Analytics settings do not keep city-level location or device model.</p>
@@ -207,9 +208,11 @@ a random installation ID (the “test ID”), the app version, country, language
 settings the game already has, inside limits built into the game, and never switch on anything hidden. If you have not given analytics consent,
 or you opt out, the game never asks for test settings. If you withdraw your consent, tests stop on your device and the
 test ID is deleted on your device and at Google.</p>
-<p><strong>Level statistics in BigQuery.</strong> To study how hard each level is, a copy of the statistics about levels
-played is kept in Google BigQuery inside our Firebase project, stored in the United States, without advertising
-identifiers. These copies are deleted automatically after 60 days. Nothing new is collected for this.</p>
+<p><strong>Game statistics in BigQuery.</strong> To study how hard each level is and how coins and video offers work in the
+game, a copy of some of these statistics is kept in Google BigQuery inside our Firebase project: levels played, videos you tapped,
+watched, closed early or could not get (with the ad network and, where Google reports it, the value of the ad), and coins
+earned and spent. The copies are stored in the United States, with the random ID Firebase creates for this installation but
+without advertising identifiers. They are deleted automatically after 60 days. Nothing new is collected for this.</p>
 <p>Google processes this data for us as our data processor, under the Google Analytics data processing terms, which
 include safeguards for transfers outside your country. Google signals and ad personalization are turned off for our
 analytics. Event-level analytics data linked to the random ID is deleted automatically 14 months after your last use of the
@@ -231,9 +234,11 @@ this data under its own privacy policy; you manage your Game Center profile and 
 again, or before the Star Track or the Season ends. The reminders are local notifications, scheduled on your device;
 the reminders themselves are not sent anywhere. With analytics consent, our statistics only count whether you agreed to
 reminders and whether you opened the game from one. They come at most once a day, never at night (by default not between 22:00 and
-09:00 your time), at most three while you are away, and never about ads. A card on the Home screen asks first, after you
-clear the first levels (level 10 at the moment); only <strong>Yes, remind me</strong> opens Apple's notification prompt. You can turn reminders off with
+09:00 your time), at most three while you are away, and never about ads. From version 1.0.2, Apple's notification prompt
+appears once, right after you claim a daily gift, or when you turn on <strong>Settings › Reminders</strong>. Up to version 1.0.1, a card on the Home screen asks first, after you clear level 10. You can turn reminders off with
 <strong>Settings › Reminders</strong> in the game or in iOS Settings.</p>
+<p>Now and then, after a win with three stars, the game may ask Apple to show its rating window. iOS decides whether it
+appears, and Apple handles what you enter there; we only see the public App Store reviews.</p>
 
 <h2>Links into the game</h2>
 <p>Some links, for example from an App Store event or from Apple's Games app, open pages at
@@ -245,7 +250,7 @@ otherwise you see a simple page with a link to the App Store. These pages use no
 <table>
 <tr><th>Permission</th><th>Why</th><th>When it is asked</th><th>If you say no</th></tr>
 <tr><td>Tracking (Apple's App Tracking Transparency)</td><td>Personalized ads with your advertising identifier</td><td>Once, after Google's consent form if it is shown, and only if your choices allow it</td><td>The game and ads work; no advertising identifier is shared</td></tr>
-<tr><td>Notifications</td><td>Reminders</td><td>After you tap <strong>Yes, remind me</strong> on the card shown after the first levels (level 10 at the moment), or when you turn on Settings › Reminders</td><td>No reminders; everything else works</td></tr>
+<tr><td>Notifications</td><td>Reminders</td><td>From version 1.0.2: once, right after you claim a daily gift. Up to version 1.0.1: after you tap <strong>Yes, remind me</strong> on the card shown after level 10. Or when you turn on Settings › Reminders</td><td>No reminders; everything else works</td></tr>
 <tr><td>Game Center friends (Apple's window)</td><td>Your Game Center friends' scores on the Leaderboard's Friends tab</td><td>The first time you open the Leaderboard (after level 25) while signed in to Game Center</td><td>The Friends tab stays empty; the Global tab and the game work</td></tr>
 </table>
 </div>
@@ -282,12 +287,13 @@ card shows the address; there is no email button, so write the email yourself); 
 <strong>Settings › Privacy choices</strong>, otherwise this device keeps sending statistics (this step is shown where the
 game offers Privacy choices). The ID is shown only while analytics is allowed, so copy it before you turn analytics off.
 We will delete the data linked to the ID in Google Analytics within one month of your email. Google then stops showing it
-within 24 hours and removes it permanently within the following 63 days. The copies of level statistics in BigQuery
+within 24 hours and removes it permanently within the following 63 days. The copies of game statistics in BigQuery
 cannot be deleted one by one: they are deleted automatically within 60 days of being made, also after a request. If analytics is already off on this device, the card says that no data is being collected; if you sent us
 your ID before, that earlier data is still deleted.</li>
 </ul>
 <p>Deleting game data does not delete your sound, haptics, color-blind, reminder, avatar and frame settings, your privacy
-choices or your acceptance of the Terms of Use, and in the rare case described under iCloud sync, the copy of unreadable
+choices, your acceptance of the Terms of Use or a few small notes on the device (for example when the game last asked you about
+reminders or a rating, and its copy of the game settings from iCloud), and in the rare case described under iCloud sync, the copy of unreadable
 progress stays on the device. Scores and achievements already sent to Game Center are kept by Apple. Data held by the ad
 companies is not covered by these options; to ask them, use the links under <a href="#en-ads">Advertising</a>. Deleting
 Cubico's data from iCloud in iOS Settings also deletes your progress on all your devices.</p>
@@ -335,7 +341,7 @@ significant effects on you.</p>
 <ul>
 <li>Data on your device and in your iCloud: until you delete it, or delete the game and its iCloud data.</li>
 <li>Analytics data: 14 months, or sooner if you ask us to delete it.</li>
-<li>Copies of level statistics in BigQuery: 60 days.</li>
+<li>Copies of game statistics in BigQuery: 60 days.</li>
 <li>Test ID: until you withdraw consent or delete your game data.</li>
 <li>Support emails: as long as we need them to answer you, or until you ask us to delete them.</li>
 <li>Ad companies, Apple (including Game Center) and GitHub: under their own policies.</li>
@@ -363,7 +369,7 @@ consent at any time. Withdrawing consent does not affect what happened before.</
 <li><strong>Game data:</strong> it is on your device and in your own iCloud, so you can delete it yourself at any time
 (Settings › Delete my data › Game data). We have no copy of your saved game to hand over; for statistics, see the next point.</li>
 <li><strong>Analytics data:</strong> send us your analytics ID (Settings › Delete my data › Analytics data) to ask for
-deletion. Because it is linked only to a random ID, we can find it only with that ID. The copies of level statistics in
+deletion. Because it is linked only to a random ID, we can find it only with that ID. The copies of game statistics in
 BigQuery are not deleted one by one; they go automatically within 60 days.</li>
 <li><strong>Consent:</strong> change it in Settings › Privacy choices.</li>
 <li><strong>Emails:</strong> write to us for a copy or for deletion.</li>
@@ -409,7 +415,7 @@ again.</p>
 
 <p class="kicker">Cubico: Renk Sıralama Oyunu</p>
 <h1 id="tr">Gizlilik Politikası</h1>
-<p class="updated">Son güncelleme: 15 Aralık 2026 · Sürüm 1</p>
+<p class="updated">Son güncelleme: 27 Aralık 2026 · Sürüm 1</p>
 <p class="note">Bu sayfa İngilizce ve Türkçedir. İki metin arasında fark olursa İngilizce metin esas alınır.</p>
 
 <div class="summary">
@@ -417,7 +423,7 @@ again.</p>
 <ul>
 <li>Hesap açmak ya da üye olmak yok. Adını, e-posta adresini, telefon numaranı ya da rehberini hiçbir zaman istemeyiz.</li>
 <li>İlerlemen, altınların, güçlerin ve yıldızların cihazında ve kendi iCloud hesabında durur. Kayıtlı oyununu biz açamayız; analize izin verirsen bize yalnızca oyun istatistikleri gelir (bkz. Analiz).</li>
-<li>Oyun video reklamı yalnızca <strong>İzle</strong> düğmesine dokunduğunda gösterir. Reklamlar Google AdMob
+<li>Oyun, video reklamı yalnızca üzerinde <strong>İzle</strong> yazan ya da yuvarlak video işareti olan bir düğmeye dokunduğunda gösterir. Reklamlar Google AdMob
 üzerinden gelir; AdMob, Unity Ads ve Liftoff Monetize'dan da reklam getirir.</li>
 <li>Çoğu ülkede oyunu ilk açtığında Google'ın onay penceresi reklam ve analiz konusundaki tercihini sorar. ABD'de gizlilik
 yasası olan eyaletlerde ise istediğin zaman reddedebilirsin. Seçimlerini <strong>Ayarlar › Gizlilik seçenekleri</strong>
@@ -451,10 +457,11 @@ etkinlikler, Sezon ve son sonuçların;</li>
 <li>kaldığın yerden devam edebilmen için oynadığın bölüm;</li>
 <li>ayarların: ses, titreşim, renk körü modu, hatırlatmalar ve seçtiğin avatar ile çerçeve (bunlar yalnızca bu cihazda
 kalır);</li>
-<li>küçük sayaçlar, örneğin bugün kaç video izlediğin, ve eşitleme sırasında cihazlarını birbirinden ayıran rastgele bir
+<li>küçük sayaçlar, örneğin bugün kaç video izlediğin ya da oyunun senden en son ne zaman puan istediği, ve eşitleme sırasında cihazlarını birbirinden ayıran rastgele bir
 anahtar;</li>
 <li>internet yokken yaptığın bir Günlük Bulmaca süresi; aynı gün Game Center'a gönderilene kadar;</li>
-<li>Google'ın onay penceresinde yaptığın seçimler ve onay adımının cevaplandığını gösteren bir not;</li>
+<li>Google'ın onay penceresinde yaptığın seçimler, onay adımının cevaplandığını gösteren bir not ve 1.0.2 sürümünden itibaren son cevabın; böylece verdiğin
+“hayır” cevabı daha sonra başka bir ülkeden oynasan da geçerli kalır;</li>
 <li>ilk açılışta çıkan kartta Kullanım Koşulları'nı kabul ettiğin, hangi sürümü ve ne zaman.</li>
 </ul>
 
@@ -469,14 +476,14 @@ ilerleme okunamazsa, nadiren de olsa, kaybolmasın diye oyun bunun bir kopyasın
 yedeği dışında hiçbir yere gönderilmez.</p>
 
 <h2>iCloud'dan gelen oyun ayarları</h2>
-<p>Oyun, etkinliklerini yürütmek ve sınırlarını güncel tutmak için Apple'ın iCloud hizmetindeki herkese açık bir ayar
-kaydını okur (örneğin etkinlik tarihleri ve sınırlar; her zaman oyunun içine yazılmış sınırlar içinde). Bütün oyuncular aynı
+<p>Oyun, etkinliklerini yürütmek ve oyunun dengesini korumak için Apple'ın iCloud hizmetindeki herkese açık bir ayar
+kaydını okur (örneğin etkinlik tarihleri, süre ve hamle sınırları, altın fiyatları, hediye miktarları, zorluğun oyununu nasıl izlediği ve bir özelliğin hangi bölümde açıldığı; her zaman oyunun içine yazılmış sınırlar içinde). Bütün oyuncular aynı
 kaydı okur. Oyun bunun için hiçbir kişisel veri ya da bize ait bir kimlik göndermez, iCloud'a giriş yapmış olman da
 gerekmez; Apple yalnızca, sunucularına yapılan her bağlantıda olduğu gibi, isteğin kendisini görür.</p>
 
 <h2 id="tr-ads">Reklamlar</h2>
 <p>Cubico'nun masrafını reklamlar karşılar. Yalnızca ödüllü videolar vardır: video ancak üzerinde <strong>İzle</strong>
-yazan bir düğmeye dokunduğunda başlar; karşılığında örneğin bir can, bir güç, fazladan bir cep yuvası, süre ya da
+yazan ya da yuvarlak video işareti olan bir düğmeye dokunduğunda başlar; karşılığında örneğin bir can, bir güç, fazladan bir cep yuvası, süre ya da
 hamle bittiğinde ek süre ya da hamle, ya da kazandıktan sonra daha fazla altın alabilirsin. Ödül, video sonuna kadar
 izlendiğinde verilir. Bölümler arasında kendiliğinden çıkan reklam yoktur.</p>
 <p>Reklamları <strong>Google AdMob</strong> (Google) getirir; AdMob, <strong>Unity Ads</strong> (Unity Technologies) ve
@@ -517,7 +524,7 @@ cihazında saklanır.</p>
 <p>Ardından, yalnızca seçimlerin buna izin veriyorsa, Apple'ın penceresi Cubico'nun seni takip edip edemeyeceğini sorar.
 Google'ın penceresinde izin vermezsen bu pencere gösterilmez.</p>
 <p>ABD'de gizlilik yasası olan eyaletlerde açılışta onay penceresi gösterilmez: reklamlar ve analiz açıktır, Apple'ın takip
-penceresi gösterilebilir. İstediğin zaman <strong>Ayarlar › Gizlilik seçenekleri</strong> bölümünden reddedebilirsin; o zaman
+penceresi gösterilebilir. 1.0.2 sürümünden itibaren, Google'ın penceresinde daha önce, örneğin başka bir ülkede, izin vermediysen o cevabın geçerli kalır. İstediğin zaman <strong>Ayarlar › Gizlilik seçenekleri</strong> bölümünden reddedebilirsin; o zaman
 analiz ve denemeler durur, reklam şirketlerine de seçimin bildirilir.</p>
 <p>Seçimlerini istediğin zaman <strong>Ayarlar › Gizlilik seçenekleri</strong> bölümünden değiştirebilirsin. ABD'de gizlilik
 yasası olan bir eyalette yaşıyorsan aynı menüden kişisel bilgilerinin “satılmasını” ya da “paylaşılmasını” ve hedefli
@@ -530,11 +537,11 @@ gizlilik seçeneği olmadığını söylerse bize yaz, yardımcı olalım.</p>
 Google'ın onay penceresi gösterilen yerlerde yalnızca izin verirsen, ABD'de gizlilik yasası olan eyaletlerde ise sen
 reddedene kadar. Amacımız oyunu geliştirmek; örneğin fazla zor gelen bölümleri, fazla dar süre ya da hamle sınırlarını ya
 da anlaşılması güç yerleri bulmak. Onay penceresini cevaplamadan önce hiçbir şey gönderilmez. Analiz verileri reklamları
-kişiselleştirmek için kullanılmaz ve oyun bu verileri hiçbir zaman geri okumaz: sıradaki bölümün ne kadar zor olacağı,
+kişiselleştirmek için kullanılmaz ve oyun bu verileri hiçbir zaman geri okumaz: sıradaki bölümün ne kadar zor olacağı ve ne kadar süre ya da hamle vereceği,
 cihazında nasıl oynadığına ve bütün oyuncular için aynı olan oyun ayarlarına bağlıdır; aşağıdaki küçük denemelerden
 birindeysen, deneme grubundaki herkes için aynı olan ayarlara.</p>
 <p>Gönderilenler: oyun ve kullanım istatistikleri (örneğin başlanan ve bitirilen bölümler, harcanan süre ve hamle,
-yıldızlar, güçler, altınlar, izlenen videolar (her videonun ne kadar sürdüğü ve hangi reklam ağının gösterdiği), kullanılan ekranlar ve düğmeler, ayarlar), uygulama ve iOS sürümü, cihaz dili, IP
+yıldızlar, oyunun senin için seçtiği zorluk basamağı, güçler, altınlar, izlenen videolar (her videonun ne kadar sürdüğü ve hangi reklam ağının gösterdiği), kullanılan ekranlar ve düğmeler, ayarlar), uygulama ve iOS sürümü, cihaz dili, IP
 adresinden çıkarılan yaklaşık ülke ya da bölge ve Firebase'in bu kurulum için oluşturduğu rastgele bir kimlik.
 Gönderilmeyenler: adın, e-posta adresin, Game Center adın, reklam kimliğin (IDFA), satıcı kimliğin (IDFV) ya da kesin
 konumun. Google Analytics ayarlarımız şehir düzeyinde konum ve cihaz modeli tutmaz.</p>
@@ -544,9 +551,11 @@ için Firebase'e rastgele bir kurulum kimliği (“deneme kimliği”), uygulama
 gider. Denemeler yalnızca oyunda zaten olan ayarları, oyunun içine yazılmış sınırlar içinde değiştirir; gizli hiçbir şeyi açmaz. Analiz
 onayı vermediysen ya da reddettiysen oyun deneme ayarlarını hiç istemez. Onayını geri çekersen denemeler cihazında durur ve
 deneme kimliği hem cihazında hem Google'da silinir.</p>
-<p><strong>BigQuery'deki bölüm istatistikleri.</strong> Her bölümün ne kadar zor olduğunu incelemek için oynanan bölümlerle
-ilgili istatistiklerin bir kopyası, Firebase projemizin içindeki Google BigQuery'de, Amerika Birleşik Devletleri'nde ve
-reklam kimlikleri olmadan tutulur. Bu kopyalar 60 gün sonra kendiliğinden silinir. Bunun için yeni bir şey toplanmaz.</p>
+<p><strong>BigQuery'deki oyun istatistikleri.</strong> Her bölümün ne kadar zor olduğunu, altınların ve video tekliflerinin oyunda nasıl
+işlediğini incelemek için bu istatistiklerin bir bölümünün kopyası, Firebase projemizin içindeki Google BigQuery'de tutulur:
+oynanan bölümler; dokunduğun, izlediğin, erken kapattığın ya da bulunamayan videolar (reklam ağı ve Google bildiriyorsa reklamın
+değeriyle birlikte); kazanılan ve harcanan altınlar. Kopyalar Amerika Birleşik Devletleri'nde, Firebase'in bu kurulum için
+oluşturduğu rastgele kimlikle ama reklam kimlikleri olmadan tutulur. 60 gün sonra kendiliğinden silinirler. Bunun için yeni bir şey toplanmaz.</p>
 <p>Google bu verileri, ülke dışına aktarımlar için güvenceler de içeren Google Analytics veri işleme koşulları kapsamında
 bizim adımıza (veri işleyen olarak) işler. Analizimizde Google sinyalleri ve reklam kişiselleştirme kapalıdır. Rastgele kimliğe bağlı olay
 düzeyindeki analiz verileri, oyunu son kullanmandan 14 ay sonra kendiliğinden silinir; Google'ın özet raporlarında yalnızca
@@ -569,10 +578,11 @@ Center profilini ve arkadaşlarını iOS Ayarlar'dan yönetirsin.</p>
 veya Sezon bitmeden önce hatırlatma gönderebilir. Hatırlatmalar cihazında kurulan yerel bildirimlerdir;
 hatırlatmaların kendisi hiçbir yere gönderilmez. Analize izin verdiysen istatistiklerimiz yalnızca hatırlatmalara izin verip
 vermediğini ve oyunu bir hatırlatmadan açıp açmadığını sayar. Günde en fazla bir kez gelir, gece hiç gelmez (varsayılan olarak saatinle 22:00 ile
-09:00 arasında gelmez), oyunu açmadığın sürece en fazla üç tane gelir ve hiçbir zaman reklamla ilgili değildir. Önce, ilk bölümleri
-(şu an 10. bölüm) bitirdikten sonra ana ekranda bir kart sorar; Apple'ın bildirim penceresini yalnızca <strong>Evet, hatırlat</strong>
-açar. Hatırlatmaları oyunda <strong>Ayarlar › Hatırlatma</strong> anahtarından ya da
+09:00 arasında gelmez), oyunu açmadığın sürece en fazla üç tane gelir ve hiçbir zaman reklamla ilgili değildir. 1.0.2 sürümünden itibaren
+Apple'ın bildirim penceresi bir kez, günlük hediyeni aldıktan hemen sonra ya da <strong>Ayarlar › Hatırlatma</strong>'yı açtığında çıkar. 1.0.1 sürümüne kadar, 10. bölümü bitirdikten sonra önce ana ekranda bir kart sorar. Hatırlatmaları oyunda <strong>Ayarlar › Hatırlatma</strong> anahtarından ya da
 iOS Ayarlar'dan kapatabilirsin.</p>
+<p>Oyun ara sıra, üç yıldızlı bir galibiyetten sonra Apple'dan puanlama penceresini göstermesini isteyebilir. Pencerenin çıkıp
+çıkmayacağına iOS karar verir, oraya yazdıklarını Apple işler; biz yalnızca App Store'daki herkese açık yorumları görürüz.</p>
 
 <h2>Oyuna açılan bağlantılar</h2>
 <p>Bazı bağlantılar, örneğin bir App Store etkinliğinden ya da Apple'ın Oyunlar uygulamasından gelenler,
@@ -584,7 +594,7 @@ açar; değilse App Store bağlantısı olan sade bir sayfa görürsün. Bu sayf
 <table>
 <tr><th>İzin</th><th>Neden</th><th>Ne zaman sorulur</th><th>Hayır dersen</th></tr>
 <tr><td>Takip (Apple'ın Uygulama Takip Şeffaflığı)</td><td>Reklam kimliğinle kişiselleştirilmiş reklam</td><td>Bir kez; onay penceresi gösteriliyorsa ondan sonra ve yalnızca seçimlerin izin veriyorsa</td><td>Oyun ve reklamlar çalışır; reklam kimliği paylaşılmaz</td></tr>
-<tr><td>Bildirimler</td><td>Hatırlatmalar</td><td>İlk bölümlerden sonra (şu an 10. bölüm) çıkan kartta <strong>Evet, hatırlat</strong>'a dokunduğunda ya da Ayarlar › Hatırlatma'yı açtığında</td><td>Hatırlatma gelmez; geri kalan her şey çalışır</td></tr>
+<tr><td>Bildirimler</td><td>Hatırlatmalar</td><td>1.0.2 sürümünden itibaren: bir kez, günlük hediyeni aldıktan hemen sonra. 1.0.1 sürümüne kadar: 10. bölümden sonra çıkan kartta <strong>Evet, hatırlat</strong>'a dokunduğunda. Ya da Ayarlar › Hatırlatma'yı açtığında</td><td>Hatırlatma gelmez; geri kalan her şey çalışır</td></tr>
 <tr><td>Game Center arkadaşları (Apple'ın penceresi)</td><td>Sıralama'nın Arkadaşlar sekmesinde Game Center arkadaşlarının skorları</td><td>Game Center'a giriş yapmışken Sıralama'yı (25. bölümden sonra) ilk açtığında</td><td>Arkadaşlar sekmesi boş kalır; Dünya sekmesi ve oyun çalışır</td></tr>
 </table>
 </div>
@@ -621,11 +631,12 @@ adresine gönder (kart adresi gösterir; e-posta düğmesi yoktur, e-postayı ke
 oyunun Gizlilik seçenekleri sunduğu yerlerde gösterilir). Kimlik yalnızca analize izin verildiği sürece gösterilir; bu
 yüzden analizi kapatmadan önce kopyala. Kimliğe bağlı verileri Google Analytics'te, e-postandan sonra en geç bir ay içinde
 sileriz. Google bu verileri 24 saat içinde göstermeyi bırakır ve sonraki 63 gün içinde kalıcı olarak siler. BigQuery'deki
-bölüm istatistiği kopyaları tek tek silinemez: istek gelse de oluşturulduktan en geç 60 gün sonra kendiliğinden silinir. Bu cihazda analiz zaten kapalıysa kart hiçbir veri toplanmadığını söyler;
+oyun istatistiği kopyaları tek tek silinemez: istek gelse de oluşturulduktan en geç 60 gün sonra kendiliğinden silinir. Bu cihazda analiz zaten kapalıysa kart hiçbir veri toplanmadığını söyler;
 kimliğini daha önce bize gönderdiysen o eski veriler yine silinir.</li>
 </ul>
-<p>Oyun verilerini silmek; ses, titreşim, renk körü modu, hatırlatma, avatar ve çerçeve ayarlarını, gizlilik seçeneklerini
-ve Kullanım Koşulları'nı kabul ettiğin bilgisini silmez; iCloud eşitlemesi bölümünde anlatılan nadir durumda okunamayan
+<p>Oyun verilerini silmek; ses, titreşim, renk körü modu, hatırlatma, avatar ve çerçeve ayarlarını, gizlilik seçeneklerini,
+Kullanım Koşulları'nı kabul ettiğin bilgisini ve cihazdaki birkaç küçük notu (örneğin oyunun sana en son ne zaman hatırlatma ya da
+puanlama sorduğu ve iCloud'dan okuduğu oyun ayarlarının kopyası) silmez; iCloud eşitlemesi bölümünde anlatılan nadir durumda okunamayan
 ilerlemenin kopyası da cihazda kalır. Game Center'a daha önce gönderilmiş skorları ve başarımları Apple saklar. Reklam
 şirketlerinin elindeki veriler bu seçeneklerin kapsamında değildir; onlara <a href="#tr-ads">Reklamlar</a> bölümündeki
 bağlantılardan başvurabilirsin. iOS Ayarlar'dan Cubico'nun iCloud verilerini silmek de ilerlemeni bütün cihazlarından
@@ -674,7 +685,7 @@ etkileyen kararlar vermeyiz.</p>
 <ul>
 <li>Cihazındaki ve iCloud'undaki veriler: sen silene ya da oyunu ve iCloud verilerini silene kadar.</li>
 <li>Analiz verileri: 14 ay ya da silmemizi istersen daha erken.</li>
-<li>BigQuery'deki bölüm istatistiği kopyaları: 60 gün.</li>
+<li>BigQuery'deki oyun istatistiği kopyaları: 60 gün.</li>
 <li>Deneme kimliği: onayını geri çekene ya da oyun verilerini silene kadar.</li>
 <li>Destek e-postaları: sana cevap vermek için gerektiği sürece ya da silmemizi isteyene kadar.</li>
 <li>Reklam şirketleri, Apple (Game Center dahil) ve GitHub: kendi politikalarına göre.</li>
@@ -704,7 +715,7 @@ olabilir. Rızanı geri çekmek, önceden yapılanları etkilemez.</p>
 Verilerimi sil › Oyun verileri). Kayıtlı oyununun bizde bir kopyası yoktur; istatistikler için bir sonraki maddeye bak.</li>
 <li><strong>Analiz verileri:</strong> silinmesini istemek için analiz kimliğini bize gönder (Ayarlar › Verilerimi sil ›
 Analiz verileri). Veriler yalnızca rastgele bir kimliğe bağlı olduğu için onları ancak bu kimlikle bulabiliriz. BigQuery'deki
-bölüm istatistiği kopyaları tek tek silinmez; en geç 60 gün içinde kendiliğinden silinir.</li>
+oyun istatistiği kopyaları tek tek silinmez; en geç 60 gün içinde kendiliğinden silinir.</li>
 <li><strong>Onay:</strong> Ayarlar › Gizlilik seçenekleri bölümünden değiştir.</li>
 <li><strong>E-postalar:</strong> kopya ya da silme için bize yaz.</li>
 <li><strong>Game Center:</strong> bu verileri Apple tutar; Apple'ın gizlilik politikasına bak.</li>
