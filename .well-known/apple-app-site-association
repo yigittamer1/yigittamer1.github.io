@@ -41,6 +41,17 @@
             "comment": "Edgefall: open the Daily Puzzle, the Star Track or the next level"
           }
         ]
+      },
+      {
+        "appIDs": [
+          "2SQJYR9Z93.com.yigittamer.inkwall"
+        ],
+        "components": [
+          {
+            "/": "/inkwall/open/*",
+            "comment": "Inkwall: open Boss Rush, One Minute or the Daily Wall (App Store events)"
+          }
+        ]
       }
     ]
   }
